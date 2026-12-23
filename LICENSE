@@ -1,0 +1,277 @@
+Spooner Systems - licence and notices
+
+Copyright (c) 2026 CitizenSpooner. All rights reserved.
+
+Spooner Systems is an unofficial, free, fan-made companion app for Star
+Citizen. This file says what you may and may not do with it, what it does on
+your PC, and what it sends.
+
+By installing or using Spooner Systems you accept these terms. If you don't
+accept them, don't install or use it.
+
+
+1. WHAT BELONGS TO CLOUD IMPERIUM
+
+Star Citizen(R), Squadron 42(R), SQ42(R), Roberts Space Industries(R), RSI(R)
+and Cloud Imperium(R) are trademarks of Cloud Imperium Rights LLC. Other
+trademarks belong to their owners.
+
+All Star Citizen content that Spooner Systems shows or uses belongs to Cloud
+Imperium Rights LLC and Cloud Imperium Rights Ltd. ("CIG"): ship and vehicle
+models, names, logos, images, game text, place names, data and any other game
+content. CitizenSpooner claims no ownership of it, and nothing here gives you
+or anyone else any rights to it.
+
+The ship models that come with Spooner Systems are taken from Star Citizen's
+own game files and simplified for display. They are included only for free,
+non-commercial fan use, and will be removed if CIG asks. You may not extract,
+copy, share or sell them.
+
+Spooner Systems is not made, endorsed, sponsored or approved by Cloud Imperium
+Games, Roberts Space Industries, any other company in the Cloud Imperium
+group, or Corsair. CIG has no responsibility for it and gives no support for
+it: please don't contact CIG support about Spooner Systems.
+
+This licence covers only CitizenSpooner's own work: the app, its code, its
+design and its documentation.
+
+
+2. YOU MAY
+
+- download Spooner Systems from its official GitHub page (or the official
+  website's download, which links there) and use it, for free, on your own
+  computers;
+- read the app's source (src/SpoonerSystems.cs) and build it yourself, to
+  check what it does;
+- show it on your streams, in videos and in screenshots.
+
+
+3. YOU MAY NOT
+
+- re-upload it, mirror it, or share its files or download link anywhere else;
+- sell it, charge for it in any way (downloads, access, installs, support or
+  "premium" features), or bundle it with anything you sell;
+- share changed copies of it, or present its code or design as your own;
+- remove or change any of these notices, or any CIG trademark or ownership
+  notice;
+- suggest that a copy of it is official, or connected to CIG.
+
+
+4. FREE, AND NEVER FOR SALE
+
+Spooner Systems is free and not-for-profit, and will stay free. It has no
+advertising, no sponsors and no paid placements, and it doesn't sell or make
+money from anyone's data.
+
+If anyone charged you for Spooner Systems, you were misled. The only official
+download is https://github.com/citizenspooner/SpoonerSystems-Beta (the
+website systems.citizenspooner.com links to it). Please report paid copies on
+that page's Issues.
+
+
+5. STAR CITIZEN'S RULES ARE YOURS TO FOLLOW
+
+Your use of Star Citizen is governed by CIG's Terms of Service, End User
+Licence Agreement and other policies. You alone are responsible for making
+sure your use of Spooner Systems follows them. CitizenSpooner doesn't promise
+that CIG allows it, now or later, and CIG may change its rules on third-party
+tools at any time.
+
+What Spooner Systems does with the game, so you can judge for yourself:
+- it reads files the game writes on your PC (such as Game.log, your settings
+  and your keybinds), and the telemetry the game sends on your own PC once
+  it's switched on in the game's USER.cfg;
+- when you press those buttons, or change a bind or load a profile on the
+  KEYBINDS tab, and only then, it changes the game's USER.cfg and your
+  keybind file, and backs them up first; profiles you save go in the game's
+  own controls folder (Controls\Mappings);
+- when you tap one of its buttons, it presses that action's keybind in the
+  game, one key press per tap, and only while Star Citizen is the window in
+  front (the same goes for a button tapped on another device you've allowed to
+  control it: section 6);
+- it never reads the game's memory or network traffic, and never talks to
+  CIG's servers.
+
+
+6. WHAT LEAVES YOUR PC
+
+Spooner Systems works on your own PC, and its page is only served to this PC,
+unless you switch on USE ON ANOTHER DEVICE (the first case below).
+It only sends something in these cases:
+- Another device (Settings > GENERAL > USE ON ANOTHER DEVICE, off until you
+  switch it on): a tablet, phone or second PC on your own network that you add
+  with a code from this PC gets the dash's page and what it shows, straight
+  from this PC. It doesn't go through the party server or the internet. The
+  link isn't encrypted, so use it only on a network you trust, such as your
+  own home. A device can only look until you press ALLOW CONTROLS for it; it can
+  then press the dash's buttons, switch its alerts, and change your BLUEPRINTS
+  list. Which devices you added is saved on this PC only (data\remote.json),
+  and REMOVE shuts one out.
+- Counting (Settings > COUNT ME, on unless you switch it off): once a day, the
+  app tells the party server it's running, with a random number it made for
+  itself the first time (nothing to do with you, your player name or your friend
+  code) and the app's version, so the developer knows how many people use it each
+  day. The party server keeps that number scrambled, and each day's totals.
+- Parties (SOCIAL): while you are in a party, your player name, ship, hull,
+  shields, flight mode, speed, place, star system and game server go to the
+  party server (party.citizenspooner.com) for the others in that party, with
+  whether you're away, and any quick message you pick (only which one: there
+  is no typing). Your ship, health, place and server are passed on live and
+  never saved, and are gone from the party server as soon as you leave or close
+  the app (about 2 minutes if your connection drops). While the party exists,
+  the party server saves its code and who is in it (player names, squads and the
+  app's own random ID), so a restart doesn't end the party.
+- Friends (SOCIAL > FRIENDS): while the app is open and you have a friend, are
+  in a party or have opened + ADD A FRIEND, the party server knows you are
+  online, so your friends can see it and invite you, and someone with your
+  friend code can send you a friend request (you choose whether to accept). It
+  saves your player name and a friend code made from the app's own random ID,
+  until 30 days after you last connected. APPEAR OFFLINE hides you. Your friends
+  list is saved on your PC, not on the party server (unless you sign in, below):
+  the party server only uses it while you're connected, to work out who may see
+  whom. Friend requests, and answers to them, wait on the party server for up to
+  2 days.
+- Signing in (optional, Settings > ACCOUNT): if you sign in with Twitch or
+  Discord, the party server keeps that site's user number and display name,
+  your friend code and your friends list (friend codes and names), so the
+  list follows you to another PC or a reinstall. Signing in with both links
+  them to the one account. It never gets your email or password, and the
+  sign-in key Twitch or Discord gives it is used once and handed straight back.
+  Signing out on a PC removes it from that PC; to have your account deleted
+  from the party server, ask on the Issues page. Linking apps with a move code
+  (Settings > MOVE TO A NEW APP) keeps the same on the party server - your
+  friend code and friends list - without any sign-in name.
+- Beacons (SOCIAL > BEACON): when you send one, your player name, where you
+  are and your party code go to your friends (or your org: your friends in it,
+  or everyone in it if your rank may send org beacons) who have switched
+  that kind of beacon on; sent to ALL, also to anyone on your game server who
+  takes beacons from everyone there. Getting beacons is off until you switch
+  it on. While "also from anyone on my server" is on, and when you send to
+  ALL, the game server you're on (its id from the game's log, not its
+  address) goes to the party server.
+- Looking for group (SOCIAL > LOOKING FOR GROUP): a group you create (its
+  activity, message, size, roles, time, game build and your name) is kept on
+  the party server until it closes - when you close it, or after a day with
+  no activity - and shown to everyone, or only to your friends or your org if
+  you pick that. Who applied and who is in it is kept with it. Group chat is
+  never written to disk.
+- Orgs (ORG tab, needs a Twitch or Discord sign-in): an org you create or join is kept
+  on the party server: its name, tag and page, its members (name, rank, role,
+  when they joined), applications and their messages, invites, bans, its
+  activity log, its ops and who is going, and which orgs it is allied with or
+  has marked hostile. A PUBLIC org's member list can be seen by anyone signed
+  in (a member can hide themselves from it); a PRIVATE org's only by its
+  members and the players it invited. Leaving an org takes you out of it.
+- Player cards, blocking and reporting: tapping a player's name shows their
+  name, org and the friends you share. Who you block (by their friend code)
+  is kept on the party server so it works on every PC. Reporting a player or
+  a group sends the report and its reason to the developer.
+- Reports: only when you press SEND REPORT or SEND GAME CRASH (or say yes
+  after a crash), the app's logs and settings, or the game's crash files, go
+  to the developer (a private place only the developer can see), with your
+  Windows username taken out, plus your player name, the language your game is
+  set to and any language pack in it (with the start of contract messages the
+  app couldn't read), anything you typed and any
+  pictures you add. REPORT MINING SCANNER ISSUE also takes a picture of your
+  game screen, and shows it to you before anything is sent.
+- Reading your screen (MINING > AUTO-READ, off until you switch it on): this
+  sends nothing. The app looks at the screen for mining scan and refinery
+  details, with Windows' own text reader, on your PC. It only looks while Star
+  Citizen is in front, and either MINING is open and you're seated in a ship or
+  vehicle, or you're on foot at a station with a refinery. If the game sends no
+  telemetry, the app can't tell where you are, so it looks whenever MINING is
+  open and the game is in front. The pictures are never saved or sent.
+- Reading your screen for the map (MAP > EXACT SPOT, off until you switch it on):
+  this sends nothing either. While MAP is open and the game is in front, the app
+  reads your position from the game's own display info in the top right corner.
+  The pictures are never saved or sent.
+- Updates: the app asks GitHub whether there's a new version, and downloads
+  it from GitHub when you press INSTALL.
+- Map testers: if you're signed in, the app asks the party server whether you're
+  on the map tester list. If you are, it can give you a beta version, also from
+  GitHub. The server keeps your sign-in name and when you were last seen on the
+  list.
+- Places you add (MAP > MISSING LOCATION), on the map tester list only: the
+  place's name and its position go to the party server and are kept there, so the
+  place can be put on everyone's map. The server keeps your sign-in name with
+  it, so Spooner can see who added it. The map itself won't show it.
+- Your position from /showlocation: when you press SEND LOCATION or MISSING
+  LOCATION on the MAP, the app opens the game's chat, pastes /showlocation there
+  (that replaces what was on your clipboard) and sends it. Only when you press,
+  only that one command, and only with the game in front. You can type it
+  yourself instead. The game then copies your position, and the MAP reads it from
+  the clipboard. It looks for that exact wording only, while the game is
+  running, and doesn't send it.
+- Danger reports (MAP > REPORT DANGER): when you report a place, the place, what
+  you saw, your player name and a scrambled form of the game server you're on go
+  to the party server, and everyone with the app sees them for an hour. So does
+  answering one (STILL THERE, GONE NOW, NEVER THERE), without showing your name.
+  The reports are kept in memory only and never saved. Opening MAP asks the
+  party server for the reports there are, and for your Community Rep.
+- Community Rep: the party server saves the times your reports were backed up
+  (for 90 days) or called false (for 30 days), under a scrambled number for your
+  copy of the app, not your name. A report by a pilot with a high rep shows as
+  trusted. Three false ones in 30 days and you can't report for a week.
+- Trap warnings: if you, or someone in your party beside you, stop in open space
+  for two minutes in a ship that can pull others out of quantum (the Mantis), the
+  app tells everyone with the app that it might be a trap: the route or place and
+  a scrambled form of your game server, not your name or whose ship it is. It
+  goes when you leave. You can turn it off in MAP > REPORTS.
+- Map problems (only for people on the tester list): REPORT MAP PROBLEM sends the
+  same as SEND REPORT, plus where you are on the map and a picture of the map,
+  which you can take out first.
+- Prices and shops (MAP > CARGO > GET PRICES, and SHOW SHOPS): the app asks
+  uexcorp.space, a players' site, for its lists. The request says nothing about
+  you, but like any website it can see your internet address. Nothing is asked
+  until you press one of them; after that they're refreshed about once a day.
+Apart from what is listed above (player names and friend codes, signed-in
+accounts, waiting friend requests, who is in a party, looking-for-group groups,
+orgs, blocks and the counts), the party server saves nothing. It backs up what
+it saves at every restart and once a day, and keeps the newest 40 backups, so
+something deleted can stay in those for a while. The developer runs the party
+server, on a hosting company's computers (Railway). Game logs can hold other players' names; if you
+share screenshots or files from Spooner Systems, what's in them is yours to
+look after.
+
+
+7. IT MAY BE WRONG, AND IT MAY STOP WORKING
+
+What Spooner Systems shows can be incomplete, late, out of date or wrong,
+including the ship models, which can differ from how ships look in the game.
+Don't rely on it for anything that matters. CIG controls the files and
+telemetry it reads and can change them at any time; a game patch may stop
+some or all of it working, and CitizenSpooner doesn't have to update it.
+
+
+8. NO WARRANTY - USE AT YOUR OWN RISK
+
+Spooner Systems is provided "as is" and "as available", without warranty of
+any kind. It is beta software and may have bugs. You use it at your own risk.
+
+To the fullest extent the law allows, CitizenSpooner is not responsible for
+any loss or damage that comes from using Spooner Systems, or from not being
+able to use it. That includes game crashes, lost progress, items, currency or
+pledges, any warning, suspension, ban or other action against your game
+account, lost data, and problems with your computer.
+
+Nothing in this licence limits any rights you have by law that cannot be
+limited, or any liability that the law doesn't allow to be excluded.
+
+
+9. CONTACT, AND REQUESTS FROM RIGHTS HOLDERS
+
+Questions, bugs and reports of paid copies: the Issues page of
+https://github.com/citizenspooner/SpoonerSystems-Beta.
+
+If CIG or any other rights holder believes Spooner Systems uses its content
+wrongly, please say so there. CitizenSpooner will answer promptly and, where
+appropriate, remove the content or stop distributing the app.
+
+
+10. CHANGES AND ENDING
+
+These terms may change; the current version is always in this file in the
+app and on its GitHub page, and using a newer version means you accept its
+terms. Spooner Systems may be changed, paused or stopped at any time,
+including at CIG's request. If you break these terms, your permission to use
+Spooner Systems ends, and you must delete your copy.
