@@ -1299,4 +1299,47 @@ SHOWS THE PAGE AT THIS SIZE, INSIDE THE WINDOW YOU HAVE|현재 창 안에서 이
 FIT THIS WINDOW|이 창에 맞추기
 ITS COLOUR AND LOOK ARE BACK TO STOCK|색상과 모양을 기본값으로 되돌림
 NO ROOM FOR ITS STOCK SIZE HERE: RESET THIS PAGE PUTS ALL OF IT BACK|기본 크기가 들어갈 자리가 없음: 이 페이지 초기화를 누르면 모두 되돌아감
+HOLD IT TO CHOOSE 5 OR 10 SECONDS|길게 눌러 5초 또는 10초 선택
+DOWNLOAD SPEED LIMIT|다운로드 속도 제한
+NO LIMIT|제한 없음
+UPDATES DOWNLOAD AS FAST AS THEY CAN|업데이트를 최대 속도로 다운로드합니다
+ABOUT {} MB A SECOND|초당 약 {} MB
+TYPE A SPEED FIRST, LIKE 50|먼저 속도를 입력하세요 (예: 50)
+THE PAGE FITS YOUR WINDOW AGAIN|페이지가 다시 창에 맞춰집니다
+SET|설정
+ALWAYS ON SCREEN|항상 화면에 표시
+✕ REMOVES A PART · + PUTS IT BACK|✕ 제거 · + 되돌리기
+NOTHING TO REMOVE IN THIS ONE|여기에는 제거할 것이 없습니다
+REMOVE PARTS|부분 제거
+POPPED-OUT PANELS HIDDEN · PRESS AGAIN TO BRING THEM BACK|창을 숨겼습니다 · 다시 누르면 돌아옵니다
+POPPED-OUT PANELS ARE BACK|창이 돌아왔습니다
+UTILITY 1|도구 1
+UTILITY 2|도구 2
+FIGURE|전신 표시
+HEART LINE|심박 그래프
+LOADOUT|장비
+Your health|내 체력
+Your heart rate and its line|내 심박수와 그래프
+What you're carrying|지니고 있는 것
+YOU ARE SOMEWHERE ON|현재 위치(지상 어딘가)
+YOU, SOMEWHERE ON {}|나, {} 어딘가
+Head {} from your last spot|마지막 지점에서 {} 방향으로
+{} LOCAL TIME|현지 시각 {}
+SUNRISE IN ABOUT {}|일출까지 약 {}
+SUNSET IN ABOUT {}|일몰까지 약 {}
+THE SUN NEVER SETS HERE|이곳은 해가 지지 않음
+THE SUN NEVER RISES HERE|이곳은 해가 뜨지 않음
+DAY|낮
+NIGHT|밤
+OPEN THIS PAGE IN ITS OWN WINDOW|이 페이지를 별도 창으로 열기
+MOVE, RESIZE AND REMOVE PANELS|패널 이동, 크기 조절, 제거
+ADD A PANEL FROM ANY PAGE|어느 페이지의 패널이든 추가
+SHOW YOUR POPPED-OUT PANELS|분리된 패널 표시
+HIDE YOUR POPPED-OUT PANELS|분리된 패널 숨기기
+HOLD FOR A SECOND TO UNLOCK THE SCREEN|1초간 눌러 화면 잠금 해제
+COLOUR, SEE-THROUGH AND CORNERS|색상, 투명도, 모서리
+KEEP ON TOP|항상 위에 표시
+CLOSE THIS WINDOW|이 창 닫기
+GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|게임 종료 · 분리된 패널 숨김 · 눈 버튼으로 다시 표시
+DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|두 번 클릭하면 Spooner Systems 종료
 `,FIRST={terms:"시작하기 전에",screen:"화면",sign:"로그인",alerts:"알림",lang:"언어",langAuto:"Windows 언어에 맞춰 선택했습니다. 설정 > 언어에서 언제든 바꿀 수 있습니다.",langNote:"설정 > 언어에서 언제든 바꿀 수 있습니다.",screenTitle:"어디에 표시할까요?",screenSub:"Windows에 배치된 화면 그대로입니다. 화면을 하나 고른 뒤 표시 방식을 선택하세요.",yourScreens:"내 화면",identify:"식별 · 화면별 번호 표시",suggestNote:"추천 순서: 2560 × 720의 32:9 화면(Xeneon Edge), 그다음 메인이 아닌 32:9 화면입니다. 32:9 화면이 없으면 플로팅 창을 추천합니다.",howOn:"화면 {n}에 표시하는 방식",fill:"화면 채우기",fillSub:"대시보드 전체를 화면 끝까지 채웁니다. 게임 옆에 둔 32:9 터치스크린에 가장 좋습니다. COCKPIT LOCK을 켜면 마우스가 들어오지 않습니다.",float:"플로팅 창",floatSub:"옮기고 크기를 조절하며 게임 위에 고정할 수 있는 창입니다. 화면이 하나뿐이거나 다른 용도로도 쓰는 화면에 가장 좋습니다.",mainWarn:"메인 화면입니다. 가득 채우면 게임이 가려지므로 플로팅 창이나 다른 화면을 선택하세요.",orientTitle:"가로 또는 세로",wide:"가로",upright:"세로",orientNote:"세로를 선택하면 앱 창이 세로로 길어집니다. 큰 화면의 옆쪽에 두거나 세로로 세운 화면을 채울 때 좋습니다. 설정 > 화면에서 언제든 바꿀 수 있습니다.",signTitle:"소셜 기능 로그인",signSub:"다른 기능은 로그인 없이도 모두 작동합니다: 도보, 비행, 지상, MFD, 키 설정.",friends:"친구",friendsSub:"누가 어디에 접속해 있는지 보고 친구를 추가하세요. 목록은 다른 PC에서도 그대로 유지됩니다.",party:"파티",partySub:"파티원의 체력, 함선, 실드를 확인합니다.",lfg:"파티 찾기",lfgSub:"함께할 파티를 찾거나 직접 모집하세요.",orgs:"조직",orgsSub:"ORG 탭에서 가입하거나 새로 만드세요.",signNote:"다른 사람에게는 게임에서 읽어 온 Star Citizen 이름이 표시되고, Twitch나 Discord는 작은 표시로만 나타납니다. 로그인은 브라우저에서 진행되므로 앱은 비밀번호를 볼 수 없습니다. 파티 서버에는 Twitch 또는 Discord 사용자 번호와 이름, 친구 코드, 친구 목록만 저장됩니다.",signWith:"로그인 방법",linkNote:"나중에 둘 다 사용하면 연동됩니다. 친구 목록도 하나, 조직도 하나입니다.",skip:"로그인 없이 사용",skipNote:"이 경우 친구는 이 PC에만 저장됩니다. 설정 > 소셜 및 계정에서 나중에 로그인하거나 소셜 기능을 끌 수 있습니다.",signedIn:"로그인됨 ✓",finishBrowser:"브라우저에서 완료하세요",opensBrowser:"브라우저가 열립니다",loading:"불러오는 중…",alertsTitle:"게임 위 알림",alertsSub:"초대, 친구 요청, 구조 신호가 게임 화면 상단에 표시되어 여기서 응답해야 할 때를 알 수 있습니다.",overGame:"게임 위 표시",on:"켜짐",off:"꺼짐",size:"크기",small:"작게",medium:"보통",large:"크게",test:"테스트 · 지금 게임에 표시",alertsNote:"알림은 클릭할 수 없으며 마우스나 키보드를 가로채지 않습니다. 게임이 Borderless 모드여야 합니다. 설정 > 게임 오버레이에서 언제든 바꿀 수 있습니다.",looks:"표시 예시",sample:"<b>KESTREL</b> 님이 파티에 초대했습니다 · Spooner 화면에서 응답하세요",offNote:"게임 위에 아무것도 표시하지 않습니다. 초대는 앱에 계속 표시됩니다.",accept:"동의합니다",acceptNext:"동의 · 다음",showHere:"여기에 표시",finish:"완료",next:"다음",back:"뒤로",stepOf:"{i}/{n}단계",changeScreen:"· 설정 > 화면 또는 트레이 아이콘에서 언제든 변경 가능",suggested:"추천",main:"메인",scrTitle:"화면 {n}: {w} x {h}",scrMain:", 메인 화면",toastSwitch:"전환 중 - 선택한 화면에서 앱이 다시 시작됩니다",toastWaitSign:"로그인을 마치면 앱이 전환됩니다",toastTest:"메인 화면 상단에 테스트 알림이 표시되고 있습니다",termsBody:["Spooner Systems는 팬이 만든 비공식 앱입니다. Cloud Imperium이나 Corsair와 제휴 관계가 없고 두 회사의 보증이나 지원도 받지 않으므로, CIG 고객지원에 이 앱에 대해 문의하지 말아 주세요. Star Citizen과 그 함선(모델 포함), 이름 및 기타 모든 게임 콘텐츠는 Cloud Imperium의 소유입니다.",'이 앱은 무료이며 절대 판매되지 않습니다. 있는 그대로 제공되는 베타 버전이므로 사용에 따른 위험은 본인이 부담하며, Star Citizen 자체 약관을 지키는 것도 본인의 책임입니다. 게임 설정과 키 설정은 해당 버튼을 누를 때만 변경하고, 키 입력은 Star Citizen이 맨 앞에 있는 상태에서 버튼을 터치할 때만 합니다. 게임 패치로 일부 기능이 작동하지 않을 수 있습니다. 데이터는 파티, 친구, 파티 찾기, 조직, 직접 보내기로 선택한 보고서, 업데이트 확인을 위해서만 전송합니다. "다른 기기에서 사용"을 켜면 본인의 네트워크에 추가한 기기에서도 대시보드를 볼 수 있고, 허용하면 버튼도 누를 수 있습니다.',"약관 전문과 PC에서 전송되는 정보의 정확한 내용은 앱 폴더의 LICENSE 파일에 있습니다. 이 파일은 영어로 되어 있으며 영어 약관이 적용됩니다. 이 안내는 설정 > 도움말 및 업데이트 > 정보에서 언제든 볼 수 있습니다."]};

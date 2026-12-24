@@ -3536,7 +3536,8 @@ class DashForm : Form
     const double A_MIN = 16.0 / 9, A_MAX = 32.0 / 9;
     // a tall window (SCREEN SHAPE > VERTICAL, 21 Dec): the same shapes stood up, narrower allowed. Its long side 720 to 4000, its short side 400 to 1080
     const int T_MIN_W = 400, T_MIN_H = 720, T_MAX_W = 1080, T_MAX_H = 4000;
-    static Size MinSize(bool tall) { return tall ? new Size(T_MIN_W, T_MIN_H) : new Size(MIN_W, MIN_H); }
+    static Size MinSize(bool tall) { return new Size(FREE_MIN, FREE_MIN); }
+    const int FREE_MIN = 400;                // (Project Start Again: any shape, down to this each way)
     bool windowed;                           // decided once at start: "window", or "auto" with no 32:9 screen
     bool Windowed { get { return windowed; } }
     static bool HasWideScreen()
@@ -3580,7 +3581,7 @@ class DashForm : Form
     static bool IsGroupWin(string s) { return s != null && GROUP_KEY.IsMatch(s); }
     static bool CanJoin(string s) { return IsGroupWin(s) || (IsPanelWin(s) && !s.StartsWith("panel:bp_") && !s.StartsWith("panel:mn_")); }   // not the big BLUEPRINTS and MINING ones
     const double PANEL_MIN = 0.5, PANEL_MAX = 2.0;
-    double natW, natH;                         // the box's size in screen pixels, at 1x
+    double natW, natH; bool natFree;           // the box's size in screen pixels, at 1x; natFree: any shape
     static string SoloQuery(string s)
     {
         if (IsOrgWin(s)) return "org&org=" + Uri.EscapeDataString(s.Substring(4));
@@ -3725,11 +3726,19 @@ class DashForm : Form
     }
 
     // while dragging an edge: between 16:9 and 32:9, and inside the size limits
-    const int SOLO_MIN_W = 640, SOLO_MIN_H = 400;
+    const int SOLO_MIN_W = 400, SOLO_MIN_H = 260;
     void Sizing(Message m)
     {
         var r = (Native.RECT)Marshal.PtrToStructure(m.LParam, typeof(Native.RECT));
         int edge = (int)m.WParam;
+        if (IsPanelWin(solo) && natFree)
+        {
+            int fw = Math.Max(260, r.Right - r.Left), fh = Math.Max(180, r.Bottom - r.Top);
+            if (edge == 1 || edge == 4 || edge == 7) r.Left = r.Right - fw; else r.Right = r.Left + fw;
+            if (edge == 3 || edge == 4 || edge == 5) r.Top = r.Bottom - fh; else r.Bottom = r.Top + fh;
+            Marshal.StructureToPtr(r, m.LParam, false);
+            return;
+        }
         if (IsPanelWin(solo) && natW > 0 && natH > 0)  // a panel's window: the box's shape, half to twice its size
         {
             double a = natW / natH, pw = r.Right - r.Left, ph = r.Bottom - r.Top;
@@ -3761,6 +3770,9 @@ class DashForm : Form
             Marshal.StructureToPtr(r, m.LParam, false);
             return;
         }
+        if (r.Right - r.Left < FREE_MIN) { if (edge == 1 || edge == 4 || edge == 7) r.Left = r.Right - FREE_MIN; else r.Right = r.Left + FREE_MIN; }
+        if (r.Bottom - r.Top < FREE_MIN) { if (edge == 3 || edge == 4 || edge == 5) r.Top = r.Bottom - FREE_MIN; else r.Bottom = r.Top + FREE_MIN; }
+        if (FREE_MIN > 0) { Marshal.StructureToPtr(r, m.LParam, false); return; }
         // the long side and the short one: wide, width and height; tall (VERTICAL), the other way round
         bool tall = Height > Width;
         double w = r.Right - r.Left, h = r.Bottom - r.Top, L = tall ? h : w, S = tall ? w : h;
@@ -4421,11 +4433,40 @@ class DashForm : Form
         if (!Native.GetCursorInfo(ref ci) || (ci.flags & 1) == 0) return false;   // hidden: the game has the mouse
         return Bounds.Contains(ci.pt.X, ci.pt.Y);
     }
+    struct GlassEdge { public int l, r, t, b; }
+    [DllImport("dwmapi.dll")] static extern int DwmExtendFrameIntoClientArea(IntPtr h, ref GlassEdge m);
+    bool pageGlass, glassOn; int glassTold = -1;
+    int WordAlpha { get { return glassOn ? alpha + (255 - alpha) * 35 / 100 : alpha; } }
+    void Glass()
+    {
+        bool want = pageGlass && alpha < 255 && comp != null && ctl != null;
+        if (want != glassOn)
+        {
+            var m = new GlassEdge(); if (want) m.l = m.r = m.t = m.b = -1;
+            bool ok = false; try { ok = DwmExtendFrameIntoClientArea(Handle, ref m) == 0; } catch { }
+            if (want && !ok) { pageGlass = false; want = false; Log("see-through: this Windows can't do a clear backing, fading evenly"); }
+            glassOn = want; glassTold = -1;
+            try { if (ctl != null) ctl.DefaultBackgroundColor = glassOn ? Color.Transparent : BackColor; } catch { }
+            Invalidate();
+        }
+    }
+    // the page's backing, in % of the window's own level: 100 is solid
+    void TellGlass(bool solid)
+    {
+        int g = !glassOn || solid ? 100 : (int)Math.Round(alpha * 100.0 / WordAlpha);
+        if (!pageGlass || g == glassTold || core == null) return;
+        glassTold = g; try { core.PostWebMessageAsString("{\"type\":\"glass\",\"a\":" + g + "}"); } catch { }
+    }
+    protected override void OnPaintBackground(PaintEventArgs e)
+    {
+        if (glassOn) e.Graphics.Clear(Color.Black); else base.OnPaintBackground(e);      // black is clear there
+    }
     void KeepAlpha(bool set)
     {
         if (!IsHandleCreated) return;
+        Glass();
         hoverNow = alpha < 255 && seeHover && !ghost && MouseOver();
-        int eff = hoverNow ? 255 : alpha;
+        int eff = hoverNow ? 255 : WordAlpha; TellGlass(hoverNow);
         long ex = (long)Native.GetWindowLongPtr(Handle, -20);
         if (eff >= 255 && !ghost)
         {
@@ -4785,6 +4826,7 @@ class DashForm : Form
                 comp = null;
             }
             if (comp == null) ctl = await env.CreateCoreWebView2ControllerAsync(Handle);
+            pageGlass = false; Glass();
             ctl.DefaultBackgroundColor = BackColor;
             ctl.Bounds = ClientRectangle;
             ctl.IsVisible = true;
@@ -4839,6 +4881,7 @@ class DashForm : Form
             else if (msg.Contains("\"type\":\"debug\"")) Log("page: " + msg);
             else if (msg.Contains("\"type\":\"opacity\"")) { string m8 = msg; BeginInvoke((Action)delegate { SeeThrough(GameOverlay.Field(m8, "v")); }); }
             else if (msg.Contains("\"type\":\"see\"")) { string m9 = msg; BeginInvoke((Action)delegate { SeeMsg(m9); }); }
+            else if (msg == "{\"type\":\"glass\"}") BeginInvoke((Action)delegate { pageGlass = true; glassTold = -1; KeepAlpha(true); });
             else if (msg.Contains("\"type\":\"popsee\"") && !Solo)
             {
                 // Settings in the main window, for one of its pop-outs (the only way back from click-through but the tray)
@@ -4932,6 +4975,8 @@ class DashForm : Form
             else if (msg.Contains("\"type\":\"copy\"")) { string t = CopyText(msg); if (t != null) BeginInvoke((Action)delegate { try { Clipboard.SetText(t); } catch { } }); }
             else if (msg.Contains("\"type\":\"byedone\"")) { if (Solo) { if (owner != null && !owner.IsDisposed) owner.BeginInvoke((Action)owner.ByeDone); } else BeginInvoke((Action)ByeDone); }
             else if (msg.Contains("\"type\":\"quit\"")) { if (Solo) BeginInvoke((Action)CloseSolo); else { Log("closed from the X"); BeginInvoke((Action)Quit); } }
+            else if (msg.Contains("\"type\":\"hideall\"")) { bool ho = msg.Contains("\"on\":true"); if (!Solo) BeginInvoke((Action)delegate { HideAll(ho); }); }
+            else if (msg.Contains("\"type\":\"away\"")) { string ma = msg; if (!Solo) BeginInvoke((Action)delegate { AwayMsg(ma); }); }
             else if (msg.Contains("\"type\":\"popout\"") && !Solo) { string m3 = msg; BeginInvoke((Action)delegate { PopOut(TabFrom(m3)); }); }
             // an org window asked for from a solo window (the ORG tab popped out, SOCIAL's cards): the main window opens it
             else if (msg.Contains("\"type\":\"popout\"") && Solo) { string m3 = msg; if (owner != null && !owner.IsDisposed) owner.BeginInvoke((Action)delegate { string t = TabFrom(m3); if (IsOrgWin(t) || IsPanelWin(t) || IsGroupWin(t)) owner.PopOut(t); }); }
@@ -5708,6 +5753,7 @@ class DashForm : Form
             reset.Click += delegate { cfg.winW = 0; placed = false; PlaceWindow(); Remember(); };
             menu.Items.Add(reset);
         }
+        if (pops.Count > 0) { var hp = new ToolStripMenuItem("Hide popped-out panels"); hp.Checked = awayAll; hp.Click += delegate { HideAll(!awayAll); }; menu.Items.Add(hp); }
         bool anyGhost = false;
         foreach (var f in pops.Values) if (!f.IsDisposed && f.ghost) anyGhost = true;
         if (anyGhost)
@@ -5935,6 +5981,7 @@ class DashForm : Form
     void PopOut(string tab)
     {
         if (tab == null || core == null) return;
+        if (awayAll) HideAll(false);
         DashForm f;
         if (pops.TryGetValue(tab, out f) && !f.IsDisposed) { f.BringBack(); return; }
         var inside = new List<string>();
@@ -5946,7 +5993,34 @@ class DashForm : Form
         SetPopOpen(tab, true);
         Log("tab in its own window: " + tab + (inside.Count > 0 ? " (" + string.Join(", ", inside.ToArray()) + ")" : ""));
         foreach (var k in inside) if (pops.TryGetValue(k, out f) && !f.IsDisposed) f.CloseSolo();   // each panel once: it's in the combined one now
-        TellPopped();
+        TellPopped(); ApplyAway();
+    }
+
+    List<string> awayKeys = new List<string>(); bool isAway, awayAll;
+    // every pop-out out of the way for now, and back (the page's button, the tray). Hidden, not closed; not kept when the app closes
+    void HideAll(bool on) { awayAll = on; Log(on ? "pop-outs hidden" : "pop-outs shown again"); ApplyAway(); TellPopped(); }
+    void AwayMsg(string json)
+    {
+        try
+        {
+            var d = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(json); object o; var l = new List<string>();
+            if (d.TryGetValue("keys", out o) && o is System.Collections.IEnumerable) foreach (var k in (System.Collections.IEnumerable)o) if (k is string && IsPanelWin((string)k)) l.Add((string)k);
+            awayKeys = l; ApplyAway();
+        }
+        catch (Exception ex) { Log("panels away: " + ex.Message); }
+    }
+    void ApplyAway()
+    {
+        int gone = 0, back = 0;
+        foreach (var f in new List<DashForm>(pops.Values))
+        {
+            if (f.IsDisposed || !f.IsHandleCreated || !(awayAll || f.isAway || IsPanelWin(f.solo) || IsGroupWin(f.solo))) continue;
+            var ks = IsGroupWin(f.solo) ? GroupKeys(f.solo) : new List<string> { f.solo };
+            bool hide = awayAll || (ks.Count > 0 && ks.TrueForAll(k => awayKeys.Contains(k)));
+            if (hide && f.Visible) { f.isAway = true; f.Hide(); gone++; }
+            else if (!hide && f.isAway) { f.isAway = false; if (!f.Visible) { f.Show(); back++; } }
+        }
+        if (gone + back > 0) Log("panels following you: " + gone + " put away, " + back + " back");
     }
 
     // a solo window closed by the person: the tab goes back on the main bar
@@ -5975,7 +6049,7 @@ class DashForm : Form
             wins.Add(new Dictionary<string, object> { { "id", kv.Key }, { "name", nm }, { "a", kv.Value.SeePct }, { "hover", kv.Value.seeHover }, { "ghost", kv.Value.ghost } });
         }
         var js = new JavaScriptSerializer();
-        try { core.PostWebMessageAsString("{\"type\":\"popped\",\"tabs\":" + js.Serialize(open) + ",\"wins\":" + js.Serialize(wins) + ",\"groups\":" + js.Serialize(shut) + "}"); } catch { }
+        try { core.PostWebMessageAsString("{\"type\":\"popped\",\"tabs\":" + js.Serialize(open) + ",\"wins\":" + js.Serialize(wins) + ",\"groups\":" + js.Serialize(shut) + ",\"hidden\":" + (awayAll ? "true" : "false") + "}"); } catch { }
     }
 
     void CloseSolo() { closingSolo = true; Close(); }
@@ -5993,7 +6067,7 @@ class DashForm : Form
             dpr = Clamp(dpr, 0.5, 4);
             double oldW = natW;
             bool saved = cfg.winW > 0 && cfg.winH > 0;
-            natW = w * dpr; natH = h * dpr;
+            natW = w * dpr; natH = h * dpr; natFree = msg.Contains("\"free\":true");
             object o;
             if (d.TryGetValue("name", out o) && o != null && o.ToString().Length > 0 && o.ToString().Length <= 40)
             {
@@ -6003,6 +6077,7 @@ class DashForm : Form
             }
             if (WindowState != FormWindowState.Normal) WindowState = FormWindowState.Normal;
             double k = oldW > 0 && saved ? Width / oldW : saved ? Width / natW : 1;          // the scale it was at
+            if (natFree && saved) { Remember(); return; }
             k = Clamp(k, PANEL_MIN, PANEL_MAX);
             int iw = (int)Math.Round(natW * k), ih = (int)Math.Round(natH * k);
             if (iw != Width || ih != Height) Size = new Size(iw, ih);

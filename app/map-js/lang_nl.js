@@ -1299,4 +1299,47 @@ SHOWS THE PAGE AT THIS SIZE, INSIDE THE WINDOW YOU HAVE|TOONT DE PAGINA OP DEZE 
 FIT THIS WINDOW|PASSEND IN DIT VENSTER
 ITS COLOUR AND LOOK ARE BACK TO STOCK|KLEUR EN UITERLIJK ZIJN WEER STANDAARD
 NO ROOM FOR ITS STOCK SIZE HERE: RESET THIS PAGE PUTS ALL OF IT BACK|HIER IS GEEN RUIMTE VOOR DE STANDAARDGROOTTE: DEZE PAGINA HERSTELLEN ZET ALLES TERUG
+HOLD IT TO CHOOSE 5 OR 10 SECONDS|HOUD INGEDRUKT OM 5 OF 10 SECONDEN TE KIEZEN
+DOWNLOAD SPEED LIMIT|DOWNLOADLIMIET
+NO LIMIT|GEEN LIMIET
+UPDATES DOWNLOAD AS FAST AS THEY CAN|UPDATES DOWNLOADEN ZO SNEL MOGELIJK
+ABOUT {} MB A SECOND|ONGEVEER {} MB PER SECONDE
+TYPE A SPEED FIRST, LIKE 50|TYP EERST EEN SNELHEID, ZOALS 50
+THE PAGE FITS YOUR WINDOW AGAIN|DE PAGINA PAST WEER IN JE VENSTER
+SET|INSTELLEN
+ALWAYS ON SCREEN|ALTIJD IN BEELD
+✕ REMOVES A PART · + PUTS IT BACK|✕ HAALT EEN DEEL WEG · + ZET HET TERUG
+NOTHING TO REMOVE IN THIS ONE|HIER VALT NIETS WEG TE HALEN
+REMOVE PARTS|DELEN WEGHALEN
+POPPED-OUT PANELS HIDDEN · PRESS AGAIN TO BRING THEM BACK|VENSTERS VERBORGEN · DRUK NOG EENS OM ZE TERUG TE HALEN
+POPPED-OUT PANELS ARE BACK|DE VENSTERS ZIJN TERUG
+UTILITY 1|GEREEDSCHAP 1
+UTILITY 2|GEREEDSCHAP 2
+FIGURE|FIGUUR
+HEART LINE|HARTLIJN
+LOADOUT|UITRUSTING
+Your health|Je gezondheid
+Your heart rate and its line|Je hartslag en de lijn ervan
+What you're carrying|Wat je bij je draagt
+YOU ARE SOMEWHERE ON|JE BENT ERGENS OP
+YOU, SOMEWHERE ON {}|JIJ, ERGENS OP {}
+Head {} from your last spot|Koers {} vanaf je laatste plek
+{} LOCAL TIME|{} LOKALE TIJD
+SUNRISE IN ABOUT {}|ZONSOPGANG OVER ONGEVEER {}
+SUNSET IN ABOUT {}|ZONSONDERGANG OVER ONGEVEER {}
+THE SUN NEVER SETS HERE|HIER GAAT DE ZON NOOIT ONDER
+THE SUN NEVER RISES HERE|HIER KOMT DE ZON NOOIT OP
+DAY|DAG
+NIGHT|NACHT
+OPEN THIS PAGE IN ITS OWN WINDOW|OPEN DEZE PAGINA IN EEN EIGEN VENSTER
+MOVE, RESIZE AND REMOVE PANELS|PANELEN VERPLAATSEN, SCHALEN EN WEGHALEN
+ADD A PANEL FROM ANY PAGE|VOEG EEN PANEEL VAN ELKE PAGINA TOE
+SHOW YOUR POPPED-OUT PANELS|TOON JE LOSSE PANELEN
+HIDE YOUR POPPED-OUT PANELS|VERBERG JE LOSSE PANELEN
+HOLD FOR A SECOND TO UNLOCK THE SCREEN|HOUD EEN SECONDE VAST OM HET SCHERM TE ONTGRENDELEN
+COLOUR, SEE-THROUGH AND CORNERS|KLEUR, DOORZICHTIGHEID EN HOEKEN
+KEEP ON TOP|BOVENOP HOUDEN
+CLOSE THIS WINDOW|SLUIT DIT VENSTER
+GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|SPEL GESLOTEN · LOSSE PANELEN VERBORGEN · HET OOG HAALT ZE TERUG
+DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|DUBBELKLIK OM SPOONER SYSTEMS TE SLUITEN
 `,FIRST={terms:"VOOR JE BEGINT",screen:"SCHERM",sign:"INLOGGEN",alerts:"MELDINGEN",lang:"TAAL",langAuto:"Gekozen op basis van je Windows-taal. Je kunt het altijd wijzigen in Instellingen > TAAL.",langNote:"Je kunt het altijd wijzigen in Instellingen > TAAL.",screenTitle:"WAAR MOET HET KOMEN?",screenSub:"Je schermen, zoals Windows ze heeft ingedeeld. Kies er een, en dan hoe het daar verschijnt.",yourScreens:"JE SCHERMEN",identify:"HERKENNEN · TOON ELK NUMMER",suggestNote:"Voorgesteld: een 32:9-scherm van 2560 × 720 (een Xeneon Edge), dan een 32:9-scherm dat niet je hoofdscherm is. Zonder 32:9-scherm een zwevend venster.",howOn:"ZO VERSCHIJNT HET OP SCHERM {n}",fill:"SCHERM VULLEN",fillSub:"Het hele dashboard, van rand tot rand. Het best op een 32:9-touchscreen naast de game. COCKPITSLOT houdt je muis ervan af.",float:"ZWEVEND VENSTER",floatSub:"Een venster dat je kunt verplaatsen, van grootte veranderen en boven de game vastzetten. Het best met één scherm, of een scherm dat je ook voor andere dingen gebruikt.",mainWarn:"Dit is je hoofdscherm. Als je het vult, is de game niet meer te zien: kies ZWEVEND VENSTER of een ander scherm.",orientTitle:"HORIZONTAAL OF VERTICAAL",wide:"HORIZONTAAL",upright:"VERTICAAL",orientNote:"Verticaal maakt het venster van de app hoog: langs de zijkant van een groot scherm, of vullend op een scherm dat op zijn kant staat. Je kunt het altijd wijzigen in Instellingen > SCHERM.",signTitle:"LOG IN VOOR HET SOCIALE DEEL",signSub:"Al het andere werkt ook zonder: TE VOET, VLUCHT, GROND, MFD en KEYBINDS.",friends:"VRIENDEN",friendsSub:"Zie wie er online is en waar, en voeg mensen toe. Je lijst gaat mee naar een andere pc.",party:"PARTY",partySub:"De gezondheid, schepen en schilden van je crew.",lfg:"GROEP ZOEKEN",lfgSub:"Vind een crew, of plaats je eigen groep.",orgs:"ORGS",orgsSub:"Word lid of start er een in de tab ORG.",signNote:"Anderen zien je Star Citizen-naam, uitgelezen uit de game; Twitch of Discord is alleen te zien als klein teken. Inloggen gaat via je browser, dus de app ziet je wachtwoord nooit. De partyserver bewaart alleen je Twitch- of Discord-gebruikersnummer en -naam, je vriendcode en je vriendenlijst.",signWith:"INLOGGEN MET",linkNote:"Gebruik je later allebei, dan worden ze gekoppeld: één vriendenlijst, één org.",skip:"GEBRUIKEN ZONDER INLOGGEN",skipNote:"Je vrienden blijven dan op deze pc. Via Instellingen > SOCIAL EN ACCOUNT kun je later inloggen of het sociale deel uitzetten.",signedIn:"INGELOGD ✓",finishBrowser:"ROND AF IN JE BROWSER",opensBrowser:"OPENT JE BROWSER",loading:"LADEN…",alertsTitle:"MELDINGEN BOVENOP DE GAME",alertsSub:"Uitnodigingen, vriendschapsverzoeken en noodsignalen verschijnen boven in het gamescherm, zodat je weet dat je hier moet reageren.",overGame:"BOVENOP DE GAME",on:"AAN",off:"UIT",size:"GROOTTE",small:"KLEIN",medium:"MIDDEL",large:"GROOT",test:"TEST · TOON ER NU EEN IN DE GAME",alertsNote:"Je kunt er niet op klikken, en ze nemen nooit je muis of toetsenbord over. De game moet ervoor in Borderless draaien. Je kunt het altijd wijzigen in Instellingen > GAME-OVERLAY.",looks:"ZO ZIET HET ERUIT",sample:"<b>KESTREL</b> heeft je uitgenodigd voor een party · reageer op je Spooner-scherm",offNote:"Niets bovenop de game. Uitnodigingen verschijnen nog wel in de app.",accept:"IK GA AKKOORD",acceptNext:"IK GA AKKOORD · VOLGENDE",showHere:"HIER TONEN",finish:"KLAAR",next:"VOLGENDE",back:"TERUG",stepOf:"STAP {i} VAN {n}",changeScreen:"· ALTIJD TE WIJZIGEN IN INSTELLINGEN > SCHERM, OF VIA HET TRAYICOON",suggested:"VOORGESTELD",main:"HOOFD",scrTitle:"Scherm {n}: {w} x {h}",scrMain:", je hoofdscherm",toastSwitch:"WISSELEN - DE APP START OPNIEUW OP HET GEKOZEN SCHERM",toastWaitSign:"DE APP WISSELT ZODRA JE KLAAR BENT MET INLOGGEN",toastTest:"ER STAAT EEN TESTMELDING BOVENAAN JE HOOFDSCHERM",termsBody:["Spooner Systems is onofficieel en door fans gemaakt: het is niet verbonden aan Cloud Imperium of Corsair en wordt niet door hen aanbevolen of ondersteund, dus vraag er de support van CIG niet naar. Star Citizen, de schepen (ook de modellen), namen en alle andere content uit de game zijn van Cloud Imperium.","Het is gratis, nooit te koop, zonder garantie en in bèta: je gebruikt het op eigen risico, en je bent zelf verantwoordelijk voor het naleven van de voorwaarden van Star Citizen. Het wijzigt je game-instellingen en keybinds alleen als je op die knoppen drukt, en drukt keybinds alleen in als je op een knop tikt terwijl Star Citizen het voorste venster is. Door een patch van de game kunnen onderdelen stoppen met werken. Het verstuurt alleen iets voor party's, vrienden, groep zoeken, orgs, rapporten die je zelf verstuurt en het controleren op updates. Als je OP EEN ANDER APPARAAT aanzet, kunnen apparaten die je op je eigen netwerk toevoegt het dash ook tonen, en de knoppen indrukken zodra je dat toestaat.","De volledige voorwaarden, en precies wat je pc verlaat, staan in het bestand LICENSE in de appmap. Dat is in het Engels, en de Engelse voorwaarden gelden. Deze tekst blijft staan in Instellingen > HULP EN UPDATES > INFO."]};

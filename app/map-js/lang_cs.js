@@ -1299,4 +1299,47 @@ SHOWS THE PAGE AT THIS SIZE, INSIDE THE WINDOW YOU HAVE|UKÁŽE STRÁNKU V TÉTO
 FIT THIS WINDOW|PŘIZPŮSOBIT TOMUTO OKNU
 ITS COLOUR AND LOOK ARE BACK TO STOCK|BARVA A VZHLED JSOU ZASE VÝCHOZÍ
 NO ROOM FOR ITS STOCK SIZE HERE: RESET THIS PAGE PUTS ALL OF IT BACK|PRO VÝCHOZÍ VELIKOST TU NENÍ MÍSTO: OBNOVIT TUTO STRÁNKU VRÁTÍ VŠECHNO
+HOLD IT TO CHOOSE 5 OR 10 SECONDS|PODRŽ A VYBER 5 NEBO 10 SEKUND
+DOWNLOAD SPEED LIMIT|LIMIT STAHOVÁNÍ
+NO LIMIT|BEZ LIMITU
+UPDATES DOWNLOAD AS FAST AS THEY CAN|AKTUALIZACE SE STAHUJÍ PLNOU RYCHLOSTÍ
+ABOUT {} MB A SECOND|ASI {} MB ZA SEKUNDU
+TYPE A SPEED FIRST, LIKE 50|NEJDŘÍV NAPIŠ RYCHLOST, TŘEBA 50
+THE PAGE FITS YOUR WINDOW AGAIN|STRÁNKA SE ZASE PŘIZPŮSOBÍ OKNU
+SET|NASTAVIT
+ALWAYS ON SCREEN|VŽDY NA OBRAZOVCE
+✕ REMOVES A PART · + PUTS IT BACK|✕ ODEBERE ČÁST · + VRÁTÍ JI
+NOTHING TO REMOVE IN THIS ONE|TADY NENÍ CO ODEBRAT
+REMOVE PARTS|ODEBRAT ČÁSTI
+POPPED-OUT PANELS HIDDEN · PRESS AGAIN TO BRING THEM BACK|OKNA SKRYTA · DALŠÍM STISKEM JE VRÁTÍŠ
+POPPED-OUT PANELS ARE BACK|OKNA JSOU ZPĚT
+UTILITY 1|NÁSTROJ 1
+UTILITY 2|NÁSTROJ 2
+FIGURE|POSTAVA
+HEART LINE|KŘIVKA TEPU
+LOADOUT|VÝBAVA
+Your health|Tvoje zdraví
+Your heart rate and its line|Tvůj tep a jeho křivka
+What you're carrying|Co máš u sebe
+YOU ARE SOMEWHERE ON|JSI NĚKDE NA
+YOU, SOMEWHERE ON {}|TY, NĚKDE NA {}
+Head {} from your last spot|Kurz {} od tvého posledního místa
+{} LOCAL TIME|{} MÍSTNÍHO ČASU
+SUNRISE IN ABOUT {}|VÝCHOD SLUNCE ASI ZA {}
+SUNSET IN ABOUT {}|ZÁPAD SLUNCE ASI ZA {}
+THE SUN NEVER SETS HERE|SLUNCE TU NIKDY NEZAPADÁ
+THE SUN NEVER RISES HERE|SLUNCE TU NIKDY NEVYCHÁZÍ
+DAY|DEN
+NIGHT|NOC
+OPEN THIS PAGE IN ITS OWN WINDOW|OTEVŘÍT TUTO STRÁNKU VE VLASTNÍM OKNĚ
+MOVE, RESIZE AND REMOVE PANELS|PŘESUNOUT, ZMĚNIT VELIKOST A ODEBRAT PANELY
+ADD A PANEL FROM ANY PAGE|PŘIDAT PANEL Z LIBOVOLNÉ STRÁNKY
+SHOW YOUR POPPED-OUT PANELS|ZOBRAZIT TVÁ OKNA
+HIDE YOUR POPPED-OUT PANELS|SKRÝT TVÁ OKNA
+HOLD FOR A SECOND TO UNLOCK THE SCREEN|PODRŽ SEKUNDU PRO ODEMČENÍ OBRAZOVKY
+COLOUR, SEE-THROUGH AND CORNERS|BARVA, PRŮHLEDNOST A ROHY
+KEEP ON TOP|DRŽET NAVRCHU
+CLOSE THIS WINDOW|ZAVŘÍT TOTO OKNO
+GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|HRA ZAVŘENA · OKNA SKRYTA · OKO JE VRÁTÍ
+DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|DVOJKLIKEM ZAVŘEŠ SPOONER SYSTEMS
 `,FIRST={terms:"NEŽ ZAČNEŠ",screen:"OBRAZOVKA",sign:"PŘIHLÁŠENÍ",alerts:"OZNÁMENÍ",lang:"JAZYK",langAuto:"Vybráno podle jazyka Windows. Kdykoli ho změníš v Nastavení > JAZYK.",langNote:"Kdykoli ho změníš v Nastavení > JAZYK.",screenTitle:"KDE SE MÁ ZOBRAZIT?",screenSub:"Tvoje obrazovky tak, jak je má uspořádané Windows. Vyber jednu a pak, jak se na ní aplikace zobrazí.",yourScreens:"TVOJE OBRAZOVKY",identify:"ROZPOZNAT · UKÁZAT ČÍSLA",suggestNote:"Doporučení: obrazovka 32:9 s rozlišením 2560 × 720 (Xeneon Edge), pak obrazovka 32:9, která není tvoje hlavní. Bez obrazovky 32:9 plovoucí okno.",howOn:"JAK SE ZOBRAZÍ NA OBRAZOVCE {n}",fill:"VYPLNIT OBRAZOVKU",fillSub:"Celý dashboard od okraje k okraji. Nejlepší na dotykové obrazovce 32:9 vedle hry. COCKPIT LOCK na ni nepustí myš.",float:"PLOVOUCÍ OKNO",floatSub:"Okno, které můžeš přesouvat, měnit mu velikost a připnout ho nad hru. Nejlepší s jednou obrazovkou nebo s obrazovkou, kterou používáš i na jiné věci.",mainWarn:"Tohle je tvoje hlavní obrazovka. Když ji vyplníš, zakryješ hru: zvol PLOVOUCÍ OKNO nebo jinou obrazovku.",orientTitle:"HORIZONTÁLNĚ, NEBO VERTIKÁLNĚ",wide:"HORIZONTÁLNÍ",upright:"VERTIKÁLNÍ",orientNote:"Vertikální udělá okno aplikace vysoké: u kraje velké obrazovky, nebo přes celou obrazovku postavenou na výšku. Kdykoli to změníš v Nastavení > OBRAZOVKA.",signTitle:"PŘIHLAS SE PRO KOMUNITNÍ FUNKCE",signSub:"Všechno ostatní funguje i bez toho: PĚŠKY, LET, VOZIDLO, MFD a KLÁVESY.",friends:"PŘÁTELÉ",friendsSub:"Uvidíš, kdo je online a kde, a můžeš přidávat lidi. Seznam se přenese i na jiné PC.",party:"SKUPINA",partySub:"Zdraví, lodě a štíty tvojí posádky.",lfg:"HLEDÁNÍ SKUPINY",lfgSub:"Najdi si posádku nebo nabídni vlastní skupinu.",orgs:"ORGANIZACE",orgsSub:"Přidej se k nějaké nebo založ vlastní na kartě ORG.",signNote:"Ostatní vidí tvoje jméno ze Star Citizen, načtené ze hry; Twitch nebo Discord se ukáže jen jako malá značka. Přihlášení se otevře v prohlížeči, takže aplikace nikdy neuvidí tvoje heslo. Server skupin si ukládá jen tvoje uživatelské číslo a jméno z Twitche nebo Discordu, tvůj kód přítele a seznam přátel.",signWith:"PŘIHLÁSIT SE PŘES",linkNote:"Když později použiješ oba, propojí se: jeden seznam přátel, jedna organizace.",skip:"POUŽÍVAT BEZ PŘIHLÁŠENÍ",skipNote:"Přátelé pak zůstanou na tomto PC. V Nastavení > KOMUNITA A ÚČET se můžeš přihlásit později nebo komunitní funkce vypnout.",signedIn:"PŘIHLÁŠENO ✓",finishBrowser:"DOKONČI V PROHLÍŽEČI",opensBrowser:"OTEVŘE PROHLÍŽEČ",loading:"NAČÍTÁNÍ…",alertsTitle:"OZNÁMENÍ NAD HROU",alertsSub:"Pozvánky, žádosti o přátelství a SOS signály vyskočí nahoře na obrazovce hry, ať víš, že máš odpovědět tady.",overGame:"NAD HROU",on:"ZAP.",off:"VYP.",size:"VELIKOST",small:"MALÁ",medium:"STŘEDNÍ",large:"VELKÁ",test:"TEST · UKÁZAT JEDNO TEĎ VE HŘE",alertsNote:"Nedá se na ně kliknout a nikdy ti nevezmou myš ani klávesnici. Hra musí běžet v režimu Borderless. Kdykoli to změníš v Nastavení > HERNÍ OVERLAY.",looks:"JAK TO VYPADÁ",sample:"<b>KESTREL</b> tě zve do skupiny · odpověz na obrazovce Spooner",offNote:"Nad hrou se nic neukáže. Pozvánky uvidíš dál v aplikaci.",accept:"SOUHLASÍM",acceptNext:"SOUHLASÍM · DALŠÍ",showHere:"ZOBRAZIT TADY",finish:"DOKONČIT",next:"DALŠÍ",back:"ZPĚT",stepOf:"KROK {i} Z {n}",changeScreen:"· KDYKOLI ZMĚNÍŠ V NASTAVENÍ > OBRAZOVKA NEBO PŘES TRAY IKONU",suggested:"DOPORUČENO",main:"HLAVNÍ",scrTitle:"Obrazovka {n}: {w} x {h}",scrMain:", tvoje hlavní obrazovka",toastSwitch:"PŘEPÍNÁNÍ - APLIKACE SE RESTARTUJE NA VYBRANÉ OBRAZOVCE",toastWaitSign:"APLIKACE SE PŘEPNE, AŽ DOKONČÍŠ PŘIHLÁŠENÍ",toastTest:"NAHOŘE NA HLAVNÍ OBRAZOVCE SE UKAZUJE TESTOVACÍ OZNÁMENÍ",termsBody:["Spooner Systems je neoficiální fanouškovský projekt: není spojený s Cloud Imperium ani Corsair a ani jedna z těchto firem ho neschvaluje ani nepodporuje, takže se na něj prosím neptej podpory CIG. Star Citizen, jeho lodě (včetně modelů), názvy a veškerý další herní obsah patří Cloud Imperium.","Je zdarma, nikdy nebude na prodej, je poskytován tak, jak je, a je to beta: používáš ho na vlastní riziko a dodržování podmínek Star Citizen je na tobě. Nastavení hry a klávesy mění, jen když stiskneš příslušná tlačítka, a klávesy mačká, jen když klepneš na tlačítko a Star Citizen je v popředí. Herní patch může některé části vyřadit z provozu. Data odesílá jen kvůli skupinám, přátelům, hledání skupiny, organizacím, hlášením, která se rozhodneš poslat, a kontrole aktualizací. Když zapneš NA JINÉM ZAŘÍZENÍ, zařízení, která přidáš ve své vlastní síti, mohou panel také zobrazit a mačkat jeho tlačítka, jakmile to povolíš.","Úplné podmínky a přesný seznam toho, co opouští tvoje PC, najdeš v souboru LICENSE ve složce aplikace. Je v angličtině a platí anglické znění podmínek. Tato poznámka zůstává v Nastavení > POMOC A AKTUALIZACE > O APLIKACI."]};

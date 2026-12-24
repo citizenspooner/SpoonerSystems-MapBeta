@@ -1299,4 +1299,47 @@ SHOWS THE PAGE AT THIS SIZE, INSIDE THE WINDOW YOU HAVE|POKAZUJE STRONĘ W TYM R
 FIT THIS WINDOW|DOPASUJ DO TEGO OKNA
 ITS COLOUR AND LOOK ARE BACK TO STOCK|KOLOR I WYGLĄD SĄ ZNÓW DOMYŚLNE
 NO ROOM FOR ITS STOCK SIZE HERE: RESET THIS PAGE PUTS ALL OF IT BACK|BRAK TU MIEJSCA NA DOMYŚLNY ROZMIAR: PRZYWRÓĆ TĘ STRONĘ PRZYWRACA WSZYSTKO
+HOLD IT TO CHOOSE 5 OR 10 SECONDS|PRZYTRZYMAJ, ABY WYBRAĆ 5 LUB 10 SEKUND
+DOWNLOAD SPEED LIMIT|LIMIT POBIERANIA
+NO LIMIT|BEZ LIMITU
+UPDATES DOWNLOAD AS FAST AS THEY CAN|AKTUALIZACJE POBIERAJĄ SIĘ Z PEŁNĄ PRĘDKOŚCIĄ
+ABOUT {} MB A SECOND|OKOŁO {} MB NA SEKUNDĘ
+TYPE A SPEED FIRST, LIKE 50|NAJPIERW WPISZ PRĘDKOŚĆ, NP. 50
+THE PAGE FITS YOUR WINDOW AGAIN|STRONA ZNÓW PASUJE DO OKNA
+SET|USTAW
+ALWAYS ON SCREEN|ZAWSZE NA EKRANIE
+✕ REMOVES A PART · + PUTS IT BACK|✕ USUWA CZĘŚĆ · + PRZYWRACA JĄ
+NOTHING TO REMOVE IN THIS ONE|TU NIE MA CZEGO USUNĄĆ
+REMOVE PARTS|USUŃ CZĘŚCI
+POPPED-OUT PANELS HIDDEN · PRESS AGAIN TO BRING THEM BACK|OKNA UKRYTE · NACIŚNIJ JESZCZE RAZ, ABY JE PRZYWRÓCIĆ
+POPPED-OUT PANELS ARE BACK|OKNA WRÓCIŁY
+UTILITY 1|NARZĘDZIE 1
+UTILITY 2|NARZĘDZIE 2
+FIGURE|POSTAĆ
+HEART LINE|LINIA TĘTNA
+LOADOUT|WYPOSAŻENIE
+Your health|Twoje zdrowie
+Your heart rate and its line|Twoje tętno i jego linia
+What you're carrying|Co masz przy sobie
+YOU ARE SOMEWHERE ON|JESTEŚ GDZIEŚ NA
+YOU, SOMEWHERE ON {}|TY, GDZIEŚ NA {}
+Head {} from your last spot|Kurs {} od ostatniego punktu
+{} LOCAL TIME|{} CZASU LOKALNEGO
+SUNRISE IN ABOUT {}|WSCHÓD SŁOŃCA ZA OKOŁO {}
+SUNSET IN ABOUT {}|ZACHÓD SŁOŃCA ZA OKOŁO {}
+THE SUN NEVER SETS HERE|SŁOŃCE NIGDY TU NIE ZACHODZI
+THE SUN NEVER RISES HERE|SŁOŃCE NIGDY TU NIE WSCHODZI
+DAY|DZIEŃ
+NIGHT|NOC
+OPEN THIS PAGE IN ITS OWN WINDOW|OTWÓRZ TĘ STRONĘ W OSOBNYM OKNIE
+MOVE, RESIZE AND REMOVE PANELS|PRZESUWAJ, SKALUJ I USUWAJ PANELE
+ADD A PANEL FROM ANY PAGE|DODAJ PANEL Z DOWOLNEJ STRONY
+SHOW YOUR POPPED-OUT PANELS|POKAŻ SWOJE OKNA
+HIDE YOUR POPPED-OUT PANELS|UKRYJ SWOJE OKNA
+HOLD FOR A SECOND TO UNLOCK THE SCREEN|PRZYTRZYMAJ SEKUNDĘ, ABY ODBLOKOWAĆ EKRAN
+COLOUR, SEE-THROUGH AND CORNERS|KOLOR, PRZEZROCZYSTOŚĆ I ROGI
+KEEP ON TOP|ZAWSZE NA WIERZCHU
+CLOSE THIS WINDOW|ZAMKNIJ TO OKNO
+GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|GRA ZAMKNIĘTA · OKNA UKRYTE · OKO JE PRZYWRACA
+DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|KLIKNIJ DWUKROTNIE, ABY ZAMKNĄĆ SPOONER SYSTEMS
 `,FIRST={terms:"ZANIM ZACZNIESZ",screen:"EKRAN",sign:"ZALOGUJ SIĘ",alerts:"POWIADOMIENIA",lang:"JĘZYK",langAuto:"Wybrany według języka Windows. Możesz go zmienić w każdej chwili w Ustawienia > JĘZYK.",langNote:"Możesz go zmienić w każdej chwili w Ustawienia > JĘZYK.",screenTitle:"GDZIE MA SIĘ WYŚWIETLAĆ?",screenSub:"Twoje ekrany w układzie z Windows. Wybierz jeden, a potem sposób wyświetlania.",yourScreens:"TWOJE EKRANY",identify:"ROZPOZNAJ · POKAŻ NUMERY EKRANÓW",suggestNote:"Sugestia: ekran 32:9 o rozdzielczości 2560 × 720 (Xeneon Edge), potem ekran 32:9, który nie jest główny. Bez ekranu 32:9: pływające okno.",howOn:"JAK WYŚWIETLAĆ NA EKRANIE {n}",fill:"WYPEŁNIJ EKRAN",fillSub:"Cały dashboard, od krawędzi do krawędzi. Najlepsze na ekranie dotykowym 32:9 obok gry. BLOKADA KOKPITU nie wpuszcza na niego myszy.",float:"PŁYWAJĄCE OKNO",floatSub:"Okno, które możesz przesuwać, skalować i przypiąć nad grą. Najlepsze przy jednym ekranie lub ekranie używanym też do innych rzeczy.",mainWarn:"To twój główny ekran. Wypełnienie go zasłoni grę: wybierz PŁYWAJĄCE OKNO albo inny ekran.",orientTitle:"POZIOMO CZY PIONOWO",wide:"POZIOMO",upright:"PIONOWO",orientNote:"W pionie okno aplikacji jest wysokie: z boku dużego ekranu albo na całym ekranie ustawionym pionowo. Możesz to zmienić w każdej chwili w Ustawienia > EKRAN.",signTitle:"ZALOGUJ SIĘ DO FUNKCJI SOCIAL",signSub:"Cała reszta działa bez tego: PIESZO, LOT, POJAZDY, MFD i KLAWISZE.",friends:"ZNAJOMI",friendsSub:"Zobacz, kto jest online i gdzie, i dodawaj ludzi. Twoja lista przejdzie z tobą na inny PC.",party:"DRUŻYNA",partySub:"Zdrowie, statki i tarcze twojej załogi.",lfg:"SZUKANIE GRUPY",lfgSub:"Znajdź załogę albo ogłoś własną grupę.",orgs:"ORGANIZACJE",orgsSub:"Dołącz do organizacji albo załóż własną na karcie ORG.",signNote:"Inni widzą twoją nazwę ze Star Citizen, odczytaną z gry; Twitch lub Discord to tylko mały znaczek. Logowanie otwiera się w przeglądarce, więc aplikacja nigdy nie widzi twojego hasła. Serwer drużyn przechowuje tylko twój numer i nazwę użytkownika Twitch lub Discord, twój kod znajomego i listę znajomych.",signWith:"ZALOGUJ SIĘ PRZEZ",linkNote:"Użyj później obu, a zostaną połączone: jedna lista znajomych, jedna organizacja.",skip:"UŻYWAJ BEZ LOGOWANIA",skipNote:"Znajomi zostaną wtedy tylko na tym PC. W Ustawienia > SOCIAL I KONTO zalogujesz się później albo wyłączysz funkcje social.",signedIn:"ZALOGOWANO ✓",finishBrowser:"DOKOŃCZ W PRZEGLĄDARCE",opensBrowser:"OTWIERA PRZEGLĄDARKĘ",loading:"ŁADOWANIE…",alertsTitle:"POWIADOMIENIA NA EKRANIE GRY",alertsSub:"Zaproszenia, prośby o dodanie do znajomych i sygnały SOS pojawiają się u góry ekranu gry, więc wiesz, że trzeba odpowiedzieć tutaj.",overGame:"NA EKRANIE GRY",on:"WŁ.",off:"WYŁ.",size:"ROZMIAR",small:"MAŁY",medium:"ŚREDNI",large:"DUŻY",test:"TEST · POKAŻ JEDNO TERAZ W GRZE",alertsNote:"Nie da się ich kliknąć i nigdy nie przejmują myszy ani klawiatury. Gra musi działać w trybie Borderless. Możesz to zmienić w każdej chwili w Ustawienia > NAKŁADKA W GRZE.",looks:"JAK TO WYGLĄDA",sample:"<b>KESTREL</b> zaprasza cię do drużyny · odpowiedz na ekranie Spooner",offNote:"Nic na ekranie gry. Zaproszenia nadal pojawiają się w aplikacji.",accept:"AKCEPTUJĘ",acceptNext:"AKCEPTUJĘ · DALEJ",showHere:"POKAŻ TUTAJ",finish:"ZAKOŃCZ",next:"DALEJ",back:"WSTECZ",stepOf:"KROK {i} Z {n}",changeScreen:"· ZMIENISZ TO W KAŻDEJ CHWILI W USTAWIENIA > EKRAN LUB IKONĄ W ZASOBNIKU",suggested:"SUGEROWANY",main:"GŁÓWNY",scrTitle:"Ekran {n}: {w} x {h}",scrMain:", twój główny ekran",toastSwitch:"PRZEŁĄCZANIE - APLIKACJA URUCHOMI SIĘ PONOWNIE NA WYBRANYM EKRANIE",toastWaitSign:"APLIKACJA PRZEŁĄCZY SIĘ, GDY SKOŃCZYSZ LOGOWANIE",toastTest:"U GÓRY GŁÓWNEGO EKRANU WIDAĆ POWIADOMIENIE TESTOWE",termsBody:["Spooner Systems to nieoficjalna aplikacja stworzona przez fanów: nie jest powiązana z Cloud Imperium ani Corsair, a firmy te jej nie polecają ani nie wspierają, więc nie pytaj o nią supportu CIG. Star Citizen, jego statki (łącznie z modelami), nazwy i cała pozostała zawartość gry należą do Cloud Imperium.","Jest darmowa, nigdy nie będzie na sprzedaż, jest w wersji beta i udostępniana bez gwarancji: używasz jej na własne ryzyko, a przestrzeganie warunków Star Citizen zależy od ciebie. Zmienia ustawienia gry i przypisanie klawiszy tylko wtedy, gdy naciśniesz odpowiednie przyciski, a klawisze wciska tylko wtedy, gdy dotkniesz przycisku, a Star Citizen jest na wierzchu. Patch do gry może sprawić, że część funkcji przestanie działać. Wysyła dane tylko na potrzeby drużyn, znajomych, szukania grupy, organizacji, raportów, które zdecydujesz się wysłać, i sprawdzania aktualizacji. Jeśli włączysz NA INNYM URZĄDZENIU, urządzenia dodane przez ciebie w twojej własnej sieci też mogą pokazywać panel i naciskać jego przyciski, gdy na to zezwolisz.","Pełne warunki i dokładna lista tego, co opuszcza twój PC, są w pliku LICENSE w folderze aplikacji. Jest on po angielsku i obowiązują warunki w języku angielskim. Ta informacja pozostaje w Ustawienia > POMOC I AKTUALIZACJE > O APLIKACJI."]};

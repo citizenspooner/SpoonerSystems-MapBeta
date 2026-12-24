@@ -1299,4 +1299,47 @@ SHOWS THE PAGE AT THIS SIZE, INSIDE THE WINDOW YOU HAVE|SAYFAYI BU BOYUTTA, ŞU 
 FIT THIS WINDOW|BU PENCEREYE SIĞDIR
 ITS COLOUR AND LOOK ARE BACK TO STOCK|RENGİ VE GÖRÜNÜMÜ VARSAYILANA DÖNDÜ
 NO ROOM FOR ITS STOCK SIZE HERE: RESET THIS PAGE PUTS ALL OF IT BACK|VARSAYILAN BOYUTU İÇİN BURADA YER YOK: BU SAYFAYI SIFIRLA HER ŞEYİ GERİ GETİRİR
+HOLD IT TO CHOOSE 5 OR 10 SECONDS|5 VEYA 10 SANİYE SEÇMEK İÇİN BASILI TUT
+DOWNLOAD SPEED LIMIT|İNDİRME HIZI SINIRI
+NO LIMIT|SINIR YOK
+UPDATES DOWNLOAD AS FAST AS THEY CAN|GÜNCELLEMELER OLABİLDİĞİNCE HIZLI İNER
+ABOUT {} MB A SECOND|SANİYEDE YAKLAŞIK {} MB
+TYPE A SPEED FIRST, LIKE 50|ÖNCE BİR HIZ YAZ, ÖRNEĞİN 50
+THE PAGE FITS YOUR WINDOW AGAIN|SAYFA YENİDEN PENCERENE SIĞIYOR
+SET|AYARLA
+ALWAYS ON SCREEN|HEP EKRANDA
+✕ REMOVES A PART · + PUTS IT BACK|✕ PARÇAYI KALDIRIR · + GERİ GETİRİR
+NOTHING TO REMOVE IN THIS ONE|BUNDA KALDIRILACAK BİR ŞEY YOK
+REMOVE PARTS|PARÇALARI KALDIR
+POPPED-OUT PANELS HIDDEN · PRESS AGAIN TO BRING THEM BACK|PENCERELER GİZLENDİ · GERİ GETİRMEK İÇİN TEKRAR BAS
+POPPED-OUT PANELS ARE BACK|PENCERELER GERİ GELDİ
+UTILITY 1|ALET 1
+UTILITY 2|ALET 2
+FIGURE|FİGÜR
+HEART LINE|NABIZ ÇİZGİSİ
+LOADOUT|TEÇHİZAT
+Your health|Sağlığın
+Your heart rate and its line|Nabzın ve çizgisi
+What you're carrying|Üzerinde taşıdıkların
+YOU ARE SOMEWHERE ON|BULUNDUĞUN YER
+YOU, SOMEWHERE ON {}|SEN, {} ÜZERİNDE BİR YERDE
+Head {} from your last spot|Son noktandan {} yönüne git
+{} LOCAL TIME|YEREL SAAT {}
+SUNRISE IN ABOUT {}|GÜN DOĞUMUNA YAKLAŞIK {}
+SUNSET IN ABOUT {}|GÜN BATIMINA YAKLAŞIK {}
+THE SUN NEVER SETS HERE|GÜNEŞ BURADA HİÇ BATMAZ
+THE SUN NEVER RISES HERE|GÜNEŞ BURADA HİÇ DOĞMAZ
+DAY|GÜNDÜZ
+NIGHT|GECE
+OPEN THIS PAGE IN ITS OWN WINDOW|BU SAYFAYI KENDİ PENCERESİNDE AÇ
+MOVE, RESIZE AND REMOVE PANELS|PANELLERİ TAŞI, BOYUTLANDIR VE KALDIR
+ADD A PANEL FROM ANY PAGE|HERHANGİ BİR SAYFADAN PANEL EKLE
+SHOW YOUR POPPED-OUT PANELS|AYRI PENCERELERİNİ GÖSTER
+HIDE YOUR POPPED-OUT PANELS|AYRI PENCERELERİNİ GİZLE
+HOLD FOR A SECOND TO UNLOCK THE SCREEN|EKRANIN KİLİDİNİ AÇMAK İÇİN BİR SANİYE BASILI TUT
+COLOUR, SEE-THROUGH AND CORNERS|RENK, SAYDAMLIK VE KÖŞELER
+KEEP ON TOP|ÜSTTE TUT
+CLOSE THIS WINDOW|BU PENCEREYİ KAPAT
+GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|OYUN KAPANDI · PENCERELER GİZLENDİ · GÖZ ONLARI GERİ GETİRİR
+DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|SPOONER SYSTEMS'İ KAPATMAK İÇİN ÇİFT TIKLA
 `,FIRST={terms:"BAŞLAMADAN ÖNCE",screen:"EKRAN",sign:"GİRİŞ YAP",alerts:"BİLDİRİMLER",lang:"DİL",langAuto:"Windows dilinden seçildi. İstediğin zaman Ayarlar > DİL bölümünden değiştirebilirsin.",langNote:"İstediğin zaman Ayarlar > DİL bölümünden değiştirebilirsin.",screenTitle:"NEREDE GÖRÜNSÜN?",screenSub:"Ekranların, Windows'taki yerleşimiyle. Birini seç, sonra orada nasıl görüneceğini belirle.",yourScreens:"EKRANLARIN",identify:"TANI · HER NUMARAYI GÖSTER",suggestNote:"Öneri: 2560 × 720 çözünürlüklü 32:9 bir ekran (Xeneon Edge), yoksa ana ekranın olmayan 32:9 bir ekran. 32:9 ekran yoksa kayan pencere.",howOn:"EKRAN {n} ÜZERİNDE NASIL GÖRÜNSÜN",fill:"EKRANI KAPLA",fillSub:"Kenardan kenara tüm pano. En iyisi, oyunun yanındaki 32:9 bir dokunmatik ekran. COCKPIT LOCK fareni ondan uzak tutar.",float:"KAYAN PENCERE",floatSub:"Taşıyıp boyutlandırabildiğin, oyunun üstüne sabitleyebildiğin bir pencere. Tek ekranın varsa ya da ekranı başka işler için de kullanıyorsan en iyisi.",mainWarn:"Bu senin ana ekranın. Kaplarsan oyunu örter: KAYAN PENCERE'yi ya da başka bir ekranı seç.",orientTitle:"YATAY YA DA DİKEY",wide:"YATAY",upright:"DİKEY",orientNote:"Dikey, uygulamanın penceresini uzun yapar: büyük bir ekranın kenarında ya da dik duran bir ekranı kaplayacak şekilde. İstediğin zaman Ayarlar > EKRAN bölümünden değiştirebilirsin.",signTitle:"SOSYAL ÖZELLİKLER İÇİN GİRİŞ YAP",signSub:"Geri kalan her şey giriş yapmadan da çalışır: YAYA, UÇUŞ, KARA, MFD ve TUŞLAR.",friends:"ARKADAŞLAR",friendsSub:"Kimin çevrimiçi ve nerede olduğunu gör, yeni kişiler ekle. Listen başka bir bilgisayara da seninle gelir.",party:"PARTİ",partySub:"Mürettebatının sağlığı, gemileri ve kalkanları.",lfg:"GRUP ARAMA",lfgSub:"Bir mürettebat bul ya da kendi grubunu ilan et.",orgs:"ORGLAR",orgsSub:"ORG sekmesinde birine katıl ya da yenisini kur.",signNote:"Diğerleri, oyundan okunan Star Citizen adını görür; Twitch ya da Discord yalnızca küçük bir işaret olarak görünür. Giriş tarayıcında açılır, yani uygulama parolanı asla görmez. Parti sunucusu yalnızca Twitch ya da Discord kullanıcı numaranı ve adını, arkadaş kodunu ve arkadaş listeni saklar.",signWith:"ŞUNUNLA GİRİŞ YAP",linkNote:"Sonradan ikisini de kullanırsan birbirine bağlanırlar: tek arkadaş listesi, tek org.",skip:"GİRİŞ YAPMADAN KULLAN",skipNote:"O zaman arkadaşların bu bilgisayarda kalır. Ayarlar > SOSYAL VE HESAP bölümünden sonra giriş yapabilir ya da sosyal özellikleri kapatabilirsin.",signedIn:"GİRİŞ YAPILDI ✓",finishBrowser:"TARAYICINDA TAMAMLA",opensBrowser:"TARAYICINI AÇAR",loading:"YÜKLENİYOR…",alertsTitle:"OYUNUN ÜSTÜNDE BİLDİRİMLER",alertsSub:"Davetler, arkadaşlık istekleri ve imdat çağrıları oyun ekranının üst kısmında belirir; böylece buradan yanıtlaman gerektiğini bilirsin.",overGame:"OYUNUN ÜSTÜNDE",on:"AÇIK",off:"KAPALI",size:"BOYUT",small:"KÜÇÜK",medium:"ORTA",large:"BÜYÜK",test:"TEST · ŞİMDİ OYUNDA BİR TANE GÖSTER",alertsNote:"Onlara tıklayamazsın; fareni ya da klavyeni de asla ele geçirmezler. Oyunun Borderless modunda olması gerekir. İstediğin zaman Ayarlar > OYUN KATMANI bölümünden değiştirebilirsin.",looks:"NASIL GÖRÜNÜR",sample:"<b>KESTREL</b> seni bir partiye davet etti · Spooner ekranından yanıtla",offNote:"Oyunun üstünde hiçbir şey çıkmaz. Davetler yine uygulamada görünür.",accept:"KABUL EDİYORUM",acceptNext:"KABUL EDİYORUM · İLERİ",showHere:"BURADA GÖSTER",finish:"BİTİR",next:"İLERİ",back:"GERİ",stepOf:"ADIM {i} / {n}",changeScreen:"· İSTEDİĞİN ZAMAN AYARLAR > EKRAN BÖLÜMÜNDEN YA DA TEPSİ SİMGESİNDEN DEĞİŞTİR",suggested:"ÖNERİLEN",main:"ANA",scrTitle:"Ekran {n}: {w} x {h}",scrMain:", ana ekranın",toastSwitch:"GEÇİLİYOR - UYGULAMA SEÇTİĞİN EKRANDA YENİDEN BAŞLIYOR",toastWaitSign:"GİRİŞİ TAMAMLADIĞINDA UYGULAMA GEÇİŞ YAPACAK",toastTest:"ANA EKRANININ ÜSTÜNDE BİR TEST BİLDİRİMİ GÖRÜNÜYOR",termsBody:["Spooner Systems resmî değildir, hayran yapımıdır: Cloud Imperium ya da Corsair ile bağlantılı değildir, onlar tarafından onaylanmaz veya desteklenmez; bu yüzden lütfen CIG desteğine bunu sorma. Star Citizen, gemileri (modelleri dahil), adları ve diğer tüm oyun içeriği Cloud Imperium'a aittir.","Ücretsizdir, asla satılmaz, olduğu gibi sunulur ve betadır: kendi sorumluluğunda kullanırsın ve Star Citizen'ın kendi koşullarına uymak sana aittir. Oyun ayarlarını ve tuş atamalarını yalnızca ilgili düğmelere bastığında değiştirir; tuşlara da yalnızca Star Citizen öndeyken bir düğmeye dokunduğunda basar. Bir oyun yaması bazı bölümlerini çalışmaz hâle getirebilir. Yalnızca partiler, arkadaşlar, grup arama, orglar, göndermeyi seçtiğin raporlar ve güncelleme denetimleri için veri gönderir. BAŞKA CİHAZDA KULLAN'ı açarsan, kendi ağında eklediğin cihazlar da paneli gösterebilir ve sen izin verince düğmelerine basabilir.","Koşulların tamamı ve bilgisayarından tam olarak nelerin çıktığı, uygulama klasöründeki LICENSE dosyasında yazar. Dosya İngilizcedir ve İngilizce koşullar geçerlidir. Bu not Ayarlar > YARDIM VE GÜNCELLEMELER > HAKKINDA bölümünde kalır."]};
