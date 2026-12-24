@@ -3494,6 +3494,7 @@ class Settings
     public bool overlay = true;            // the game overlay: invites and beacons over the game (1 Dec); asked on first start, tray to change
     public string overlaySize = "m";       // s / m / l (Settings > ON-SCREEN NOTIFICATIONS)
     public bool spot = false;              // MAP > EXACT SPOT: your position read off the display info (22 Dec); off until switched on
+    public bool filled = false;            // filled with a double-click on the top bar, kept for the next start
     public bool scan = false;              // MINING > AUTO-READ: the scan number read off the screen (13 Dec); off until switched on
     public string bind = "";               // the service's address: "127.0.0.1" keeps it to this PC; empty = its own default
     public string wide = "";               // SCREEN SHAPE: the wide window VERTICAL left, to go back to: "x,y,w,h,filled,mode,monitor"
@@ -3567,7 +3568,7 @@ class DashForm : Form
     readonly Dictionary<string, DashForm> pops = new Dictionary<string, DashForm>();
     bool closingSolo;                          // closed by the person (not by the app quitting)
     bool Solo { get { return solo.Length > 0; } }
-    static readonly string[] TABS = { "suit", "flight", "ground", "mfd", "fleet", "map", "org", "keys", "mining", "bp" };   // (14 Dec: "mining" was missing, so its tab never popped out)
+    static readonly string[] TABS = { "suit", "flight", "ground", "mfd", "fleet", "map", "org", "keys", "mining", "bp", "custom" };   // (14 Dec: "mining" was missing, so its tab never popped out. 24 Dec: "custom", your own page)
     // one org's page in its own window (5 Dec): solo "org:<id>", opened by a right-click on an org anywhere
     static bool IsOrgWin(string s) { return s != null && s.StartsWith("org:"); }
     // one panel or one MFD page in its own small window: solo "panel:<id>" or "mfd:<page>".
@@ -3799,6 +3800,7 @@ class DashForm : Form
     void ToggleFill()
     {
         if (!Windowed || locked) return;
+        fillReady = true;
         WindowState = WindowState == FormWindowState.Maximized ? FormWindowState.Normal : FormWindowState.Maximized;
         Log(WindowState == FormWindowState.Maximized ? "window fills its screen" : "window back to its own size");
     }
@@ -3807,7 +3809,7 @@ class DashForm : Form
     // and couldn't get back). On top and filled, it hid the whole game screen while the game, still
     // in front underneath, held the mouse. Not on top, Alt+Tab or a click brings the game back over it.
     // Called whenever the size changes, so the taskbar's restore counts too.
-    bool wasFilled;
+    bool wasFilled, fillReady;
     void FillChanged()
     {
         if (!Windowed) return;
@@ -3815,6 +3817,7 @@ class DashForm : Form
         bool top = cfg.pinned && !filled;
         if (TopMost != top) TopMost = top;
         if (filled != wasFilled) { wasFilled = filled; TellHost(); }
+        if (fillReady && !Solo && cfg.filled != filled) { cfg.filled = filled; SaveSettings(); }
     }
 
     void Unfill()
@@ -4157,11 +4160,62 @@ class DashForm : Form
         return Rectangle.FromLTRB(pa.X, pa.Y, pb.X, pb.Y);
     }
 
+
+    // ROUNDED CORNERS: a pop-out's corners, from its page ({type:'corner', r: css px}): the
+    // window is clipped to a rounded rectangle of that radius, again whenever its size changes. Windows 11's own rounding
+    // (DWM) was tried and doesn't take on these borderless windows: a square stayed round the rounded panel.
+    // Only a window whose page asked is ever touched (never the main window), and "no corners" is only set back where a
+    // shape was set: the first version set an empty shape on the main window at every resize, and the page went black.
+    [System.Runtime.InteropServices.DllImport("gdi32.dll")] static extern IntPtr CreateRoundRectRgn(int l, int t, int r, int b, int w, int h);
+    [System.Runtime.InteropServices.DllImport("user32.dll")] static extern int SetWindowRgn(IntPtr h, IntPtr rgn, bool redraw);
+    [System.Runtime.InteropServices.DllImport("user32.dll")] static extern uint GetDpiForWindow(IntPtr h);
+    int cornerCss = -1; bool rgnOn = false;
+    void ApplyCorner()
+    {
+        if (!IsHandleCreated || cornerCss < 0) return;
+        uint dpi = 96; try { dpi = GetDpiForWindow(Handle); } catch { }
+        int r = (int)Math.Round(cornerCss * (dpi == 0 ? 96 : dpi) / 96.0);
+        if (r <= 0 || WindowState == FormWindowState.Maximized) { if (rgnOn) { SetWindowRgn(Handle, IntPtr.Zero, true); rgnOn = false; } return; }
+        SetWindowRgn(Handle, CreateRoundRectRgn(0, 0, Width + 1, Height + 1, r * 2, r * 2), true);   // (the window owns the shape from here)
+        rgnOn = true;
+    }
+    void SetCorner(string msg)
+    {
+        var mm = System.Text.RegularExpressions.Regex.Match(msg, "\"r\":(\\d+)");
+        cornerCss = mm.Success ? Math.Min(40, int.Parse(mm.Groups[1].Value)) : 0;
+        ApplyCorner();
+    }
+    // ADD TO DESKTOP: a shortcut to this exe, named after this window
+    void MakeShortcut()
+    {
+        bool ok = false; string said = "";
+        try
+        {
+            string nm = System.Text.RegularExpressions.Regex.Replace(cfg.name ?? "", "[^A-Za-z0-9 ()_-]", "").Trim();
+            if (nm.Length == 0) nm = "Spooner Systems";
+            string path = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory), nm + ".lnk");
+            var BF = System.Reflection.BindingFlags.InvokeMethod; var SP = System.Reflection.BindingFlags.SetProperty;
+            Type t = Type.GetTypeFromProgID("WScript.Shell");
+            object sh = Activator.CreateInstance(t);
+            object lnk = t.InvokeMember("CreateShortcut", BF, null, sh, new object[] { path });
+            Type lt = lnk.GetType();
+            lt.InvokeMember("TargetPath", SP, null, lnk, new object[] { Application.ExecutablePath });
+            lt.InvokeMember("WorkingDirectory", SP, null, lnk, new object[] { Path.GetDirectoryName(Application.ExecutablePath) });
+            lt.InvokeMember("IconLocation", SP, null, lnk, new object[] { Application.ExecutablePath + ",0" });
+            lt.InvokeMember("Description", SP, null, lnk, new object[] { nm });
+            lt.InvokeMember("Save", BF, null, lnk, null);
+            ok = true; said = nm;
+            Log("desktop shortcut: " + path);
+        }
+        catch (Exception ex) { said = ex.Message; Log("desktop shortcut failed: " + ex.Message); }
+        try { core.PostWebMessageAsString("{\"type\":\"shortcut\",\"ok\":" + (ok ? "true" : "false") + ",\"name\":" + new JavaScriptSerializer().Serialize(said) + "}"); } catch { }
+    }
     protected override void OnResize(EventArgs e)
     {
         base.OnResize(e);
         if (ctl != null) ctl.Bounds = ClientRectangle;
         FillChanged();
+        ApplyCorner();
     }
 
     // ------------------------------------------------------------ where it goes
@@ -4229,7 +4283,7 @@ class DashForm : Form
         if (!placed)
         {
             placed = true;
-            if (cfg.winW > 0 && cfg.winH > 0) Bounds = new Rectangle(cfg.winX, cfg.winY, cfg.winW, cfg.winH);
+            if (cfg.winW > 0 && cfg.winH > 0) { Bounds = new Rectangle(cfg.winX, cfg.winY, cfg.winW, cfg.winH); if (cfg.filled && Windowed && !Solo) { WindowState = FormWindowState.Maximized; Log("window fills its screen, as it was left"); } fillReady = true; }
             else
             {
                 // the screen picked, else the MAIN screen. It
@@ -4888,6 +4942,8 @@ class DashForm : Form
             else if (msg.Contains("\"type\":\"panelsize\"")) { string m5 = msg; BeginInvoke((Action)delegate { PanelSize(m5); }); }
             else if (msg.Contains("\"type\":\"fill\"")) BeginInvoke((Action)ToggleFill);
             else if (msg.Contains("\"type\":\"update-apply\"")) BeginInvoke((Action)ApplyUpdate);
+            else if (msg.Contains("\"type\":\"corner\"")) { string mc = msg; BeginInvoke((Action)delegate { SetCorner(mc); }); }
+            else if (msg.Contains("\"type\":\"shortcut\"")) BeginInvoke((Action)MakeShortcut);
             else if (msg.Contains("\"type\":\"pin\"")) { bool on = msg.Contains("\"on\":true"); BeginInvoke((Action)delegate { SetPin(on); }); }
             else if (msg == "{\"type\":\"locate\"}") OnLocate();
             else if (msg.Contains("\"type\":\"press\"")) OnPress(msg);
@@ -5845,7 +5901,7 @@ class DashForm : Form
     // ------------------------------------------------------------ tabs in their own windows
     static string TabName(string t)
     {
-        switch (t) { case "suit": return "On Foot"; case "flight": return "Flight"; case "ground": return "Ground"; case "mfd": return "MFD"; case "fleet": return "Social"; case "map": return "Map"; case "org": return "Org"; case "keys": return "Keybinds"; case "mining": return "Mining"; case "bp": return "Blueprints"; }
+        switch (t) { case "suit": return "On Foot"; case "flight": return "Flight"; case "ground": return "Ground"; case "mfd": return "MFD"; case "fleet": return "Social"; case "map": return "Map"; case "org": return "Org"; case "keys": return "Keybinds"; case "mining": return "Mining"; case "bp": return "Blueprints"; case "custom": return "Custom"; }
         if (IsOrgWin(t)) return "Org";
         if (IsPanelWin(t)) return t.StartsWith("mfd:") ? "MFD" : "Panel";
         if (IsGroupWin(t)) return "Combined";
@@ -6263,6 +6319,7 @@ class DashForm : Form
                 if (d.TryGetValue("bind", out v) && v != null) cfg.bind = v.ToString();
                 if (d.TryGetValue("wide", out v) && v != null) cfg.wide = v.ToString();
                 if (d.TryGetValue("tall", out v) && v != null) cfg.tall = v.ToString();
+                if (d.TryGetValue("filled", out v) && v is bool) cfg.filled = (bool)v;
             }
         }
         catch (Exception e) { Log("window.json unreadable, using defaults: " + e.Message); }
@@ -6277,7 +6334,7 @@ class DashForm : Form
             var d = new Dictionary<string, object>();
             d["monitor"] = cfg.monitor; d["hideFromCapture"] = cfg.hideFromCapture; d["python"] = cfg.python; d["devTools"] = cfg.devTools;
             d["port"] = cfg.port; d["name"] = cfg.name; d["mode"] = cfg.mode;
-            d["winX"] = cfg.winX; d["winY"] = cfg.winY; d["winW"] = cfg.winW; d["winH"] = cfg.winH; d["pinned"] = cfg.pinned; d["bind"] = cfg.bind; d["overlay"] = cfg.overlay; d["overlaySize"] = cfg.overlaySize; d["scan"] = cfg.scan; d["spot"] = cfg.spot; d["wide"] = cfg.wide; d["tall"] = cfg.tall;
+            d["filled"] = cfg.filled; d["winX"] = cfg.winX; d["winY"] = cfg.winY; d["winW"] = cfg.winW; d["winH"] = cfg.winH; d["pinned"] = cfg.pinned; d["bind"] = cfg.bind; d["overlay"] = cfg.overlay; d["overlaySize"] = cfg.overlaySize; d["scan"] = cfg.scan; d["spot"] = cfg.spot; d["wide"] = cfg.wide; d["tall"] = cfg.tall;
             File.WriteAllText(settingsPath, new JavaScriptSerializer().Serialize(d));
         }
         catch { }

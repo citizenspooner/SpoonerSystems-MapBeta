@@ -187,21 +187,21 @@ It only sends something in these cases:
   The pictures are never saved or sent.
 - Updates: the app asks GitHub whether there's a new version, and downloads
   it from GitHub when you press INSTALL.
+- Places you add (MAP > MISSING LOCATION), if you're signed in with Twitch or
+  Discord: the place's name and its position go to the party server and are kept
+  there, so the place can be checked and put on everyone's map. The server keeps
+  your sign-in name with it, so Spooner can see who added it. The map itself
+  won't show it. Not signed in, it stays on your own map only.
 - Map testers: if you're signed in, the app asks the party server whether you're
-  on the map tester list. If you are, it can give you a beta version, also from
-  GitHub. The server keeps your sign-in name and when you were last seen on the
-  list.
-- Places you add (MAP > MISSING LOCATION), on the map tester list only: the
-  place's name and its position go to the party server and are kept there, so the
-  place can be put on everyone's map. The server keeps your sign-in name with
-  it, so Spooner can see who added it. The map itself won't show it.
+  on the map tester list. The server keeps your sign-in name and when you were
+  last seen on the list.
 - Spots map testers save (24 Dec): while you're on the map tester list, each
   marker you make goes to the party server too, with its name, position and your
   sign-in name, so Spooner can fill in the map. Not its note, not your older
   markers and not ones others sent you. Turn it off with DON'T SEND MY SPOTS in
   MAP > MARKERS.
-- Your position from /showlocation: when you press SEND LOCATION or MISSING
-  LOCATION on the MAP, the app opens the game's chat, pastes /showlocation there
+- Your position from /showlocation: when you press MISSING LOCATION, LOCATION
+  CHECK or MAKE A MARKER HERE on the MAP, the app opens the game's chat, pastes /showlocation there
   (that replaces what was on your clipboard) and sends it. Only when you press,
   only that one command, and only with the game in front. You can type it
   yourself instead. The game then copies your position, and the MAP reads it from
@@ -221,12 +221,7 @@ It only sends something in these cases:
   (for 90 days) or called false (for 30 days), under a scrambled number for your
   copy of the app, not your name. A report by a pilot with a high rep shows as
   trusted. Three false ones in 30 days and you can't report for a week.
-- Trap warnings: if you, or someone in your party beside you, stop in open space
-  for two minutes in a ship that can pull others out of quantum (the Mantis), the
-  app tells everyone with the app that it might be a trap: the route or place and
-  a scrambled form of your game server, not your name or whose ship it is. It
-  goes when you leave. You can turn it off in MAP > REPORTS.
-- Map problems (only for people on the tester list): REPORT MAP PROBLEM sends the
+- Map problems: REPORT MAP PROBLEM sends the
   same as SEND REPORT, plus where you are on the map and a picture of the map,
   which you can take out first.
 - Prices and shops (MAP > CARGO > GET PRICES, and SHOW SHOPS): the app asks

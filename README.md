@@ -10,7 +10,7 @@ flight data, contracts and your own vitals on a second screen or in a floating
 window, so you can hide the in-game HUD and still see everything. Tap its
 buttons to press your own keybinds in the game.
 
-**Beta 0.1.82.2 - for invited testers. Please don't share the files or the link.**
+**Beta 0.1.82.3 - for invited testers. Please don't share the files or the link.**
 
 Unofficial and fan-made: not affiliated with, endorsed or supported by Cloud
 Imperium or Corsair (please don't ask CIG support about it). Star Citizen(R),
@@ -39,7 +39,7 @@ Nothing else to install.
 ## Install
 
 1. On this page, open **Releases** (right-hand side), and under the newest
-   release click **Source code (zip)** (about 920 MB, mostly ship models).
+   release click **Source code (zip)** (about 940 MB, mostly ship models).
 2. Unzip it somewhere you can write to, for example `Documents\Spooner Systems`.
    Not inside `Program Files`.
 3. Open the unzipped folder and double-click **Start Spooner Systems**.
@@ -54,9 +54,9 @@ The first time it opens, one window walks you through four steps: the terms,
 window), signing in with Twitch or Discord for the social side (or not), and
 notifications over the game. Then:
 
-1. Tap the **spanner** (top right) to open Settings. Its sections are down the
+1. Tap the **gear** (top right) to open Settings. Its pages are down the
    left, and **FIND A SETTING** at the top finds any setting by name.
-2. In **GAME AND KEYS**, under **Game Folders**, click **FIND**. If it doesn't find your game, click
+2. In **GAME**, under **Game Folders**, click **FIND**. If it doesn't find your game, click
    **ADD FOLDER** and pick the folder that holds `LIVE` (and `PTU`), usually
    `C:\Program Files\Roberts Space Industries\StarCitizen`.
 3. If a build shows a cross next to "TELEMETRY IN USER.CFG", click
@@ -69,9 +69,9 @@ Until the game is sending data, the dash runs a demo so you can look around.
 
 ## How it shows on screen
 
-- **16 languages**: it starts in Windows' own language, and **Settings > GENERAL > LANGUAGE**
+- **16 languages**: it starts in Windows' own language, and **Settings > LANGUAGE**
   changes it. Game names stay in English, and so do some messages and longer help texts.
-- You pick the screen at first start. **Settings > GENERAL > SCREEN** changes it any
+- You pick the screen at first start. **Settings > SCREEN** changes it any
   time: a map of your screens, **AUTOMATIC**, **FILL THE SCREEN** or
   **FLOATING WINDOW**, and **IDENTIFY SCREENS** (shows each screen's number
   on it). Switching between filling and floating restarts the app.
@@ -86,13 +86,13 @@ Until the game is sending data, the dash runs a demo so you can look around.
   **Screen**, keep it on top, reload, or **Quit**. Double-click the tray icon
   to bring the window to the front.
 - **Game overlay** (on-screen notifications; set at first start, and
-  Settings > OVER THE GAME or tray icon > Game overlay changes it):
+  Settings > GAME OVERLAY or tray icon > Game overlay changes it):
   invites, friend requests, join requests and beacons also show as a banner at
   the top of the game's screen while Star Citizen is in front, so you know to
   answer in the app. You can't click it and it never takes the mouse or
   keyboard from the game. It needs the game in **Borderless** (Windows lets
   nothing draw over exclusive Fullscreen), and it's hidden from OBS.
-- **Stick inputs** (Settings > OVER THE GAME, off until you turn it on): what
+- **Stick inputs** (Settings > GAME OVERLAY, off until you turn it on): what
   your ship is being told to do, drawn over the game: a STRAFE box and a PITCH ·
   YAW box with a dot each, BOOST and ROLL stacked between them, and an up/down
   bar beside the strafe box. Each one follows whatever you've bound to it in
@@ -141,23 +141,16 @@ Good to know:
 
 - **Tabs**: ON FOOT, FLIGHT, GROUND, MFD, SOCIAL, ORG, KEYBINDS, MINING,
   BLUEPRINTS. **AUTO SWITCH** follows what you're doing.
-  - **Right-click a tab** and pick **OPEN ... IN ITS OWN WINDOW** to have that tab
-    in a window of its own (move it, resize it, pin it on top, close it with its
-    X). While it's out it leaves the tab bar; closing the window puts it back.
-  - **Right-click a panel** (HYDRATION, VELOCITY, POWER, the EVENT LOG...) or an
-    **MFD** for that one panel in a small window of its own. Drag it to move it,
-    drag an edge to resize it (from half to twice its size; it keeps its
-    shape), and use the pin and X in its corner. The MFD tab always keeps four
-    MFDs: the screen that showed a page you popped out moves on to another one.
-    Every panel in **MINING** and **BLUEPRINTS** has a small button in its title
-    that does the same. The windows keep up with each other.
-  - Settings > LOOK AND LAYOUT > **TABS ON THE BAR** turns tabs you don't use off the bar.
+  - **Right-click a panel** and pick **POP OUT** for that one panel in a small window of its
+    own. Drag it to move it, drag an edge to resize it, and use the pin and X in its corner.
+    Drag it onto another panel's window to join them.
+  - Settings > GENERAL > **TABS ON THE BAR** turns tabs you don't use off the bar.
 - **Cockpit lock**: stops accidental clicks. To unlock with the mouse,
   **hold** the lock button for a second.
 - **Buttons that press keys** (power, landing gear, lights, flight assists,
   countermeasures...): the dash presses *your* keybind for that action, and
   only while Star Citizen is the window in front.
-  - Settings > GAME AND KEYS > **DASH BUTTON KEYS** says how many it can press,
+  - Settings > GAME > **DASH BUTTON KEYS** says how many it can press,
     and **THE DASH PRESSES** in the KEYBINDS tab lists them. It reads your own
     keybinds; the dash can only press keyboard keys, not stick buttons.
   - **ADD KEYS FOR THE REST** gives any action without a keyboard key
@@ -172,6 +165,9 @@ Good to know:
   - **MISSIONS** plots the contract you take, with all its stops in the shortest order.
     **SERVICES** finds the nearest fuel, repair, clinic and so on. **CARGO** finds runs, from
     prices players report to uexcorp.space.
+  - **MISSING LOCATION**: standing somewhere the map doesn't have? Press it, name the place,
+    and it goes on your map. Signed in with Twitch or Discord, it's sent to us too, and checked
+    places come to everyone in a later update.
   - **REPORT DANGER** tells everyone with the app about pirates or an interdiction for an
     hour, with your name on it. The map warns you before you jump through one.
 - **Contracts** (the drawer on the right): the ones you hold, with their steps.
@@ -244,7 +240,7 @@ Good to know:
     shows, most often, so the alert comes up quickly, and it never reads the
     dash's own windows if you have them over the game. The alert needs
     Borderless or Windowed, like the other notifications. Its size, background
-    and place (drag it on the little screen): Settings > OVER THE GAME >
+    and place (drag it on the little screen): Settings > GAME OVERLAY >
     **MINING SCAN**, with **TEST** to see it; OFF there keeps AUTO-READ filling
     in the tab with nothing over the game.
   - **BREAK** (new): can your lasers break the rock in front of you, and what
@@ -302,12 +298,13 @@ Good to know:
       a number on the MINING tab, until you press CLEAR.
     - If the game's log says an order is done, that counts too, even one the dash
       never saw. The log says where, not which one, and often only at login.
-- **Layout**: hold a tab, tile or panel title for half a second, then drag it
-  onto another to swap them. **PUT MOVED THINGS BACK** (Settings > LOOK AND LAYOUT) undoes it.
+- **Layout**: **EDIT LAYOUT** (top right) lets you drag panels where you want them, resize
+  them from their corner, add or take off panels, and give each its own colour. Each page keeps
+  a layout for each screen shape. **CUSTOM** is a page of your own. **RESET ALL**
+  (Settings > LAYOUT) puts every page back.
 - **MFD tab**: pick the page for each screen from its name at the bottom.
-- **Ship hologram**: by default it follows your ship, banking into turns and
-  pitching with climbs. Drag it to look around. Settings > GENERAL > **SHIP HOLOGRAM** has
-  other options.
+- **Ship hologram**: it follows your ship, banking into turns and pitching with climbs. Drag it to
+  look around.
 - **SOCIAL tab** (new, an early test): a party with your friends while you play.
   - Press **START A PARTY** for a short code, and give it to your friends. They
     tap the boxes under **HAVE A CODE?**, type it and press **JOIN**. Each
@@ -373,9 +370,8 @@ Good to know:
 
 ## Updates
 
-The app checks for new versions by itself. When one is out, an amber
-**UPDATE AVAILABLE** line appears under the name at the top: click it (or go to
-Settings > **HELP AND UPDATES**) and press **INSTALL**. It downloads the update, installs
+The app checks for new versions by itself. When one is out, it says so at the top right: press
+**INSTALL** there (or go to Settings > **HELP AND UPDATES**). It downloads the update, installs
 it and restarts. Your settings are kept.
 
 ## Good to know
@@ -429,7 +425,7 @@ it and restarts. Your settings are kept.
   ALL, the app tells the party server which game server you're on (the id in
   the game's log, never its address).
 - It reads the game's local telemetry and its `Game.log`. It only changes game
-  files when you press **SWITCH ON TELEMETRY** or **ADD KEYBOARD KEYS**, and
+  files when you press **SWITCH ON TELEMETRY** or **ADD KEYS FOR THE REST**, and
   backs them up first.
 - The game doesn't send everything: no ammo counts, and no pitch or roll. The
   hologram's movement is worked out from your heading and speed, so it's an
