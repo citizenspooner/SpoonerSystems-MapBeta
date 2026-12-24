@@ -195,13 +195,18 @@ It only sends something in these cases:
   place's name and its position go to the party server and are kept there, so the
   place can be put on everyone's map. The server keeps your sign-in name with
   it, so Spooner can see who added it. The map itself won't show it.
+- Spots map testers save (24 Dec): while you're on the map tester list, each
+  marker you make goes to the party server too, with its name, position and your
+  sign-in name, so Spooner can fill in the map. Not its note, not your older
+  markers and not ones others sent you. Turn it off with DON'T SEND MY SPOTS in
+  MAP > MARKERS.
 - Your position from /showlocation: when you press SEND LOCATION or MISSING
   LOCATION on the MAP, the app opens the game's chat, pastes /showlocation there
   (that replaces what was on your clipboard) and sends it. Only when you press,
   only that one command, and only with the game in front. You can type it
   yourself instead. The game then copies your position, and the MAP reads it from
   the clipboard. It looks for that exact wording only, while the game is
-  running, and doesn't send it.
+  running, and doesn't send it, except as said just above.
 - Marker codes (MAP > MARKERS > COPY CODE): when you press COPY CODE, the
   marker's place, time, name and note go to the party server, which gives back a
   short code. Anyone with the code can get the marker. The server doesn't keep
