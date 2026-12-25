@@ -368,6 +368,7 @@ INCOMING MISSILE|미사일 접근
 PULL UP|기수 상승
 TERRAIN|지형 경고
 MISSILE LOCK|미사일 락온
+RADAR LOCK|레이더 락온
 RRR REMINDER|RRR 리마인더
 REMINDER|리마인더
 REPAIR · REARM · REFUEL|수리 · 재무장 · 연료 보급
@@ -982,6 +983,8 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|테스터 명단에 있습�
 YOU'RE ON THE MAP TESTER LIST|지도 테스터 명단에 있습니다
 NO BETA IS OUT YET|아직 나온 베타가 없습니다
 GET THE BETA|베타 받기
+YOU CAN GO BACK ANY TIME|언제든지 되돌릴 수 있습니다
+YOU'RE ON THE BETA|베타 버전을 사용 중입니다
 BACK TO NORMAL|일반 버전으로
 TAP AGAIN TO GO BACK|되돌리려면 다시 누르세요
 THE BETA IS OVER FOR YOU|베타 이용이 끝났습니다

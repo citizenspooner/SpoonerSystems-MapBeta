@@ -368,6 +368,7 @@ INCOMING MISSILE|ミサイル接近
 PULL UP|機首上げ
 TERRAIN|地面接近
 MISSILE LOCK|ミサイルロック
+RADAR LOCK|レーダーロック
 RRR REMINDER|RRRリマインダー
 REMINDER|リマインダー
 REPAIR · REARM · REFUEL|修理 · 再武装 · 燃料補給
@@ -982,6 +983,8 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|テスターリストに登�
 YOU'RE ON THE MAP TESTER LIST|マップのテスターリストに登録されています
 NO BETA IS OUT YET|ベータ版はまだありません
 GET THE BETA|ベータ版を入手
+YOU CAN GO BACK ANY TIME|いつでも元に戻せます
+YOU'RE ON THE BETA|ベータ版を使用中です
 BACK TO NORMAL|通常版に戻す
 TAP AGAIN TO GO BACK|もう一度タップで戻す
 THE BETA IS OVER FOR YOU|ベータ版の利用は終了しました

@@ -368,6 +368,7 @@ INCOMING MISSILE|РАКЕТА НАБЛИЖАЄТЬСЯ
 PULL UP|ТЯГНИ ВГОРУ
 TERRAIN|ЗЕМЛЯ
 MISSILE LOCK|ЗАХОПЛЕННЯ РАКЕТОЮ
+RADAR LOCK|ЗАХОПЛЕННЯ РАДАРОМ
 RRR REMINDER|НАГАДУВАННЯ RRR
 REMINDER|НАГАДУВАННЯ
 REPAIR · REARM · REFUEL|РЕМОНТ · БОЄКОМПЛЕКТ · ЗАПРАВКА
@@ -982,6 +983,8 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|ТИ У СПИСКУ ТЕС�
 YOU'RE ON THE MAP TESTER LIST|ТИ У СПИСКУ ТЕСТЕРІВ КАРТИ
 NO BETA IS OUT YET|БЕТИ ЩЕ НЕМАЄ
 GET THE BETA|ОТРИМАТИ БЕТУ
+YOU CAN GO BACK ANY TIME|ПОВЕРНУТИСЯ МОЖНА БУДЬ-КОЛИ
+YOU'RE ON THE BETA|ТИ В БЕТІ
 BACK TO NORMAL|ПОВЕРНУТИ ЗВИЧАЙНУ
 TAP AGAIN TO GO BACK|НАТИСНИ ЩЕ РАЗ, ЩОБ ПОВЕРНУТИ
 THE BETA IS OVER FOR YOU|БЕТА ДЛЯ ТЕБЕ ЗАКІНЧИЛАСЯ
