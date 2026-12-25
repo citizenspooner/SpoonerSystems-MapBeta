@@ -1426,4 +1426,81 @@ APP DEFAULT|APP-STANDAARD
 YOUR LOADOUTS STAY SAVED|JE OPGESLAGEN INDELINGEN BLIJVEN BEWAARD
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|DAT BESTAND IS NA HET EXPORTEREN GEWIJZIGD
 ASK FOR A FRESH ONE|VRAAG OM EEN NIEUW BESTAND
+BANNER|BANNER
+ZOOM|ZOOM
+ONLINE NOW|NU ONLINE
+LED BY|GELEID DOOR
+SINCE|SINDS
+WHERE|WAAR
+PLAYS|SPEELT
+DOES|DOET
+ABOUT US|OVER ONS
+SOMETHING ELSE|IETS ANDERS
+SENDING…|VERZENDEN…
+YOUR ORG|JOUW ORG
+OPS PLANNED|OPS GEPLAND
+ORG LOOK|ORG-UITERLIJK
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|BOVENAAN JE ORG-PAGINA EN ACHTER JE KAART IN DE ORG-BROWSER
+USE THIS BANNER|DEZE BANNER GEBRUIKEN
+ANOTHER PICTURE|ANDERE AFBEELDING
+ADD A PICTURE|AFBEELDING TOEVOEGEN
+CHANGE PICTURE|AFBEELDING WIJZIGEN
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|SLEEP OM TE VERSCHUIVEN. DE BROWSER TOONT WAT TUSSEN DE LIJNEN STAAT, MET JE NAAM LINKS.
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|4 KEER ZO BREED ALS HOOG, HET LIEFST 1600 X 400. MINSTENS 800 X 200, TOT 2 MB, JPG, PNG OF WEBP. HOU HET GESCHIKT VOOR IEDEREEN: HET KAN GEMELD WORDEN EN WIJ KUNNEN HET WEGHALEN.
+YOUR BANNER IS UP|JE BANNER STAAT ONLINE
+BANNER REMOVED|BANNER VERWIJDERD
+⚑ REPORT ORG|⚑ ORG MELDEN
+REPORT {} - WHAT'S WRONG?|{} MELDEN - WAT IS ER MIS?
+THE PICTURE|DE AFBEELDING
+THE NAME OR WORDS|DE NAAM OF TEKST
+HATE OR HARASSMENT|HAAT OF INTIMIDATIE
+SPAM OR A SCAM|SPAM OF OPLICHTING
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|HET GAAT MET JE NAAM NAAR SPOONER SYSTEMS. DE ORG HOORT ER NIETS VAN.
+USE A JPG, PNG OR WEBP PICTURE|GEBRUIK EEN JPG-, PNG- OF WEBP-AFBEELDING
+THAT FILE IS TOO BIG - 2 MB AT MOST|BESTAND TE GROOT - MAXIMAAL 2 MB
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|AFBEELDING TE KLEIN - MINSTENS 800 X 200
+THIS ORG CAN'T HAVE A BANNER|DEZE ORG MAG GEEN BANNER HEBBEN
+TOO MANY NEW BANNERS - TRY IN AN HOUR|TE VEEL NIEUWE BANNERS - PROBEER HET OVER EEN UUR
+USE YOUR TWITCH PICTURE?|JE TWITCH-FOTO GEBRUIKEN?
+USE YOUR DISCORD PICTURE?|JE DISCORD-FOTO GEBRUIKEN?
+USE YOUR PICTURE?|JE FOTO GEBRUIKEN?
+It goes on your player card, in friends lists and in your org, where other players see it.|Hij komt op je spelerskaart, in vriendenlijsten en in je org, waar andere spelers hem zien.
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|Je naam op Twitch of Discord wordt nog steeds nooit getoond. Wijzig dit altijd in Instellingen > SOCIAL EN ACCOUNT.
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discord geeft ons je foto alleen als je inlogt, dus log er nog één keer mee in.
+YES, USE IT|JA, GEBRUIKEN
+USE THE TWITCH ONE|DIE VAN TWITCH
+USE THE DISCORD ONE|DIE VAN DISCORD
+NO, PLAIN PILOT|NEE, GEWONE PILOOT
+PLAIN PILOT|GEWONE PILOOT
+PLAIN PILOT IT IS|GEWONE PILOOT GEKOZEN
+YOUR PICTURE IS UP|JE FOTO STAAT EROP
+YOU HAVE NO PICTURE ON TWITCH|JE HEBT GEEN FOTO OP TWITCH
+YOU HAVE NO PICTURE ON DISCORD|JE HEBT GEEN FOTO OP DISCORD
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|DIE FOTO IS VERWIJDERD · GEBRUIK EEN ANDERE
+YOU CAN ONLY USE THE PLAIN PILOT|JE KUNT ALLEEN DE GEWONE PILOOT GEBRUIKEN
+COULD NOT GET YOUR PICTURE · TRY LATER|KON JE FOTO NIET OPHALEN · PROBEER LATER
+YOUR PICTURE|JE FOTO
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|JE FOTO IS VERWIJDERD. JE KUNT NOG WEL EEN KLEUR KIEZEN
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|OP JE SPELERSKAART, IN VRIENDENLIJSTEN EN IN JE ORG. JE NAAM OP TWITCH OF DISCORD WORDT NOOIT GETOOND
+UPDATE|BIJWERKEN
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|GEWIJZIGD OP TWITCH? DRUK OP BIJWERKEN. ANDERS VOLGT HIJ VANZELF BINNEN EEN WEEK.
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|GEWIJZIGD OP DISCORD? DRUK OP BIJWERKEN EN LOG NOG ÉÉN KEER IN MET DISCORD.
+INDECENT PICTURE|ONGEPASTE FOTO
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|WIJZIG JE FOTO EN BIO IN INSTELLINGEN › SOCIAL EN ACCOUNT
+BLUE|BLAUW
+AMBER|AMBER
+GREEN|GROEN
+PURPLE|PAARS
+RED|ROOD
+ORANGE|ORANJE
+WHITE|WIT
+OFFENSIVE BIO|BELEDIGENDE BIO
+YOUR BIO|JE BIO
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|JE BIO IS VERWIJDERD EN JE KUNT GEEN NIEUWE SCHRIJVEN
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|EEN PAAR WOORDEN OVER JEZELF, OP JE SPELERSKAART. IEDEREEN KAN HET LEZEN, DUS HOUD HET VRIENDELIJK
+YOUR BIO IS UP|JE BIO STAAT EROP
+YOUR BIO IS GONE|JE BIO IS WEG
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|HOUD HET NETJES: EEN VAN DIE WOORDEN MAG NIET
+CHANGE THE ICON|WIJZIG HET ICOON
+Hauler by day, bounty hunter by night|Overdag vrachtpiloot, 's nachts premiejager
 `,FIRST={terms:"VOOR JE BEGINT",screen:"SCHERM",sign:"INLOGGEN",alerts:"MELDINGEN",lang:"TAAL",langAuto:"Gekozen op basis van je Windows-taal. Je kunt het altijd wijzigen in Instellingen > TAAL.",langNote:"Je kunt het altijd wijzigen in Instellingen > TAAL.",screenTitle:"WAAR MOET HET KOMEN?",screenSub:"Je schermen, zoals Windows ze heeft ingedeeld. Kies er een, en dan hoe het daar verschijnt.",yourScreens:"JE SCHERMEN",identify:"HERKENNEN · TOON ELK NUMMER",suggestNote:"Voorgesteld: een 32:9-scherm van 2560 × 720 (een Xeneon Edge), dan een 32:9-scherm dat niet je hoofdscherm is. Zonder 32:9-scherm een zwevend venster.",howOn:"ZO VERSCHIJNT HET OP SCHERM {n}",fill:"SCHERM VULLEN",fillSub:"Het hele dashboard, van rand tot rand. Het best op een 32:9-touchscreen naast de game. COCKPITSLOT houdt je muis ervan af.",float:"ZWEVEND VENSTER",floatSub:"Een venster dat je kunt verplaatsen, van grootte veranderen en boven de game vastzetten. Het best met één scherm, of een scherm dat je ook voor andere dingen gebruikt.",mainWarn:"Dit is je hoofdscherm. Als je het vult, is de game niet meer te zien: kies ZWEVEND VENSTER of een ander scherm.",orientTitle:"HORIZONTAAL OF VERTICAAL",wide:"HORIZONTAAL",upright:"VERTICAAL",orientNote:"Verticaal maakt het venster van de app hoog: langs de zijkant van een groot scherm, of vullend op een scherm dat op zijn kant staat. Je kunt het altijd wijzigen in Instellingen > SCHERM.",signTitle:"LOG IN VOOR HET SOCIALE DEEL",signSub:"Al het andere werkt ook zonder: TE VOET, VLUCHT, GROND, MFD en KEYBINDS.",friends:"VRIENDEN",friendsSub:"Zie wie er online is en waar, en voeg mensen toe. Je lijst gaat mee naar een andere pc.",party:"PARTY",partySub:"De gezondheid, schepen en schilden van je crew.",lfg:"GROEP ZOEKEN",lfgSub:"Vind een crew, of plaats je eigen groep.",orgs:"ORGS",orgsSub:"Word lid of start er een in de tab ORG.",signNote:"Anderen zien je Star Citizen-naam, uitgelezen uit de game; Twitch of Discord is alleen te zien als klein teken. Inloggen gaat via je browser, dus de app ziet je wachtwoord nooit. De partyserver bewaart alleen je Twitch- of Discord-gebruikersnummer en -naam, je vriendcode en je vriendenlijst.",signWith:"INLOGGEN MET",linkNote:"Gebruik je later allebei, dan worden ze gekoppeld: één vriendenlijst, één org.",skip:"GEBRUIKEN ZONDER INLOGGEN",skipNote:"Je vrienden blijven dan op deze pc. Via Instellingen > SOCIAL EN ACCOUNT kun je later inloggen of het sociale deel uitzetten.",signedIn:"INGELOGD ✓",finishBrowser:"ROND AF IN JE BROWSER",opensBrowser:"OPENT JE BROWSER",loading:"LADEN…",alertsTitle:"MELDINGEN BOVENOP DE GAME",alertsSub:"Uitnodigingen, vriendschapsverzoeken en noodsignalen verschijnen boven in het gamescherm, zodat je weet dat je hier moet reageren.",overGame:"BOVENOP DE GAME",on:"AAN",off:"UIT",size:"GROOTTE",small:"KLEIN",medium:"MIDDEL",large:"GROOT",test:"TEST · TOON ER NU EEN IN DE GAME",alertsNote:"Je kunt er niet op klikken, en ze nemen nooit je muis of toetsenbord over. De game moet ervoor in Borderless draaien. Je kunt het altijd wijzigen in Instellingen > GAME-OVERLAY.",looks:"ZO ZIET HET ERUIT",sample:"<b>KESTREL</b> heeft je uitgenodigd voor een party · reageer op je Spooner-scherm",offNote:"Niets bovenop de game. Uitnodigingen verschijnen nog wel in de app.",accept:"IK GA AKKOORD",acceptNext:"IK GA AKKOORD · VOLGENDE",showHere:"HIER TONEN",finish:"KLAAR",next:"VOLGENDE",back:"TERUG",stepOf:"STAP {i} VAN {n}",changeScreen:"· ALTIJD TE WIJZIGEN IN INSTELLINGEN > SCHERM, OF VIA HET TRAYICOON",suggested:"VOORGESTELD",main:"HOOFD",scrTitle:"Scherm {n}: {w} x {h}",scrMain:", je hoofdscherm",toastSwitch:"WISSELEN - DE APP START OPNIEUW OP HET GEKOZEN SCHERM",toastWaitSign:"DE APP WISSELT ZODRA JE KLAAR BENT MET INLOGGEN",toastTest:"ER STAAT EEN TESTMELDING BOVENAAN JE HOOFDSCHERM",termsBody:["Spooner Systems is onofficieel en door fans gemaakt: het is niet verbonden aan Cloud Imperium of Corsair en wordt niet door hen aanbevolen of ondersteund, dus vraag er de support van CIG niet naar. Star Citizen, de schepen (ook de modellen), namen en alle andere content uit de game zijn van Cloud Imperium.","Het is gratis, nooit te koop, zonder garantie en in bèta: je gebruikt het op eigen risico, en je bent zelf verantwoordelijk voor het naleven van de voorwaarden van Star Citizen. Het wijzigt je game-instellingen en keybinds alleen als je op die knoppen drukt, en drukt keybinds alleen in als je op een knop tikt terwijl Star Citizen het voorste venster is. Door een patch van de game kunnen onderdelen stoppen met werken. Het verstuurt alleen iets voor party's, vrienden, groep zoeken, orgs, rapporten die je zelf verstuurt en het controleren op updates. Als je OP EEN ANDER APPARAAT aanzet, kunnen apparaten die je op je eigen netwerk toevoegt het dash ook tonen, en de knoppen indrukken zodra je dat toestaat.","De volledige voorwaarden, en precies wat je pc verlaat, staan in het bestand LICENSE in de appmap. Dat is in het Engels, en de Engelse voorwaarden gelden. Deze tekst blijft staan in Instellingen > HULP EN UPDATES > INFO."]};

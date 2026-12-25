@@ -1426,4 +1426,81 @@ APP DEFAULT|VÝCHOZÍ NASTAVENÍ APLIKACE
 YOUR LOADOUTS STAY SAVED|TVÁ ULOŽENÁ ROZVRŽENÍ ZŮSTANOU
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|TEN SOUBOR BYL PO EXPORTU ZMĚNĚN
 ASK FOR A FRESH ONE|POŽÁDEJ O NOVÝ
+BANNER|BANNER
+ZOOM|PŘIBLÍŽENÍ
+ONLINE NOW|TEĎ ONLINE
+LED BY|VEDE
+SINCE|OD
+WHERE|KDE
+PLAYS|HRAJE
+DOES|DĚLÁ
+ABOUT US|O NÁS
+SOMETHING ELSE|NĚCO JINÉHO
+SENDING…|ODESÍLÁNÍ…
+YOUR ORG|TVOJE ORG
+OPS PLANNED|PLÁNOVANÉ OPERACE
+ORG LOOK|VZHLED ORG
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|NAHOŘE NA STRÁNCE ORG A ZA TVOU KARTOU V PROHLÍŽEČI ORG
+USE THIS BANNER|POUŽÍT TENTO BANNER
+ANOTHER PICTURE|JINÝ OBRÁZEK
+ADD A PICTURE|PŘIDAT OBRÁZEK
+CHANGE PICTURE|ZMĚNIT OBRÁZEK
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|TAŽENÍM HO POSUNEŠ. PROHLÍŽEČ UKAZUJE TO MEZI ČARAMI, S NÁZVEM VLEVO.
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|4KRÁT ŠIRŠÍ NEŽ VYŠŠÍ, NEJLÉPE 1600 X 400. ALESPOŇ 800 X 200, DO 2 MB, JPG, PNG NEBO WEBP. AŤ JE VHODNÝ PRO VŠECHNY: LIDÉ HO MOHOU NAHLÁSIT A MY ODSTRANIT.
+YOUR BANNER IS UP|TVŮJ BANNER JE VIDĚT
+BANNER REMOVED|BANNER ODSTRANĚN
+⚑ REPORT ORG|⚑ NAHLÁSIT ORG
+REPORT {} - WHAT'S WRONG?|NAHLÁSIT {} - CO JE ŠPATNĚ?
+THE PICTURE|OBRÁZEK
+THE NAME OR WORDS|NÁZEV NEBO TEXT
+HATE OR HARASSMENT|NENÁVIST NEBO OBTĚŽOVÁNÍ
+SPAM OR A SCAM|SPAM NEBO PODVOD
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|JDE TO DO SPOONER SYSTEMS S TVÝM JMÉNEM. ORG SE TO NEDOZVÍ.
+USE A JPG, PNG OR WEBP PICTURE|POUŽIJ OBRÁZEK JPG, PNG NEBO WEBP
+THAT FILE IS TOO BIG - 2 MB AT MOST|SOUBOR JE MOC VELKÝ - NEJVÝŠ 2 MB
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|OBRÁZEK JE MOC MALÝ - ALESPOŇ 800 X 200
+THIS ORG CAN'T HAVE A BANNER|TAHLE ORG NEMŮŽE MÍT BANNER
+TOO MANY NEW BANNERS - TRY IN AN HOUR|MOC NOVÝCH BANNERŮ - ZKUS TO ZA HODINU
+USE YOUR TWITCH PICTURE?|POUŽÍT TVŮJ OBRÁZEK Z TWITCHE?
+USE YOUR DISCORD PICTURE?|POUŽÍT TVŮJ OBRÁZEK Z DISCORDU?
+USE YOUR PICTURE?|POUŽÍT TVŮJ OBRÁZEK?
+It goes on your player card, in friends lists and in your org, where other players see it.|Objeví se na tvé kartě hráče, v seznamech přátel a ve tvé organizaci, kde ho uvidí ostatní hráči.
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|Tvé jméno z Twitche nebo Discordu se dál nikdy nezobrazuje. Změníš to kdykoli v Nastavení > KOMUNITA A ÚČET.
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discord nám tvůj obrázek sdělí jen při přihlášení, takže se s ním přihlas ještě jednou.
+YES, USE IT|ANO, POUŽÍT
+USE THE TWITCH ONE|TEN Z TWITCHE
+USE THE DISCORD ONE|TEN Z DISCORDU
+NO, PLAIN PILOT|NE, OBYČEJNÝ PILOT
+PLAIN PILOT|OBYČEJNÝ PILOT
+PLAIN PILOT IT IS|OBYČEJNÝ PILOT NASTAVEN
+YOUR PICTURE IS UP|TVŮJ OBRÁZEK JE NASTAVEN
+YOU HAVE NO PICTURE ON TWITCH|NA TWITCHI NEMÁŠ OBRÁZEK
+YOU HAVE NO PICTURE ON DISCORD|NA DISCORDU NEMÁŠ OBRÁZEK
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|TEN OBRÁZEK BYL ODSTRANĚN · POUŽIJ JINÝ
+YOU CAN ONLY USE THE PLAIN PILOT|MŮŽEŠ POUŽÍVAT JEN OBYČEJNÉHO PILOTA
+COULD NOT GET YOUR PICTURE · TRY LATER|OBRÁZEK SE NEPODAŘILO ZÍSKAT · ZKUS TO POZDĚJI
+YOUR PICTURE|TVŮJ OBRÁZEK
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|TVŮJ OBRÁZEK BYL ODSTRANĚN. BARVU SI MŮŽEŠ VYBRAT DÁL
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|NA TVÉ KARTĚ HRÁČE, V SEZNAMECH PŘÁTEL A VE TVÉ ORGANIZACI. TVÉ JMÉNO Z TWITCHE NEBO DISCORDU SE NIKDY NEZOBRAZÍ
+UPDATE|AKTUALIZOVAT
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|ZMĚNA NA TWITCHI? STISKNI AKTUALIZOVAT. JINAK SE ZMĚNÍ SÁM DO TÝDNE.
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|ZMĚNA NA DISCORDU? STISKNI AKTUALIZOVAT A PŘIHLAS SE PŘES DISCORD JEŠTĚ JEDNOU.
+INDECENT PICTURE|NESLUŠNÝ OBRÁZEK
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|OBRÁZEK A BIO ZMĚNÍŠ V NASTAVENÍ › KOMUNITA A ÚČET
+BLUE|MODRÁ
+AMBER|JANTAROVÁ
+GREEN|ZELENÁ
+PURPLE|FIALOVÁ
+RED|ČERVENÁ
+ORANGE|ORANŽOVÁ
+WHITE|BÍLÁ
+OFFENSIVE BIO|URÁŽLIVÉ BIO
+YOUR BIO|TVOJE BIO
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|TVOJE BIO BYLO ODSTRANĚNO A NOVÉ NAPSAT NEMŮŽEŠ
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|PÁR SLOV O TOBĚ, NA TVÉ KARTĚ HRÁČE. PŘEČTE SI JE KAŽDÝ, TAK BUĎ MILÝ
+YOUR BIO IS UP|TVOJE BIO JE NASTAVENO
+YOUR BIO IS GONE|TVOJE BIO JE PRYČ
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|SLUŠNĚ: JEDNO Z TĚCH SLOV NENÍ POVOLENO
+CHANGE THE ICON|ZMĚNIT IKONU
+Hauler by day, bounty hunter by night|Ve dne dopravce, v noci lovec odměn
 `,FIRST={terms:"NEŽ ZAČNEŠ",screen:"OBRAZOVKA",sign:"PŘIHLÁŠENÍ",alerts:"OZNÁMENÍ",lang:"JAZYK",langAuto:"Vybráno podle jazyka Windows. Kdykoli ho změníš v Nastavení > JAZYK.",langNote:"Kdykoli ho změníš v Nastavení > JAZYK.",screenTitle:"KDE SE MÁ ZOBRAZIT?",screenSub:"Tvoje obrazovky tak, jak je má uspořádané Windows. Vyber jednu a pak, jak se na ní aplikace zobrazí.",yourScreens:"TVOJE OBRAZOVKY",identify:"ROZPOZNAT · UKÁZAT ČÍSLA",suggestNote:"Doporučení: obrazovka 32:9 s rozlišením 2560 × 720 (Xeneon Edge), pak obrazovka 32:9, která není tvoje hlavní. Bez obrazovky 32:9 plovoucí okno.",howOn:"JAK SE ZOBRAZÍ NA OBRAZOVCE {n}",fill:"VYPLNIT OBRAZOVKU",fillSub:"Celý dashboard od okraje k okraji. Nejlepší na dotykové obrazovce 32:9 vedle hry. COCKPIT LOCK na ni nepustí myš.",float:"PLOVOUCÍ OKNO",floatSub:"Okno, které můžeš přesouvat, měnit mu velikost a připnout ho nad hru. Nejlepší s jednou obrazovkou nebo s obrazovkou, kterou používáš i na jiné věci.",mainWarn:"Tohle je tvoje hlavní obrazovka. Když ji vyplníš, zakryješ hru: zvol PLOVOUCÍ OKNO nebo jinou obrazovku.",orientTitle:"HORIZONTÁLNĚ, NEBO VERTIKÁLNĚ",wide:"HORIZONTÁLNÍ",upright:"VERTIKÁLNÍ",orientNote:"Vertikální udělá okno aplikace vysoké: u kraje velké obrazovky, nebo přes celou obrazovku postavenou na výšku. Kdykoli to změníš v Nastavení > OBRAZOVKA.",signTitle:"PŘIHLAS SE PRO KOMUNITNÍ FUNKCE",signSub:"Všechno ostatní funguje i bez toho: PĚŠKY, LET, VOZIDLO, MFD a KLÁVESY.",friends:"PŘÁTELÉ",friendsSub:"Uvidíš, kdo je online a kde, a můžeš přidávat lidi. Seznam se přenese i na jiné PC.",party:"SKUPINA",partySub:"Zdraví, lodě a štíty tvojí posádky.",lfg:"HLEDÁNÍ SKUPINY",lfgSub:"Najdi si posádku nebo nabídni vlastní skupinu.",orgs:"ORGANIZACE",orgsSub:"Přidej se k nějaké nebo založ vlastní na kartě ORG.",signNote:"Ostatní vidí tvoje jméno ze Star Citizen, načtené ze hry; Twitch nebo Discord se ukáže jen jako malá značka. Přihlášení se otevře v prohlížeči, takže aplikace nikdy neuvidí tvoje heslo. Server skupin si ukládá jen tvoje uživatelské číslo a jméno z Twitche nebo Discordu, tvůj kód přítele a seznam přátel.",signWith:"PŘIHLÁSIT SE PŘES",linkNote:"Když později použiješ oba, propojí se: jeden seznam přátel, jedna organizace.",skip:"POUŽÍVAT BEZ PŘIHLÁŠENÍ",skipNote:"Přátelé pak zůstanou na tomto PC. V Nastavení > KOMUNITA A ÚČET se můžeš přihlásit později nebo komunitní funkce vypnout.",signedIn:"PŘIHLÁŠENO ✓",finishBrowser:"DOKONČI V PROHLÍŽEČI",opensBrowser:"OTEVŘE PROHLÍŽEČ",loading:"NAČÍTÁNÍ…",alertsTitle:"OZNÁMENÍ NAD HROU",alertsSub:"Pozvánky, žádosti o přátelství a SOS signály vyskočí nahoře na obrazovce hry, ať víš, že máš odpovědět tady.",overGame:"NAD HROU",on:"ZAP.",off:"VYP.",size:"VELIKOST",small:"MALÁ",medium:"STŘEDNÍ",large:"VELKÁ",test:"TEST · UKÁZAT JEDNO TEĎ VE HŘE",alertsNote:"Nedá se na ně kliknout a nikdy ti nevezmou myš ani klávesnici. Hra musí běžet v režimu Borderless. Kdykoli to změníš v Nastavení > HERNÍ OVERLAY.",looks:"JAK TO VYPADÁ",sample:"<b>KESTREL</b> tě zve do skupiny · odpověz na obrazovce Spooner",offNote:"Nad hrou se nic neukáže. Pozvánky uvidíš dál v aplikaci.",accept:"SOUHLASÍM",acceptNext:"SOUHLASÍM · DALŠÍ",showHere:"ZOBRAZIT TADY",finish:"DOKONČIT",next:"DALŠÍ",back:"ZPĚT",stepOf:"KROK {i} Z {n}",changeScreen:"· KDYKOLI ZMĚNÍŠ V NASTAVENÍ > OBRAZOVKA NEBO PŘES TRAY IKONU",suggested:"DOPORUČENO",main:"HLAVNÍ",scrTitle:"Obrazovka {n}: {w} x {h}",scrMain:", tvoje hlavní obrazovka",toastSwitch:"PŘEPÍNÁNÍ - APLIKACE SE RESTARTUJE NA VYBRANÉ OBRAZOVCE",toastWaitSign:"APLIKACE SE PŘEPNE, AŽ DOKONČÍŠ PŘIHLÁŠENÍ",toastTest:"NAHOŘE NA HLAVNÍ OBRAZOVCE SE UKAZUJE TESTOVACÍ OZNÁMENÍ",termsBody:["Spooner Systems je neoficiální fanouškovský projekt: není spojený s Cloud Imperium ani Corsair a ani jedna z těchto firem ho neschvaluje ani nepodporuje, takže se na něj prosím neptej podpory CIG. Star Citizen, jeho lodě (včetně modelů), názvy a veškerý další herní obsah patří Cloud Imperium.","Je zdarma, nikdy nebude na prodej, je poskytován tak, jak je, a je to beta: používáš ho na vlastní riziko a dodržování podmínek Star Citizen je na tobě. Nastavení hry a klávesy mění, jen když stiskneš příslušná tlačítka, a klávesy mačká, jen když klepneš na tlačítko a Star Citizen je v popředí. Herní patch může některé části vyřadit z provozu. Data odesílá jen kvůli skupinám, přátelům, hledání skupiny, organizacím, hlášením, která se rozhodneš poslat, a kontrole aktualizací. Když zapneš NA JINÉM ZAŘÍZENÍ, zařízení, která přidáš ve své vlastní síti, mohou panel také zobrazit a mačkat jeho tlačítka, jakmile to povolíš.","Úplné podmínky a přesný seznam toho, co opouští tvoje PC, najdeš v souboru LICENSE ve složce aplikace. Je v angličtině a platí anglické znění podmínek. Tato poznámka zůstává v Nastavení > POMOC A AKTUALIZACE > O APLIKACI."]};

@@ -1426,4 +1426,81 @@ APP DEFAULT|UYGULAMA VARSAYILANI
 YOUR LOADOUTS STAY SAVED|KAYITLI DÜZENLERİN SİLİNMEZ
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|BU DOSYA DIŞA AKTARILDIKTAN SONRA DEĞİŞTİRİLMİŞ
 ASK FOR A FRESH ONE|YENİSİNİ İSTE
+BANNER|AFİŞ
+ZOOM|YAKINLAŞTIR
+ONLINE NOW|ŞU AN ÇEVRİMİÇİ
+LED BY|LİDER
+SINCE|BAŞLANGIÇ
+WHERE|NEREDE
+PLAYS|OYNADIĞI SAAT
+DOES|YAPTIĞI
+ABOUT US|HAKKIMIZDA
+SOMETHING ELSE|BAŞKA BİR ŞEY
+SENDING…|GÖNDERİLİYOR…
+YOUR ORG|ORG'UN
+OPS PLANNED|PLANLI OPERASYON
+ORG LOOK|ORG GÖRÜNÜMÜ
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|ORG SAYFANIN ÜSTÜNDE VE ORG LİSTESİNDEKİ KARTININ ARKASINDA
+USE THIS BANNER|BU AFİŞİ KULLAN
+ANOTHER PICTURE|BAŞKA RESİM
+ADD A PICTURE|RESİM EKLE
+CHANGE PICTURE|RESMİ DEĞİŞTİR
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|TAŞIMAK İÇİN SÜRÜKLE. LİSTEDE ÇİZGİLERİN ARASI GÖRÜNÜR, ADIN SOLDA.
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|YÜKSEKLİĞİNİN 4 KATI GENİŞ, EN İYİSİ 1600 X 400. EN AZ 800 X 200, EN FAZLA 2 MB, JPG, PNG YA DA WEBP. HERKESE UYGUN OLSUN: ŞİKÂYET EDİLEBİLİR, BİZ DE KALDIRABİLİRİZ.
+YOUR BANNER IS UP|AFİŞİN YAYINDA
+BANNER REMOVED|AFİŞ KALDIRILDI
+⚑ REPORT ORG|⚑ ORG'U BİLDİR
+REPORT {} - WHAT'S WRONG?|{} BİLDİR - SORUN NE?
+THE PICTURE|RESİM
+THE NAME OR WORDS|AD YA DA YAZILAR
+HATE OR HARASSMENT|NEFRET YA DA TACİZ
+SPAM OR A SCAM|SPAM YA DA DOLANDIRICILIK
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|ADINLA SPOONER SYSTEMS'E GİDER. ORG'A SÖYLENMEZ.
+USE A JPG, PNG OR WEBP PICTURE|JPG, PNG YA DA WEBP RESİM KULLAN
+THAT FILE IS TOO BIG - 2 MB AT MOST|DOSYA ÇOK BÜYÜK - EN FAZLA 2 MB
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|RESİM ÇOK KÜÇÜK - EN AZ 800 X 200
+THIS ORG CAN'T HAVE A BANNER|BU ORG AFİŞ KULLANAMAZ
+TOO MANY NEW BANNERS - TRY IN AN HOUR|ÇOK FAZLA YENİ AFİŞ - BİR SAAT SONRA DENE
+USE YOUR TWITCH PICTURE?|TWITCH RESMİN KULLANILSIN MI?
+USE YOUR DISCORD PICTURE?|DISCORD RESMİN KULLANILSIN MI?
+USE YOUR PICTURE?|RESMİN KULLANILSIN MI?
+It goes on your player card, in friends lists and in your org, where other players see it.|Oyuncu kartında, arkadaş listelerinde ve orgunda görünür; diğer oyuncular onu görür.
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|Twitch veya Discord adın yine hiç görünmez. İstediğin zaman Ayarlar > SOSYAL VE HESAP bölümünden değiştir.
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discord resmini bize yalnızca giriş yaptığında verir, bu yüzden onunla bir kez daha giriş yap.
+YES, USE IT|EVET, KULLAN
+USE THE TWITCH ONE|TWITCH'TEKİNİ KULLAN
+USE THE DISCORD ONE|DISCORD'DAKİNİ KULLAN
+NO, PLAIN PILOT|HAYIR, SADE PİLOT
+PLAIN PILOT|SADE PİLOT
+PLAIN PILOT IT IS|SADE PİLOT SEÇİLDİ
+YOUR PICTURE IS UP|RESMİN YAYINDA
+YOU HAVE NO PICTURE ON TWITCH|TWITCH'TE RESMİN YOK
+YOU HAVE NO PICTURE ON DISCORD|DISCORD'DA RESMİN YOK
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|O RESİM KALDIRILDI · BAŞKA BİRİNİ KULLAN
+YOU CAN ONLY USE THE PLAIN PILOT|YALNIZCA SADE PİLOTU KULLANABİLİRSİN
+COULD NOT GET YOUR PICTURE · TRY LATER|RESMİN ALINAMADI · SONRA DENE
+YOUR PICTURE|RESMİN
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|RESMİN KALDIRILDI. YİNE DE BİR RENK SEÇEBİLİRSİN
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|OYUNCU KARTINDA, ARKADAŞ LİSTELERİNDE VE ORGUNDA. TWITCH VEYA DISCORD ADIN HİÇ GÖRÜNMEZ
+UPDATE|GÜNCELLE
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|TWITCH'TE DEĞİŞTİRDİN Mİ? GÜNCELLE'YE BAS. YOKSA BİR HAFTA İÇİNDE KENDİLİĞİNDEN DEĞİŞİR.
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|DISCORD'DA DEĞİŞTİRDİN Mİ? GÜNCELLE'YE BAS VE DISCORD İLE BİR KEZ DAHA GİRİŞ YAP.
+INDECENT PICTURE|UYGUNSUZ RESİM
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|RESMİNİ VE BİYOGRAFİNİ AYARLAR › SOSYAL VE HESAP BÖLÜMÜNDEN DEĞİŞTİR
+BLUE|MAVİ
+AMBER|KEHRİBAR
+GREEN|YEŞİL
+PURPLE|MOR
+RED|KIRMIZI
+ORANGE|TURUNCU
+WHITE|BEYAZ
+OFFENSIVE BIO|HAKARET İÇEREN BİYOGRAFİ
+YOUR BIO|BİYOGRAFİN
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|BİYOGRAFİN KALDIRILDI VE YENİSİNİ YAZAMAZSIN
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|OYUNCU KARTINDA SENİNLE İLGİLİ BİRKAÇ SÖZ. HERKES OKUYABİLİR, O YÜZDEN NAZİK OL
+YOUR BIO IS UP|BİYOGRAFİN YAYINDA
+YOUR BIO IS GONE|BİYOGRAFİN SİLİNDİ
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|TEMİZ TUT: BU KELİMELERDEN BİRİNE İZİN YOK
+CHANGE THE ICON|SİMGEYİ DEĞİŞTİR
+Hauler by day, bounty hunter by night|Gündüz nakliyeci, gece ödül avcısı
 `,FIRST={terms:"BAŞLAMADAN ÖNCE",screen:"EKRAN",sign:"GİRİŞ YAP",alerts:"BİLDİRİMLER",lang:"DİL",langAuto:"Windows dilinden seçildi. İstediğin zaman Ayarlar > DİL bölümünden değiştirebilirsin.",langNote:"İstediğin zaman Ayarlar > DİL bölümünden değiştirebilirsin.",screenTitle:"NEREDE GÖRÜNSÜN?",screenSub:"Ekranların, Windows'taki yerleşimiyle. Birini seç, sonra orada nasıl görüneceğini belirle.",yourScreens:"EKRANLARIN",identify:"TANI · HER NUMARAYI GÖSTER",suggestNote:"Öneri: 2560 × 720 çözünürlüklü 32:9 bir ekran (Xeneon Edge), yoksa ana ekranın olmayan 32:9 bir ekran. 32:9 ekran yoksa kayan pencere.",howOn:"EKRAN {n} ÜZERİNDE NASIL GÖRÜNSÜN",fill:"EKRANI KAPLA",fillSub:"Kenardan kenara tüm pano. En iyisi, oyunun yanındaki 32:9 bir dokunmatik ekran. COCKPIT LOCK fareni ondan uzak tutar.",float:"KAYAN PENCERE",floatSub:"Taşıyıp boyutlandırabildiğin, oyunun üstüne sabitleyebildiğin bir pencere. Tek ekranın varsa ya da ekranı başka işler için de kullanıyorsan en iyisi.",mainWarn:"Bu senin ana ekranın. Kaplarsan oyunu örter: KAYAN PENCERE'yi ya da başka bir ekranı seç.",orientTitle:"YATAY YA DA DİKEY",wide:"YATAY",upright:"DİKEY",orientNote:"Dikey, uygulamanın penceresini uzun yapar: büyük bir ekranın kenarında ya da dik duran bir ekranı kaplayacak şekilde. İstediğin zaman Ayarlar > EKRAN bölümünden değiştirebilirsin.",signTitle:"SOSYAL ÖZELLİKLER İÇİN GİRİŞ YAP",signSub:"Geri kalan her şey giriş yapmadan da çalışır: YAYA, UÇUŞ, KARA, MFD ve TUŞLAR.",friends:"ARKADAŞLAR",friendsSub:"Kimin çevrimiçi ve nerede olduğunu gör, yeni kişiler ekle. Listen başka bir bilgisayara da seninle gelir.",party:"PARTİ",partySub:"Mürettebatının sağlığı, gemileri ve kalkanları.",lfg:"GRUP ARAMA",lfgSub:"Bir mürettebat bul ya da kendi grubunu ilan et.",orgs:"ORGLAR",orgsSub:"ORG sekmesinde birine katıl ya da yenisini kur.",signNote:"Diğerleri, oyundan okunan Star Citizen adını görür; Twitch ya da Discord yalnızca küçük bir işaret olarak görünür. Giriş tarayıcında açılır, yani uygulama parolanı asla görmez. Parti sunucusu yalnızca Twitch ya da Discord kullanıcı numaranı ve adını, arkadaş kodunu ve arkadaş listeni saklar.",signWith:"ŞUNUNLA GİRİŞ YAP",linkNote:"Sonradan ikisini de kullanırsan birbirine bağlanırlar: tek arkadaş listesi, tek org.",skip:"GİRİŞ YAPMADAN KULLAN",skipNote:"O zaman arkadaşların bu bilgisayarda kalır. Ayarlar > SOSYAL VE HESAP bölümünden sonra giriş yapabilir ya da sosyal özellikleri kapatabilirsin.",signedIn:"GİRİŞ YAPILDI ✓",finishBrowser:"TARAYICINDA TAMAMLA",opensBrowser:"TARAYICINI AÇAR",loading:"YÜKLENİYOR…",alertsTitle:"OYUNUN ÜSTÜNDE BİLDİRİMLER",alertsSub:"Davetler, arkadaşlık istekleri ve imdat çağrıları oyun ekranının üst kısmında belirir; böylece buradan yanıtlaman gerektiğini bilirsin.",overGame:"OYUNUN ÜSTÜNDE",on:"AÇIK",off:"KAPALI",size:"BOYUT",small:"KÜÇÜK",medium:"ORTA",large:"BÜYÜK",test:"TEST · ŞİMDİ OYUNDA BİR TANE GÖSTER",alertsNote:"Onlara tıklayamazsın; fareni ya da klavyeni de asla ele geçirmezler. Oyunun Borderless modunda olması gerekir. İstediğin zaman Ayarlar > OYUN KATMANI bölümünden değiştirebilirsin.",looks:"NASIL GÖRÜNÜR",sample:"<b>KESTREL</b> seni bir partiye davet etti · Spooner ekranından yanıtla",offNote:"Oyunun üstünde hiçbir şey çıkmaz. Davetler yine uygulamada görünür.",accept:"KABUL EDİYORUM",acceptNext:"KABUL EDİYORUM · İLERİ",showHere:"BURADA GÖSTER",finish:"BİTİR",next:"İLERİ",back:"GERİ",stepOf:"ADIM {i} / {n}",changeScreen:"· İSTEDİĞİN ZAMAN AYARLAR > EKRAN BÖLÜMÜNDEN YA DA TEPSİ SİMGESİNDEN DEĞİŞTİR",suggested:"ÖNERİLEN",main:"ANA",scrTitle:"Ekran {n}: {w} x {h}",scrMain:", ana ekranın",toastSwitch:"GEÇİLİYOR - UYGULAMA SEÇTİĞİN EKRANDA YENİDEN BAŞLIYOR",toastWaitSign:"GİRİŞİ TAMAMLADIĞINDA UYGULAMA GEÇİŞ YAPACAK",toastTest:"ANA EKRANININ ÜSTÜNDE BİR TEST BİLDİRİMİ GÖRÜNÜYOR",termsBody:["Spooner Systems resmî değildir, hayran yapımıdır: Cloud Imperium ya da Corsair ile bağlantılı değildir, onlar tarafından onaylanmaz veya desteklenmez; bu yüzden lütfen CIG desteğine bunu sorma. Star Citizen, gemileri (modelleri dahil), adları ve diğer tüm oyun içeriği Cloud Imperium'a aittir.","Ücretsizdir, asla satılmaz, olduğu gibi sunulur ve betadır: kendi sorumluluğunda kullanırsın ve Star Citizen'ın kendi koşullarına uymak sana aittir. Oyun ayarlarını ve tuş atamalarını yalnızca ilgili düğmelere bastığında değiştirir; tuşlara da yalnızca Star Citizen öndeyken bir düğmeye dokunduğunda basar. Bir oyun yaması bazı bölümlerini çalışmaz hâle getirebilir. Yalnızca partiler, arkadaşlar, grup arama, orglar, göndermeyi seçtiğin raporlar ve güncelleme denetimleri için veri gönderir. BAŞKA CİHAZDA KULLAN'ı açarsan, kendi ağında eklediğin cihazlar da paneli gösterebilir ve sen izin verince düğmelerine basabilir.","Koşulların tamamı ve bilgisayarından tam olarak nelerin çıktığı, uygulama klasöründeki LICENSE dosyasında yazar. Dosya İngilizcedir ve İngilizce koşullar geçerlidir. Bu not Ayarlar > YARDIM VE GÜNCELLEMELER > HAKKINDA bölümünde kalır."]};

@@ -1426,4 +1426,81 @@ APP DEFAULT|СТАНДАРТ ПРИЛОЖЕНИЯ
 YOUR LOADOUTS STAY SAVED|ТВОИ НАБОРЫ ОСТАНУТСЯ СОХРАНЕНЫ
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|ЭТОТ ФАЙЛ ИЗМЕНИЛИ ПОСЛЕ ЭКСПОРТА
 ASK FOR A FRESH ONE|ПОПРОСИ НОВЫЙ
+BANNER|БАННЕР
+ZOOM|МАСШТАБ
+ONLINE NOW|СЕЙЧАС В СЕТИ
+LED BY|ЛИДЕР
+SINCE|С
+WHERE|ГДЕ
+PLAYS|ИГРАЕТ
+DOES|ЗАНЯТИЯ
+ABOUT US|О НАС
+SOMETHING ELSE|ДРУГОЕ
+SENDING…|ОТПРАВКА…
+YOUR ORG|ВАША ОРГА
+OPS PLANNED|ЗАПЛАНИРОВАНО ОПЕРАЦИЙ
+ORG LOOK|ВИД ОРГИ
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|ВВЕРХУ СТРАНИЦЫ ОРГИ И ЗА ВАШЕЙ КАРТОЧКОЙ В СПИСКЕ ОРГ
+USE THIS BANNER|ВЗЯТЬ ЭТОТ БАННЕР
+ANOTHER PICTURE|ДРУГАЯ КАРТИНКА
+ADD A PICTURE|ДОБАВИТЬ КАРТИНКУ
+CHANGE PICTURE|СМЕНИТЬ КАРТИНКУ
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|ПЕРЕТАЩИТЕ, ЧТОБЫ СДВИНУТЬ. В СПИСКЕ ВИДНО ТО, ЧТО МЕЖДУ ЛИНИЯМИ, НАЗВАНИЕ СЛЕВА.
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|ШИРИНА В 4 РАЗА БОЛЬШЕ ВЫСОТЫ, ЛУЧШЕ 1600 X 400. НЕ МЕНЬШЕ 800 X 200, ДО 2 МБ, JPG, PNG ИЛИ WEBP. ПОДХОДЯЩАЯ ДЛЯ ВСЕХ: НА НЕЁ МОГУТ ПОЖАЛОВАТЬСЯ, И МЫ МОЖЕМ ЕЁ УБРАТЬ.
+YOUR BANNER IS UP|ВАШ БАННЕР УЖЕ ВИДЕН
+BANNER REMOVED|БАННЕР УБРАН
+⚑ REPORT ORG|⚑ ПОЖАЛОВАТЬСЯ
+REPORT {} - WHAT'S WRONG?|ЖАЛОБА НА {} - ЧТО НЕ ТАК?
+THE PICTURE|КАРТИНКА
+THE NAME OR WORDS|НАЗВАНИЕ ИЛИ ТЕКСТ
+HATE OR HARASSMENT|НЕНАВИСТЬ ИЛИ ТРАВЛЯ
+SPAM OR A SCAM|СПАМ ИЛИ ОБМАН
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|УЙДЁТ В SPOONER SYSTEMS С ВАШИМ ИМЕНЕМ. ОРГА НЕ УЗНАЕТ.
+USE A JPG, PNG OR WEBP PICTURE|НУЖНА КАРТИНКА JPG, PNG ИЛИ WEBP
+THAT FILE IS TOO BIG - 2 MB AT MOST|ФАЙЛ СЛИШКОМ БОЛЬШОЙ - НЕ БОЛЬШЕ 2 МБ
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|КАРТИНКА СЛИШКОМ МАЛА - НЕ МЕНЬШЕ 800 X 200
+THIS ORG CAN'T HAVE A BANNER|ЭТОЙ ОРГЕ НЕЛЬЗЯ БАННЕР
+TOO MANY NEW BANNERS - TRY IN AN HOUR|СЛИШКОМ МНОГО НОВЫХ БАННЕРОВ - ПОПРОБУЙТЕ ЧЕРЕЗ ЧАС
+USE YOUR TWITCH PICTURE?|ИСПОЛЬЗОВАТЬ ФОТО С TWITCH?
+USE YOUR DISCORD PICTURE?|ИСПОЛЬЗОВАТЬ ФОТО ИЗ DISCORD?
+USE YOUR PICTURE?|ИСПОЛЬЗОВАТЬ ВАШЕ ФОТО?
+It goes on your player card, in friends lists and in your org, where other players see it.|Оно появится на вашей карточке игрока, в списках друзей и в вашей организации, где его видят другие игроки.
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|Ваше имя в Twitch или Discord по-прежнему никогда не показывается. Изменить можно в любой момент: Настройки > ОБЩЕНИЕ И АККАУНТ.
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discord сообщает нам ваше фото только при входе, поэтому войдите через него ещё раз.
+YES, USE IT|ДА, ИСПОЛЬЗОВАТЬ
+USE THE TWITCH ONE|ФОТО С TWITCH
+USE THE DISCORD ONE|ФОТО ИЗ DISCORD
+NO, PLAIN PILOT|НЕТ, ПРОСТОЙ ПИЛОТ
+PLAIN PILOT|ПРОСТОЙ ПИЛОТ
+PLAIN PILOT IT IS|ВЫБРАН ПРОСТОЙ ПИЛОТ
+YOUR PICTURE IS UP|ВАШЕ ФОТО УСТАНОВЛЕНО
+YOU HAVE NO PICTURE ON TWITCH|У ВАС НЕТ ФОТО НА TWITCH
+YOU HAVE NO PICTURE ON DISCORD|У ВАС НЕТ ФОТО В DISCORD
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|ЭТО ФОТО УДАЛЕНО · ВЫБЕРИТЕ ДРУГОЕ
+YOU CAN ONLY USE THE PLAIN PILOT|ВАМ ДОСТУПЕН ТОЛЬКО ПРОСТОЙ ПИЛОТ
+COULD NOT GET YOUR PICTURE · TRY LATER|НЕ УДАЛОСЬ ПОЛУЧИТЬ ФОТО · ПОПРОБУЙТЕ ПОЗЖЕ
+YOUR PICTURE|ВАШЕ ФОТО
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|ВАШЕ ФОТО УДАЛЕНО. ЦВЕТ ПО-ПРЕЖНЕМУ МОЖНО ВЫБРАТЬ
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|НА КАРТОЧКЕ ИГРОКА, В СПИСКАХ ДРУЗЕЙ И В ВАШЕЙ ОРГАНИЗАЦИИ. ВАШЕ ИМЯ В TWITCH ИЛИ DISCORD НИКОГДА НЕ ПОКАЗЫВАЕТСЯ
+UPDATE|ОБНОВИТЬ
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|СМЕНИЛИ НА TWITCH? НАЖМИТЕ ОБНОВИТЬ. ИНАЧЕ ОНО СМЕНИТСЯ САМО В ТЕЧЕНИЕ НЕДЕЛИ.
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|СМЕНИЛИ В DISCORD? НАЖМИТЕ ОБНОВИТЬ И ВОЙДИТЕ ЧЕРЕЗ DISCORD ЕЩЁ РАЗ.
+INDECENT PICTURE|НЕПРИСТОЙНОЕ ФОТО
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|СМЕНИТЬ ФОТО И БИО: НАСТРОЙКИ › ОБЩЕНИЕ И АККАУНТ
+BLUE|СИНИЙ
+AMBER|ЯНТАРНЫЙ
+GREEN|ЗЕЛЁНЫЙ
+PURPLE|ФИОЛЕТОВЫЙ
+RED|КРАСНЫЙ
+ORANGE|ОРАНЖЕВЫЙ
+WHITE|БЕЛЫЙ
+OFFENSIVE BIO|ОСКОРБИТЕЛЬНОЕ БИО
+YOUR BIO|О СЕБЕ
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|ВАШЕ БИО УДАЛЕНО, НОВОЕ НАПИСАТЬ НЕЛЬЗЯ
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|НЕСКОЛЬКО СЛОВ О СЕБЕ НА КАРТОЧКЕ ИГРОКА. ИХ МОГУТ ПРОЧИТАТЬ ВСЕ, ПОЭТОМУ БУДЬТЕ ДРУЖЕЛЮБНЫ
+YOUR BIO IS UP|ВАШЕ БИО УСТАНОВЛЕНО
+YOUR BIO IS GONE|ВАШЕ БИО УДАЛЕНО
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|БЕЗ РУГАТЕЛЬСТВ: ОДНО ИЗ ЭТИХ СЛОВ ЗАПРЕЩЕНО
+CHANGE THE ICON|СМЕНИТЬ ЗНАЧОК
+Hauler by day, bounty hunter by night|Днём грузовой пилот, ночью охотник за головами
 `,FIRST={terms:"ПЕРЕД НАЧАЛОМ",screen:"ЭКРАН",sign:"ВХОД",alerts:"УВЕДОМЛЕНИЯ",lang:"ЯЗЫК",langAuto:"Выбран по языку Windows. Сменить можно в любой момент: Настройки > ЯЗЫК.",langNote:"Сменить можно в любой момент: Настройки > ЯЗЫК.",screenTitle:"ГДЕ ПОКАЗЫВАТЬ?",screenSub:"Твои экраны, как они расположены в Windows. Выбери один, а затем - как показывать на нём.",yourScreens:"ТВОИ ЭКРАНЫ",identify:"ОПРЕДЕЛИТЬ · ПОКАЗАТЬ НОМЕРА",suggestNote:"Рекомендуем: экран 32:9 с 2560 × 720 (Xeneon Edge), затем экран 32:9, который не основной. Если экрана 32:9 нет - плавающее окно.",howOn:"КАК ПОКАЗЫВАТЬ НА ЭКРАНЕ {n}",fill:"НА ВЕСЬ ЭКРАН",fillSub:"Весь дашборд, от края до края. Лучше всего на сенсорном экране 32:9 рядом с игрой. БЛОКИРОВКА КОКПИТА не пускает на него мышь.",float:"ПЛАВАЮЩЕЕ ОКНО",floatSub:"Окно, которое можно двигать, менять в размере и закрепить поверх игры. Лучше всего, если экран один или нужен и для другого.",mainWarn:"Это твой основной экран. На весь экран приложение закроет игру: выбери ПЛАВАЮЩЕЕ ОКНО или другой экран.",orientTitle:"ГОРИЗОНТАЛЬНО ИЛИ ВЕРТИКАЛЬНО",wide:"ГОРИЗОНТАЛЬНО",upright:"ВЕРТИКАЛЬНО",orientNote:"Вертикально - окно приложения высокое: сбоку на большом экране или на весь экран, повёрнутый набок. Сменить можно в любой момент: Настройки > ЭКРАН.",signTitle:"ВОЙДИ ДЛЯ ОБЩЕНИЯ",signSub:"Всё остальное работает и без входа: ПЕШКОМ, ПОЛЁТ, НАЗЕМКА, MFD и КЛАВИШИ.",friends:"ДРУЗЬЯ",friendsSub:"Смотри, кто в сети и где, и добавляй людей. Список переедет с тобой на другой ПК.",party:"ГРУППА",partySub:"Здоровье, корабли и щиты твоего экипажа.",lfg:"ПОИСК ГРУППЫ",lfgSub:"Найди экипаж или размести свою группу.",orgs:"ОРГИ",orgsSub:"Вступи или создай свою во вкладке ORG.",signNote:"Другие видят твоё имя в Star Citizen, взятое из игры; Twitch или Discord - лишь маленький значок. Вход открывается в браузере, так что приложение никогда не видит твой пароль. Сервер групп хранит только твой номер и имя пользователя Twitch или Discord, твой код друга и список друзей.",signWith:"ВОЙТИ ЧЕРЕЗ",linkNote:"Если позже войдёшь через оба, они свяжутся: один список друзей, одна орга.",skip:"БЕЗ ВХОДА",skipNote:"Тогда друзья останутся на этом ПК. В Настройки > ОБЩЕНИЕ И АККАУНТ можно войти позже или отключить общение.",signedIn:"ВХОД ВЫПОЛНЕН ✓",finishBrowser:"ЗАВЕРШИ В БРАУЗЕРЕ",opensBrowser:"ОТКРОЕТСЯ БРАУЗЕР",loading:"ЗАГРУЗКА…",alertsTitle:"УВЕДОМЛЕНИЯ ПОВЕРХ ИГРЫ",alertsSub:"Приглашения, запросы в друзья и сигналы SOS появляются вверху экрана игры, чтобы ты знал, что пора ответить здесь.",overGame:"ПОВЕРХ ИГРЫ",on:"ВКЛ",off:"ВЫКЛ",size:"РАЗМЕР",small:"МАЛЫЙ",medium:"СРЕДНИЙ",large:"БОЛЬШОЙ",test:"ТЕСТ · ПОКАЗАТЬ СЕЙЧАС В ИГРЕ",alertsNote:"На них нельзя нажать, и они никогда не перехватывают мышь или клавиатуру. Игра должна быть в режиме Borderless. Сменить можно в любой момент: Настройки > ИГРОВОЙ ОВЕРЛЕЙ.",looks:"КАК ЭТО ВЫГЛЯДИТ",sample:"<b>KESTREL</b> приглашает тебя в группу · ответь на экране Spooner",offNote:"Поверх игры ничего. Приглашения всё равно видны в приложении.",accept:"ПРИНИМАЮ",acceptNext:"ПРИНИМАЮ · ДАЛЕЕ",showHere:"ПОКАЗАТЬ ЗДЕСЬ",finish:"ГОТОВО",next:"ДАЛЕЕ",back:"НАЗАД",stepOf:"ШАГ {i} ИЗ {n}",changeScreen:"· СМЕНИТЬ МОЖНО В ЛЮБОЙ МОМЕНТ: НАСТРОЙКИ > ЭКРАН ИЛИ ЗНАЧОК В ТРЕЕ",suggested:"РЕКОМЕНДУЕМ",main:"ОСНОВНОЙ",scrTitle:"Экран {n}: {w} x {h}",scrMain:", твой основной экран",toastSwitch:"ПЕРЕКЛЮЧЕНИЕ - ПРИЛОЖЕНИЕ ПЕРЕЗАПУСТИТСЯ НА ВЫБРАННОМ ЭКРАНЕ",toastWaitSign:"ПРИЛОЖЕНИЕ ПЕРЕКЛЮЧИТСЯ, КОГДА ТЫ ЗАВЕРШИШЬ ВХОД",toastTest:"ТЕСТОВОЕ УВЕДОМЛЕНИЕ СЕЙЧАС ВВЕРХУ ТВОЕГО ОСНОВНОГО ЭКРАНА",termsBody:["Spooner Systems - неофициальный фанатский проект: он не связан с Cloud Imperium или Corsair, не одобрен и не поддерживается ими, поэтому, пожалуйста, не обращайся по нему в поддержку CIG. Star Citizen, его корабли (включая модели), названия и весь остальной игровой контент принадлежат Cloud Imperium.","Приложение бесплатное, никогда не продаётся, предоставляется «как есть» и находится в бете: ты используешь его на свой риск, а соблюдать условия самого Star Citizen - твоя ответственность. Оно меняет настройки игры и назначения клавиш, только когда ты нажимаешь соответствующие кнопки, и нажимает клавиши, только когда ты жмёшь кнопку, а Star Citizen на переднем плане. Патч игры может нарушить работу отдельных частей. Оно отправляет данные только для групп, друзей, поиска группы, орг, отчётов, которые ты решишь отправить, и проверки обновлений. Если ты включишь НА ДРУГОМ УСТРОЙСТВЕ, устройства, добавленные тобой в твоей собственной сети, тоже смогут показывать панель и нажимать её кнопки, когда ты это разрешишь.","Полные условия и точный список того, что покидает твой ПК, - в файле LICENSE в папке приложения. Он на английском, и действуют условия на английском языке. Эта заметка остаётся в Настройки > ПОМОЩЬ И ОБНОВЛЕНИЯ > О ПРОГРАММЕ."]};

@@ -1426,4 +1426,81 @@ APP DEFAULT|앱 기본값
 YOUR LOADOUTS STAY SAVED|저장한 로드아웃은 그대로 남아요
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|내보낸 뒤 변경된 파일이에요
 ASK FOR A FRESH ONE|새 파일을 요청하세요
+BANNER|배너
+ZOOM|확대
+ONLINE NOW|현재 온라인
+LED BY|리더
+SINCE|창설
+WHERE|지역
+PLAYS|활동 시간
+DOES|활동
+ABOUT US|소개
+SOMETHING ELSE|기타
+SENDING…|보내는 중…
+YOUR ORG|내 조직
+OPS PLANNED|예정된 작전
+ORG LOOK|조직 꾸미기
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|조직 페이지 위쪽과 조직 목록의 카드 뒤에 표시됩니다
+USE THIS BANNER|이 배너 사용
+ANOTHER PICTURE|다른 사진
+ADD A PICTURE|사진 추가
+CHANGE PICTURE|사진 변경
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|끌어서 옮기세요. 목록에는 선 사이만 보이고 이름은 왼쪽에 나옵니다.
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|가로가 세로의 4배, 1600 X 400 권장. 최소 800 X 200, 최대 2 MB, JPG·PNG·WEBP. 누구나 봐도 괜찮은 사진으로: 신고될 수 있고 저희가 내릴 수 있습니다.
+YOUR BANNER IS UP|배너가 등록되었습니다
+BANNER REMOVED|배너를 지웠습니다
+⚑ REPORT ORG|⚑ 조직 신고
+REPORT {} - WHAT'S WRONG?|{} 신고 - 무엇이 문제인가요?
+THE PICTURE|사진
+THE NAME OR WORDS|이름이나 글
+HATE OR HARASSMENT|혐오나 괴롭힘
+SPAM OR A SCAM|스팸이나 사기
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|내 이름과 함께 Spooner Systems로 전달됩니다. 조직에는 알리지 않습니다.
+USE A JPG, PNG OR WEBP PICTURE|JPG, PNG 또는 WEBP 사진을 쓰세요
+THAT FILE IS TOO BIG - 2 MB AT MOST|파일이 너무 큽니다 - 최대 2 MB
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|사진이 너무 작습니다 - 최소 800 X 200
+THIS ORG CAN'T HAVE A BANNER|이 조직은 배너를 쓸 수 없습니다
+TOO MANY NEW BANNERS - TRY IN AN HOUR|새 배너가 너무 많습니다 - 한 시간 뒤에 다시
+USE YOUR TWITCH PICTURE?|TWITCH 사진을 사용할까요?
+USE YOUR DISCORD PICTURE?|DISCORD 사진을 사용할까요?
+USE YOUR PICTURE?|내 사진을 사용할까요?
+It goes on your player card, in friends lists and in your org, where other players see it.|플레이어 카드, 친구 목록, 조직에 표시되며 다른 플레이어가 볼 수 있습니다.
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|Twitch나 Discord 이름은 계속 표시되지 않습니다. 설정 > 소셜 및 계정에서 언제든지 바꿀 수 있습니다.
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discord 사진은 로그인할 때만 받을 수 있어 Discord로 한 번 더 로그인해야 합니다.
+YES, USE IT|네, 사용
+USE THE TWITCH ONE|TWITCH 사진 사용
+USE THE DISCORD ONE|DISCORD 사진 사용
+NO, PLAIN PILOT|아니요, 기본 파일럿
+PLAIN PILOT|기본 파일럿
+PLAIN PILOT IT IS|기본 파일럿으로 설정했습니다
+YOUR PICTURE IS UP|사진이 등록되었습니다
+YOU HAVE NO PICTURE ON TWITCH|TWITCH에 사진이 없습니다
+YOU HAVE NO PICTURE ON DISCORD|DISCORD에 사진이 없습니다
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|그 사진은 삭제되었습니다 · 다른 사진을 사용하세요
+YOU CAN ONLY USE THE PLAIN PILOT|기본 파일럿만 사용할 수 있습니다
+COULD NOT GET YOUR PICTURE · TRY LATER|사진을 가져오지 못했습니다 · 나중에 다시 시도하세요
+YOUR PICTURE|내 사진
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|사진이 삭제되었습니다. 색상은 계속 고를 수 있습니다
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|플레이어 카드, 친구 목록, 조직에 표시됩니다. TWITCH나 DISCORD 이름은 표시되지 않습니다
+UPDATE|업데이트
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|TWITCH에서 바꿨나요? 업데이트를 누르세요. 누르지 않아도 일주일 안에 반영됩니다.
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|DISCORD에서 바꿨나요? 업데이트를 누르고 DISCORD로 한 번 더 로그인하세요.
+INDECENT PICTURE|부적절한 사진
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|사진과 소개 변경: 설정 › 소셜 및 계정
+BLUE|파랑
+AMBER|호박색
+GREEN|초록
+PURPLE|보라
+RED|빨강
+ORANGE|주황
+WHITE|하양
+OFFENSIVE BIO|불쾌한 소개
+YOUR BIO|내 소개
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|소개가 삭제되었으며 새로 쓸 수 없습니다
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|플레이어 카드에 표시되는 짧은 소개입니다. 누구나 읽을 수 있으니 예의를 지켜 주세요
+YOUR BIO IS UP|소개가 등록되었습니다
+YOUR BIO IS GONE|소개를 지웠습니다
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|사용할 수 없는 단어가 있습니다
+CHANGE THE ICON|아이콘 변경
+Hauler by day, bounty hunter by night|낮에는 화물 조종사, 밤에는 현상금 사냥꾼
 `,FIRST={terms:"시작하기 전에",screen:"화면",sign:"로그인",alerts:"알림",lang:"언어",langAuto:"Windows 언어에 맞춰 선택했습니다. 설정 > 언어에서 언제든 바꿀 수 있습니다.",langNote:"설정 > 언어에서 언제든 바꿀 수 있습니다.",screenTitle:"어디에 표시할까요?",screenSub:"Windows에 배치된 화면 그대로입니다. 화면을 하나 고른 뒤 표시 방식을 선택하세요.",yourScreens:"내 화면",identify:"식별 · 화면별 번호 표시",suggestNote:"추천 순서: 2560 × 720의 32:9 화면(Xeneon Edge), 그다음 메인이 아닌 32:9 화면입니다. 32:9 화면이 없으면 플로팅 창을 추천합니다.",howOn:"화면 {n}에 표시하는 방식",fill:"화면 채우기",fillSub:"대시보드 전체를 화면 끝까지 채웁니다. 게임 옆에 둔 32:9 터치스크린에 가장 좋습니다. COCKPIT LOCK을 켜면 마우스가 들어오지 않습니다.",float:"플로팅 창",floatSub:"옮기고 크기를 조절하며 게임 위에 고정할 수 있는 창입니다. 화면이 하나뿐이거나 다른 용도로도 쓰는 화면에 가장 좋습니다.",mainWarn:"메인 화면입니다. 가득 채우면 게임이 가려지므로 플로팅 창이나 다른 화면을 선택하세요.",orientTitle:"가로 또는 세로",wide:"가로",upright:"세로",orientNote:"세로를 선택하면 앱 창이 세로로 길어집니다. 큰 화면의 옆쪽에 두거나 세로로 세운 화면을 채울 때 좋습니다. 설정 > 화면에서 언제든 바꿀 수 있습니다.",signTitle:"소셜 기능 로그인",signSub:"다른 기능은 로그인 없이도 모두 작동합니다: 도보, 비행, 지상, MFD, 키 설정.",friends:"친구",friendsSub:"누가 어디에 접속해 있는지 보고 친구를 추가하세요. 목록은 다른 PC에서도 그대로 유지됩니다.",party:"파티",partySub:"파티원의 체력, 함선, 실드를 확인합니다.",lfg:"파티 찾기",lfgSub:"함께할 파티를 찾거나 직접 모집하세요.",orgs:"조직",orgsSub:"ORG 탭에서 가입하거나 새로 만드세요.",signNote:"다른 사람에게는 게임에서 읽어 온 Star Citizen 이름이 표시되고, Twitch나 Discord는 작은 표시로만 나타납니다. 로그인은 브라우저에서 진행되므로 앱은 비밀번호를 볼 수 없습니다. 파티 서버에는 Twitch 또는 Discord 사용자 번호와 이름, 친구 코드, 친구 목록만 저장됩니다.",signWith:"로그인 방법",linkNote:"나중에 둘 다 사용하면 연동됩니다. 친구 목록도 하나, 조직도 하나입니다.",skip:"로그인 없이 사용",skipNote:"이 경우 친구는 이 PC에만 저장됩니다. 설정 > 소셜 및 계정에서 나중에 로그인하거나 소셜 기능을 끌 수 있습니다.",signedIn:"로그인됨 ✓",finishBrowser:"브라우저에서 완료하세요",opensBrowser:"브라우저가 열립니다",loading:"불러오는 중…",alertsTitle:"게임 위 알림",alertsSub:"초대, 친구 요청, 구조 신호가 게임 화면 상단에 표시되어 여기서 응답해야 할 때를 알 수 있습니다.",overGame:"게임 위 표시",on:"켜짐",off:"꺼짐",size:"크기",small:"작게",medium:"보통",large:"크게",test:"테스트 · 지금 게임에 표시",alertsNote:"알림은 클릭할 수 없으며 마우스나 키보드를 가로채지 않습니다. 게임이 Borderless 모드여야 합니다. 설정 > 게임 오버레이에서 언제든 바꿀 수 있습니다.",looks:"표시 예시",sample:"<b>KESTREL</b> 님이 파티에 초대했습니다 · Spooner 화면에서 응답하세요",offNote:"게임 위에 아무것도 표시하지 않습니다. 초대는 앱에 계속 표시됩니다.",accept:"동의합니다",acceptNext:"동의 · 다음",showHere:"여기에 표시",finish:"완료",next:"다음",back:"뒤로",stepOf:"{i}/{n}단계",changeScreen:"· 설정 > 화면 또는 트레이 아이콘에서 언제든 변경 가능",suggested:"추천",main:"메인",scrTitle:"화면 {n}: {w} x {h}",scrMain:", 메인 화면",toastSwitch:"전환 중 - 선택한 화면에서 앱이 다시 시작됩니다",toastWaitSign:"로그인을 마치면 앱이 전환됩니다",toastTest:"메인 화면 상단에 테스트 알림이 표시되고 있습니다",termsBody:["Spooner Systems는 팬이 만든 비공식 앱입니다. Cloud Imperium이나 Corsair와 제휴 관계가 없고 두 회사의 보증이나 지원도 받지 않으므로, CIG 고객지원에 이 앱에 대해 문의하지 말아 주세요. Star Citizen과 그 함선(모델 포함), 이름 및 기타 모든 게임 콘텐츠는 Cloud Imperium의 소유입니다.",'이 앱은 무료이며 절대 판매되지 않습니다. 있는 그대로 제공되는 베타 버전이므로 사용에 따른 위험은 본인이 부담하며, Star Citizen 자체 약관을 지키는 것도 본인의 책임입니다. 게임 설정과 키 설정은 해당 버튼을 누를 때만 변경하고, 키 입력은 Star Citizen이 맨 앞에 있는 상태에서 버튼을 터치할 때만 합니다. 게임 패치로 일부 기능이 작동하지 않을 수 있습니다. 데이터는 파티, 친구, 파티 찾기, 조직, 직접 보내기로 선택한 보고서, 업데이트 확인을 위해서만 전송합니다. "다른 기기에서 사용"을 켜면 본인의 네트워크에 추가한 기기에서도 대시보드를 볼 수 있고, 허용하면 버튼도 누를 수 있습니다.',"약관 전문과 PC에서 전송되는 정보의 정확한 내용은 앱 폴더의 LICENSE 파일에 있습니다. 이 파일은 영어로 되어 있으며 영어 약관이 적용됩니다. 이 안내는 설정 > 도움말 및 업데이트 > 정보에서 언제든 볼 수 있습니다."]};

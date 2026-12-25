@@ -1426,4 +1426,81 @@ APP DEFAULT|アプリの標準
 YOUR LOADOUTS STAY SAVED|保存したロードアウトは残ります
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|このファイルは書き出し後に変更されています
 ASK FOR A FRESH ONE|新しいファイルをもらってください
+BANNER|バナー
+ZOOM|ズーム
+ONLINE NOW|オンライン中
+LED BY|リーダー
+SINCE|設立
+WHERE|地域
+PLAYS|活動時間
+DOES|活動
+ABOUT US|私たちについて
+SOMETHING ELSE|その他
+SENDING…|送信中…
+YOUR ORG|あなたの組織
+OPS PLANNED|予定中の作戦
+ORG LOOK|組織の見た目
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|組織ページの上部と、組織一覧のカードの背景に表示されます
+USE THIS BANNER|このバナーを使う
+ANOTHER PICTURE|別の画像
+ADD A PICTURE|画像を追加
+CHANGE PICTURE|画像を変更
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|ドラッグで移動。一覧では線の間が表示され、名前は左側に出ます。
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|横は縦の4倍、おすすめは1600 X 400。最小800 X 200、2 MBまで、JPG・PNG・WEBP。誰が見ても問題ない画像に。通報されることがあり、削除する場合があります。
+YOUR BANNER IS UP|バナーを公開しました
+BANNER REMOVED|バナーを削除しました
+⚑ REPORT ORG|⚑ 組織を通報
+REPORT {} - WHAT'S WRONG?|{} を通報 - 何が問題ですか?
+THE PICTURE|画像
+THE NAME OR WORDS|名前や文章
+HATE OR HARASSMENT|ヘイトや嫌がらせ
+SPAM OR A SCAM|スパムや詐欺
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|あなたの名前とともに Spooner Systems に届きます。組織には知らされません。
+USE A JPG, PNG OR WEBP PICTURE|JPG・PNG・WEBPの画像を使ってください
+THAT FILE IS TOO BIG - 2 MB AT MOST|ファイルが大きすぎます - 2 MBまで
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|画像が小さすぎます - 800 X 200以上
+THIS ORG CAN'T HAVE A BANNER|この組織はバナーを使えません
+TOO MANY NEW BANNERS - TRY IN AN HOUR|バナーの変更が多すぎます - 1時間後にもう一度
+USE YOUR TWITCH PICTURE?|TWITCHの画像を使いますか？
+USE YOUR DISCORD PICTURE?|DISCORDの画像を使いますか？
+USE YOUR PICTURE?|あなたの画像を使いますか？
+It goes on your player card, in friends lists and in your org, where other players see it.|プレイヤーカード、フレンドリスト、ORGに表示され、他のプレイヤーに見えます。
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|TwitchやDiscordの名前はこれまでどおり表示されません。設定 > ソーシャルとアカウントでいつでも変更できます。
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discordの画像はサインイン時にしか取得できないため、もう一度Discordでサインインしてください。
+YES, USE IT|はい、使う
+USE THE TWITCH ONE|TWITCHの画像を使う
+USE THE DISCORD ONE|DISCORDの画像を使う
+NO, PLAIN PILOT|いいえ、標準パイロット
+PLAIN PILOT|標準パイロット
+PLAIN PILOT IT IS|標準パイロットにしました
+YOUR PICTURE IS UP|画像を設定しました
+YOU HAVE NO PICTURE ON TWITCH|TWITCHに画像がありません
+YOU HAVE NO PICTURE ON DISCORD|DISCORDに画像がありません
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|その画像は削除されました · 別の画像を使ってください
+YOU CAN ONLY USE THE PLAIN PILOT|標準パイロットのみ使えます
+COULD NOT GET YOUR PICTURE · TRY LATER|画像を取得できませんでした · 後でお試しください
+YOUR PICTURE|あなたの画像
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|画像は削除されました。色は引き続き選べます
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|プレイヤーカード、フレンドリスト、ORGに表示。TWITCHやDISCORDの名前は表示されません
+UPDATE|更新
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|TWITCHで変更しましたか？更新を押してください。押さなくても1週間以内に反映されます。
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|DISCORDで変更しましたか？更新を押し、もう一度DISCORDでサインインしてください。
+INDECENT PICTURE|不適切な画像
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|画像と自己紹介の変更は 設定 › ソーシャルとアカウント
+BLUE|青
+AMBER|アンバー
+GREEN|緑
+PURPLE|紫
+RED|赤
+ORANGE|オレンジ
+WHITE|白
+OFFENSIVE BIO|不快な自己紹介
+YOUR BIO|自己紹介
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|自己紹介は削除されました。新しく書くことはできません
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|プレイヤーカードに載るひとこと。誰でも読めるので、気持ちのよい内容にしてください
+YOUR BIO IS UP|自己紹介を設定しました
+YOUR BIO IS GONE|自己紹介を消しました
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|使えない言葉が含まれています
+CHANGE THE ICON|アイコンを変更
+Hauler by day, bounty hunter by night|昼は運送屋、夜は賞金稼ぎ
 `,FIRST={terms:"はじめる前に",screen:"画面",sign:"サインイン",alerts:"通知",lang:"言語",langAuto:"Windowsの言語に合わせて選択しました。設定 > 言語でいつでも変更できます。",langNote:"設定 > 言語でいつでも変更できます。",screenTitle:"どこに表示しますか？",screenSub:"Windowsでの配置どおりの画面です。画面を選び、次に表示方法を選んでください。",yourScreens:"あなたの画面",identify:"識別 · 各画面の番号を表示",suggestNote:"おすすめ：2560 × 720の32:9画面（Xeneon Edge）、次にメインではない32:9画面。32:9画面がない場合はフローティングウィンドウです。",howOn:"画面{n}での表示方法",fill:"画面全体に表示",fillSub:"ダッシュボードを画面いっぱいに表示します。ゲームの横に置いた32:9タッチスクリーンに最適です。コックピットロックでマウスが入らないようにできます。",float:"フローティングウィンドウ",floatSub:"移動やサイズ変更ができ、ゲームの上に固定もできるウィンドウです。画面が1つの場合や、他の用途にも使う画面に最適です。",mainWarn:"これはメイン画面です。全体に表示するとゲームが隠れます：「フローティングウィンドウ」か別の画面を選んでください。",orientTitle:"横か縦か",wide:"横",upright:"縦",orientNote:"「縦」はアプリのウィンドウを縦長にします。大きな画面の端に置いたり、縦置きの画面全体に表示したりできます。設定 > 画面でいつでも変更できます。",signTitle:"ソーシャル機能にサインイン",signSub:"徒歩、フライト、地上車両、MFD、キーバインドなど、ほかの機能はサインインなしで使えます。",friends:"フレンド",friendsSub:"誰がどこにいるかを確認し、フレンドを追加できます。リストは別のPCにも引き継がれます。",party:"パーティー",partySub:"クルーの体力、船、シールド。",lfg:"パーティー募集",lfgSub:"クルーを探すか、自分のグループを募集できます。",orgs:"組織",orgsSub:"組織タブで参加または設立できます。",signNote:"他の人に見えるのは、ゲームから読み取ったStar Citizenの名前です。TwitchやDiscordは小さなマークで表示されるだけです。サインインはブラウザーで開くため、アプリがパスワードを見ることはありません。パーティーサーバーが保存するのは、TwitchまたはDiscordのユーザー番号と名前、フレンドコード、フレンドリストだけです。",signWith:"サインイン方法",linkNote:"後で両方使うと連携され、フレンドリストと組織が1つにまとまります。",skip:"サインインせずに使う",skipNote:"その場合、フレンドはこのPCにのみ保存されます。後でサインインしたり、ソーシャル機能をオフにしたりするには、設定 > ソーシャルとアカウントを開いてください。",signedIn:"サインイン済み ✓",finishBrowser:"ブラウザーで完了してください",opensBrowser:"ブラウザーが開きます",loading:"読み込み中…",alertsTitle:"ゲーム上の通知",alertsSub:"招待、フレンド申請、救難ビーコンがゲーム画面の上部に表示されるので、ここで応答すべきときがわかります。",overGame:"ゲーム上に表示",on:"オン",off:"オフ",size:"サイズ",small:"小",medium:"中",large:"大",test:"テスト · 今すぐゲーム内に表示",alertsNote:"通知はクリックできず、マウスやキーボードの操作を奪うこともありません。ゲームをBorderlessにする必要があります。設定 > ゲームオーバーレイでいつでも変更できます。",looks:"表示例",sample:"<b>KESTREL</b>からパーティーに招待されました · Spoonerの画面で応答してください",offNote:"ゲーム上には何も表示しません。招待はアプリ内に表示されます。",accept:"同意する",acceptNext:"同意する · 次へ",showHere:"ここに表示",finish:"完了",next:"次へ",back:"戻る",stepOf:"ステップ {i} / {n}",changeScreen:"· 設定 > 画面、またはトレイアイコンからいつでも変更できます",suggested:"おすすめ",main:"メイン",scrTitle:"画面{n}：{w} x {h}",scrMain:"、メイン画面",toastSwitch:"切り替え中 - 選んだ画面でアプリが再起動します",toastWaitSign:"サインインが完了するとアプリが切り替わります",toastTest:"メイン画面の上部にテスト通知を表示しています",termsBody:["Spooner Systemsは非公式のファンメイドアプリです。Cloud ImperiumやCorsairとの提携はなく、承認やサポートも受けていません。このアプリについてCIGサポートに問い合わせないでください。Star Citizen、その船（モデルを含む）、名称、その他すべてのゲームコンテンツはCloud Imperiumに帰属します。","無料で、販売されることはありません。現状のまま提供されるベータ版です。ご利用は自己責任となり、Star Citizenの利用規約を守ることもご自身の責任です。ゲームの設定とキーバインドを変更するのは、そのためのボタンを押したときだけです。キーバインドを押すのは、Star Citizenが最前面にある状態でボタンをタップしたときだけです。ゲームのパッチによって一部が動かなくなることがあります。データを送信するのは、パーティー、フレンド、パーティー募集、組織、自分で送信を選んだレポート、更新の確認のためだけです。「別のデバイスで使う」をオンにすると、自分のネットワークで追加したデバイスにもダッシュボードを表示でき、許可すればそのボタンも押せます。","規約の全文と、PCから送信される内容の詳細は、アプリフォルダーのLICENSEファイルにあります。ファイルは英語で、英語版の規約が適用されます。この案内は、設定 > ヘルプと更新 > このアプリについてでいつでも確認できます。"]};

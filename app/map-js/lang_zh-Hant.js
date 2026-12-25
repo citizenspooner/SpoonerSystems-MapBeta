@@ -1426,4 +1426,81 @@ APP DEFAULT|應用程式預設
 YOUR LOADOUTS STAY SAVED|你的配置方案會保留
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|該檔案在匯出後被修改過
 ASK FOR A FRESH ONE|請索取一份新的
+BANNER|橫幅
+ZOOM|縮放
+ONLINE NOW|目前在線
+LED BY|領導者
+SINCE|成立於
+WHERE|地區
+PLAYS|活動時間
+DOES|活動
+ABOUT US|關於我們
+SOMETHING ELSE|其他
+SENDING…|傳送中…
+YOUR ORG|你的組織
+OPS PLANNED|計劃中的行動
+ORG LOOK|組織外觀
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|顯示在組織頁面頂部以及組織瀏覽器中你的卡片背後
+USE THIS BANNER|使用此橫幅
+ANOTHER PICTURE|換一張圖片
+ADD A PICTURE|新增圖片
+CHANGE PICTURE|更換圖片
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|拖曳即可移動。瀏覽器只顯示兩條線之間的部分，名稱在左側。
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|寬度為高度的 4 倍，最佳 1600 X 400。至少 800 X 200，最大 2 MB，JPG、PNG 或 WEBP。請保持適合所有人：圖片可能被檢舉，我們可以將其移除。
+YOUR BANNER IS UP|你的橫幅已上線
+BANNER REMOVED|橫幅已移除
+⚑ REPORT ORG|⚑ 檢舉組織
+REPORT {} - WHAT'S WRONG?|檢舉 {} - 有什麼問題？
+THE PICTURE|圖片
+THE NAME OR WORDS|名稱或文字
+HATE OR HARASSMENT|仇恨或騷擾
+SPAM OR A SCAM|垃圾訊息或詐騙
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|將連同你的名字傳送給 Spooner Systems。該組織不會得知。
+USE A JPG, PNG OR WEBP PICTURE|請使用 JPG、PNG 或 WEBP 圖片
+THAT FILE IS TOO BIG - 2 MB AT MOST|檔案太大 - 最大 2 MB
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|圖片太小 - 至少 800 X 200
+THIS ORG CAN'T HAVE A BANNER|該組織不能使用橫幅
+TOO MANY NEW BANNERS - TRY IN AN HOUR|新橫幅太多 - 一小時後再試
+USE YOUR TWITCH PICTURE?|使用你的 TWITCH 頭像？
+USE YOUR DISCORD PICTURE?|使用你的 DISCORD 頭像？
+USE YOUR PICTURE?|使用你的頭像？
+It goes on your player card, in friends lists and in your org, where other players see it.|它會顯示在你的玩家卡片、好友清單和組織中，其他玩家可以看到。
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|你的 Twitch 或 Discord 名稱仍然不會顯示。可隨時在 設定 > 社交與帳號 中變更。
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discord 只在登入時提供你的頭像，所以請再用它登入一次。
+YES, USE IT|是，使用
+USE THE TWITCH ONE|用 TWITCH 的
+USE THE DISCORD ONE|用 DISCORD 的
+NO, PLAIN PILOT|不，用普通飛行員
+PLAIN PILOT|普通飛行員
+PLAIN PILOT IT IS|已設為普通飛行員
+YOUR PICTURE IS UP|你的頭像已生效
+YOU HAVE NO PICTURE ON TWITCH|你在 TWITCH 上沒有頭像
+YOU HAVE NO PICTURE ON DISCORD|你在 DISCORD 上沒有頭像
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|該頭像已被移除 · 請換一個
+YOU CAN ONLY USE THE PLAIN PILOT|你只能使用普通飛行員
+COULD NOT GET YOUR PICTURE · TRY LATER|無法取得你的頭像 · 請稍後再試
+YOUR PICTURE|你的頭像
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|你的頭像已被移除。你仍可選擇顏色
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|顯示在你的玩家卡片、好友清單和組織中。你的 TWITCH 或 DISCORD 名稱不會顯示
+UPDATE|更新
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|在 TWITCH 上換了？按更新。不按也會在一週內自動更換。
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|在 DISCORD 上換了？按更新，然後再用 DISCORD 登入一次。
+INDECENT PICTURE|不雅頭像
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|變更頭像和簡介：設定 › 社交與帳號
+BLUE|藍色
+AMBER|琥珀色
+GREEN|綠色
+PURPLE|紫色
+RED|紅色
+ORANGE|橙色
+WHITE|白色
+OFFENSIVE BIO|冒犯性簡介
+YOUR BIO|你的簡介
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|你的簡介已被移除，且不能再寫新的
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|在玩家卡片上簡單介紹自己。所有人都能看到，請保持友善
+YOUR BIO IS UP|你的簡介已生效
+YOUR BIO IS GONE|你的簡介已刪除
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|請文明用語：其中有不允許的詞
+CHANGE THE ICON|變更圖示
+Hauler by day, bounty hunter by night|白天跑貨運，晚上獵賞金
 `,FIRST={terms:"開始之前",screen:"螢幕",sign:"登入",alerts:"通知",lang:"語言",langAuto:"已依你的 Windows 語言選擇。可隨時在 設定 > 語言 變更。",langNote:"可隨時在 設定 > 語言 變更。",screenTitle:"要顯示在哪裡？",screenSub:"這是你在 Windows 中的螢幕排列。選一個螢幕，再選擇顯示方式。",yourScreens:"你的螢幕",identify:"識別 · 顯示各螢幕編號",suggestNote:"建議順序：2560 × 720 的 32:9 螢幕（Xeneon Edge），其次是非主螢幕的 32:9 螢幕。沒有 32:9 螢幕時，則使用浮動視窗。",howOn:"在螢幕 {n} 上的顯示方式",fill:"填滿螢幕",fillSub:"完整儀表板，填滿整個畫面。最適合放在遊戲旁的 32:9 觸控螢幕。COCKPIT LOCK 可防止滑鼠移入。",float:"浮動視窗",floatSub:"可移動、調整大小，也能釘選在遊戲上層的視窗。最適合只有一個螢幕，或該螢幕還有其他用途時使用。",mainWarn:"這是你的主螢幕。填滿會蓋住遊戲：請選擇浮動視窗或其他螢幕。",orientTitle:"水平或垂直",wide:"水平",upright:"垂直",orientNote:"垂直會讓 App 視窗變成直式：可放在大螢幕側邊，或填滿直立擺放的螢幕。可隨時在 設定 > 螢幕 變更。",signTitle:"登入以使用社交功能",signSub:"其他功能不登入也能用：步行、飛行、地面、MFD 與按鍵綁定。",friends:"好友",friendsSub:"查看誰在線上、人在哪裡，並新增好友。換到另一台電腦，好友名單也會跟著你。",party:"隊伍",partySub:"隊友的生命值、飛船與護盾。",lfg:"尋找隊伍",lfgSub:"尋找隊友，或發布自己的隊伍。",orgs:"組織",orgsSub:"在 ORG 分頁加入或建立組織。",signNote:"其他人會看到從遊戲讀取的 Star Citizen 名稱；Twitch 或 Discord 只會顯示為小圖示。登入會在瀏覽器中進行，因此 App 絕不會看到你的密碼。隊伍伺服器只保存你的 Twitch 或 Discord 使用者編號與名稱、好友代碼和好友名單。",signWith:"登入方式",linkNote:"之後兩個都登入，就會互相連結：共用一份好友名單、一個組織。",skip:"不登入直接使用",skipNote:"好友資料將只留在這台電腦。之後可在 設定 > 社交與帳號 登入，或關閉社交功能。",signedIn:"已登入 ✓",finishBrowser:"請在瀏覽器完成登入",opensBrowser:"將開啟瀏覽器",loading:"載入中…",alertsTitle:"在遊戲上層顯示通知",alertsSub:"邀請、好友申請與求救信標會在遊戲畫面上方跳出，提醒你到這裡回應。",overGame:"遊戲上層",on:"開",off:"關",size:"大小",small:"小",medium:"中",large:"大",test:"測試 · 立即在遊戲中顯示通知",alertsNote:"通知無法點擊，也絕不會搶走滑鼠或鍵盤。遊戲必須使用 Borderless 模式。可隨時在 設定 > 遊戲上層 變更。",looks:"顯示效果",sample:"<b>KESTREL</b> 邀請你加入隊伍 · 請在 Spooner 螢幕上回應",offNote:"遊戲上層不顯示任何內容。邀請仍會顯示在 App 中。",accept:"我同意",acceptNext:"我同意 · 下一步",showHere:"在此顯示",finish:"完成",next:"下一步",back:"上一步",stepOf:"步驟 {i} / {n}",changeScreen:"· 可隨時在 設定 > 螢幕 或從系統匣圖示變更",suggested:"建議",main:"主螢幕",scrTitle:"螢幕 {n}：{w} x {h}",scrMain:"，你的主螢幕",toastSwitch:"切換中 - App 將在你選擇的螢幕上重新啟動",toastWaitSign:"完成登入後，App 就會切換",toastTest:"主螢幕上方正在顯示測試通知",termsBody:["Spooner Systems 是非官方的玩家自製軟體：與 Cloud Imperium 或 Corsair 沒有任何關係，也未獲其認可或支援，因此請勿向 CIG 客服詢問本軟體的問題。Star Citizen、其飛船（包括模型）、名稱及所有其他遊戲內容均屬 Cloud Imperium 所有。","本軟體免費、絕不販售、按現狀提供，且為測試版：使用風險由你自行承擔，遵守 Star Citizen 本身的條款也是你的責任。只有在你按下相關按鈕時，它才會變更遊戲設定與按鍵綁定；只有在 Star Citizen 位於最前方且你點了按鈕時，它才會按下綁定的按鍵。遊戲改版可能使部分功能失效。它只會為了隊伍、好友、尋找隊伍、組織、你選擇傳送的回報以及檢查更新而傳送資料。如果你開啟「在其他裝置上使用」，你在自己網路中加入的裝置也能顯示儀表板，並在你允許後按下其中的按鈕。","完整條款，以及究竟有哪些資料會離開你的電腦，都寫在 App 資料夾的 LICENSE 檔案中。該檔案為英文，並以英文條款為準。本說明會保留在 設定 > 說明與更新 > 關於。"]};

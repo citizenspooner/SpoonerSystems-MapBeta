@@ -1426,4 +1426,81 @@ APP DEFAULT|DOMYŚLNE APLIKACJI
 YOUR LOADOUTS STAY SAVED|TWOJE ZAPISANE UKŁADY ZOSTAJĄ
 THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|TEN PLIK ZMIENIONO PO EKSPORCIE
 ASK FOR A FRESH ONE|POPROŚ O NOWY
+BANNER|BANER
+ZOOM|ZOOM
+ONLINE NOW|TERAZ ONLINE
+LED BY|DOWODZI
+SINCE|OD
+WHERE|GDZIE
+PLAYS|GRA
+DOES|ROBI
+ABOUT US|O NAS
+SOMETHING ELSE|COŚ INNEGO
+SENDING…|WYSYŁANIE…
+YOUR ORG|TWOJA ORG
+OPS PLANNED|ZAPLANOWANE OPERACJE
+ORG LOOK|WYGLĄD ORG
+ACROSS THE TOP OF YOUR ORG PAGE AND BEHIND YOUR CARD IN THE ORG BROWSER|NA GÓRZE STRONY ORG I ZA TWOJĄ KARTĄ W PRZEGLĄDARCE ORG
+USE THIS BANNER|UŻYJ TEGO BANERA
+ANOTHER PICTURE|INNY OBRAZ
+ADD A PICTURE|DODAJ OBRAZ
+CHANGE PICTURE|ZMIEŃ OBRAZ
+DRAG IT TO MOVE IT. THE BROWSER SHOWS WHAT'S BETWEEN THE LINES, WITH YOUR NAME ON THE LEFT.|PRZECIĄGNIJ, ABY PRZESUNĄĆ. PRZEGLĄDARKA POKAZUJE TO, CO MIĘDZY LINIAMI, Z NAZWĄ PO LEWEJ.
+4 TIMES AS WIDE AS TALL, BEST AT 1600 X 400. AT LEAST 800 X 200, UP TO 2 MB, JPG, PNG OR WEBP. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|4 RAZY SZERSZY NIŻ WYŻSZY, NAJLEPIEJ 1600 X 400. CO NAJMNIEJ 800 X 200, DO 2 MB, JPG, PNG LUB WEBP. ODPOWIEDNI DLA WSZYSTKICH: MOŻNA GO ZGŁOSIĆ, A MY MOŻEMY GO USUNĄĆ.
+YOUR BANNER IS UP|TWÓJ BANER JUŻ WIDAĆ
+BANNER REMOVED|BANER USUNIĘTY
+⚑ REPORT ORG|⚑ ZGŁOŚ ORG
+REPORT {} - WHAT'S WRONG?|ZGŁOŚ {} - CO JEST NIE TAK?
+THE PICTURE|OBRAZ
+THE NAME OR WORDS|NAZWA LUB TEKST
+HATE OR HARASSMENT|NIENAWIŚĆ LUB NĘKANIE
+SPAM OR A SCAM|SPAM LUB OSZUSTWO
+IT GOES TO SPOONER SYSTEMS WITH YOUR NAME. THE ORG ISN'T TOLD.|TRAFIA DO SPOONER SYSTEMS Z TWOIM IMIENIEM. ORG SIĘ NIE DOWIE.
+USE A JPG, PNG OR WEBP PICTURE|UŻYJ OBRAZU JPG, PNG LUB WEBP
+THAT FILE IS TOO BIG - 2 MB AT MOST|PLIK ZA DUŻY - NAJWYŻEJ 2 MB
+THAT PICTURE IS TOO SMALL - 800 X 200 AT LEAST|OBRAZ ZA MAŁY - CO NAJMNIEJ 800 X 200
+THIS ORG CAN'T HAVE A BANNER|TA ORG NIE MOŻE MIEĆ BANERA
+TOO MANY NEW BANNERS - TRY IN AN HOUR|ZA DUŻO NOWYCH BANERÓW - SPRÓBUJ ZA GODZINĘ
+USE YOUR TWITCH PICTURE?|UŻYĆ TWOJEGO ZDJĘCIA Z TWITCHA?
+USE YOUR DISCORD PICTURE?|UŻYĆ TWOJEGO ZDJĘCIA Z DISCORDA?
+USE YOUR PICTURE?|UŻYĆ TWOJEGO ZDJĘCIA?
+It goes on your player card, in friends lists and in your org, where other players see it.|Pojawi się na twojej karcie gracza, na listach znajomych i w twojej organizacji, gdzie widzą je inni gracze.
+Your Twitch or Discord name still never shows. Change it any time in Settings > SOCIAL AND ACCOUNT.|Twoja nazwa z Twitcha lub Discorda nadal nigdy się nie pokazuje. Zmienisz to w każdej chwili w Ustawienia > SOCIAL I KONTO.
+Discord only tells us your picture when you sign in, so you sign in with it once more.|Discord podaje nam twoje zdjęcie tylko przy logowaniu, więc zaloguj się nim jeszcze raz.
+YES, USE IT|TAK, UŻYJ
+USE THE TWITCH ONE|TO Z TWITCHA
+USE THE DISCORD ONE|TO Z DISCORDA
+NO, PLAIN PILOT|NIE, ZWYKŁY PILOT
+PLAIN PILOT|ZWYKŁY PILOT
+PLAIN PILOT IT IS|WYBRANO ZWYKŁEGO PILOTA
+YOUR PICTURE IS UP|TWOJE ZDJĘCIE JEST USTAWIONE
+YOU HAVE NO PICTURE ON TWITCH|NIE MASZ ZDJĘCIA NA TWITCHU
+YOU HAVE NO PICTURE ON DISCORD|NIE MASZ ZDJĘCIA NA DISCORDZIE
+THAT PICTURE WAS TAKEN DOWN · USE A DIFFERENT ONE|TO ZDJĘCIE USUNIĘTO · UŻYJ INNEGO
+YOU CAN ONLY USE THE PLAIN PILOT|MOŻESZ UŻYWAĆ TYLKO ZWYKŁEGO PILOTA
+COULD NOT GET YOUR PICTURE · TRY LATER|NIE UDAŁO SIĘ POBRAĆ ZDJĘCIA · SPRÓBUJ PÓŹNIEJ
+YOUR PICTURE|TWOJE ZDJĘCIE
+YOUR PICTURE WAS TAKEN DOWN. YOU CAN STILL PICK A COLOUR|TWOJE ZDJĘCIE USUNIĘTO. NADAL MOŻESZ WYBRAĆ KOLOR
+ON YOUR PLAYER CARD, IN FRIENDS LISTS AND IN YOUR ORG. YOUR TWITCH OR DISCORD NAME NEVER SHOWS|NA KARCIE GRACZA, NA LISTACH ZNAJOMYCH I W TWOJEJ ORGANIZACJI. TWOJA NAZWA Z TWITCHA LUB DISCORDA NIGDY SIĘ NIE POKAZUJE
+UPDATE|ODŚWIEŻ
+CHANGED IT ON TWITCH? PRESS UPDATE. IT ALSO FOLLOWS BY ITSELF WITHIN A WEEK.|ZMIENIONE NA TWITCHU? NACIŚNIJ ODŚWIEŻ. INACZEJ ZMIENI SIĘ SAMO W CIĄGU TYGODNIA.
+CHANGED IT ON DISCORD? PRESS UPDATE AND SIGN IN WITH DISCORD ONCE MORE.|ZMIENIONE NA DISCORDZIE? NACIŚNIJ ODŚWIEŻ I ZALOGUJ SIĘ PRZEZ DISCORDA JESZCZE RAZ.
+INDECENT PICTURE|NIEPRZYZWOITE ZDJĘCIE
+CHANGE YOUR PICTURE AND BIO IN SETTINGS › SOCIAL AND ACCOUNT|ZMIEŃ ZDJĘCIE I BIO W USTAWIENIA › SOCIAL I KONTO
+BLUE|NIEBIESKI
+AMBER|BURSZTYNOWY
+GREEN|ZIELONY
+PURPLE|FIOLETOWY
+RED|CZERWONY
+ORANGE|POMARAŃCZOWY
+WHITE|BIAŁY
+OFFENSIVE BIO|OBRAŹLIWE BIO
+YOUR BIO|TWOJE BIO
+YOUR BIO WAS TAKEN DOWN, AND YOU CAN'T WRITE A NEW ONE|TWOJE BIO USUNIĘTO I NIE MOŻESZ NAPISAĆ NOWEGO
+A FEW WORDS ABOUT YOU, ON YOUR PLAYER CARD. EVERYONE CAN READ IT, SO KEEP IT FRIENDLY|KILKA SŁÓW O TOBIE, NA KARCIE GRACZA. KAŻDY MOŻE JE PRZECZYTAĆ, WIĘC BĄDŹ MIŁY
+YOUR BIO IS UP|TWOJE BIO JEST USTAWIONE
+YOUR BIO IS GONE|TWOJE BIO ZNIKNĘŁO
+KEEP IT CLEAN: ONE OF THOSE WORDS ISN'T ALLOWED|BEZ WULGARYZMÓW: JEDNO Z TYCH SŁÓW JEST NIEDOZWOLONE
+CHANGE THE ICON|ZMIEŃ IKONĘ
+Hauler by day, bounty hunter by night|W dzień transport, w nocy łowca nagród
 `,FIRST={terms:"ZANIM ZACZNIESZ",screen:"EKRAN",sign:"ZALOGUJ SIĘ",alerts:"POWIADOMIENIA",lang:"JĘZYK",langAuto:"Wybrany według języka Windows. Możesz go zmienić w każdej chwili w Ustawienia > JĘZYK.",langNote:"Możesz go zmienić w każdej chwili w Ustawienia > JĘZYK.",screenTitle:"GDZIE MA SIĘ WYŚWIETLAĆ?",screenSub:"Twoje ekrany w układzie z Windows. Wybierz jeden, a potem sposób wyświetlania.",yourScreens:"TWOJE EKRANY",identify:"ROZPOZNAJ · POKAŻ NUMERY EKRANÓW",suggestNote:"Sugestia: ekran 32:9 o rozdzielczości 2560 × 720 (Xeneon Edge), potem ekran 32:9, który nie jest główny. Bez ekranu 32:9: pływające okno.",howOn:"JAK WYŚWIETLAĆ NA EKRANIE {n}",fill:"WYPEŁNIJ EKRAN",fillSub:"Cały dashboard, od krawędzi do krawędzi. Najlepsze na ekranie dotykowym 32:9 obok gry. BLOKADA KOKPITU nie wpuszcza na niego myszy.",float:"PŁYWAJĄCE OKNO",floatSub:"Okno, które możesz przesuwać, skalować i przypiąć nad grą. Najlepsze przy jednym ekranie lub ekranie używanym też do innych rzeczy.",mainWarn:"To twój główny ekran. Wypełnienie go zasłoni grę: wybierz PŁYWAJĄCE OKNO albo inny ekran.",orientTitle:"POZIOMO CZY PIONOWO",wide:"POZIOMO",upright:"PIONOWO",orientNote:"W pionie okno aplikacji jest wysokie: z boku dużego ekranu albo na całym ekranie ustawionym pionowo. Możesz to zmienić w każdej chwili w Ustawienia > EKRAN.",signTitle:"ZALOGUJ SIĘ DO FUNKCJI SOCIAL",signSub:"Cała reszta działa bez tego: PIESZO, LOT, POJAZDY, MFD i KLAWISZE.",friends:"ZNAJOMI",friendsSub:"Zobacz, kto jest online i gdzie, i dodawaj ludzi. Twoja lista przejdzie z tobą na inny PC.",party:"DRUŻYNA",partySub:"Zdrowie, statki i tarcze twojej załogi.",lfg:"SZUKANIE GRUPY",lfgSub:"Znajdź załogę albo ogłoś własną grupę.",orgs:"ORGANIZACJE",orgsSub:"Dołącz do organizacji albo załóż własną na karcie ORG.",signNote:"Inni widzą twoją nazwę ze Star Citizen, odczytaną z gry; Twitch lub Discord to tylko mały znaczek. Logowanie otwiera się w przeglądarce, więc aplikacja nigdy nie widzi twojego hasła. Serwer drużyn przechowuje tylko twój numer i nazwę użytkownika Twitch lub Discord, twój kod znajomego i listę znajomych.",signWith:"ZALOGUJ SIĘ PRZEZ",linkNote:"Użyj później obu, a zostaną połączone: jedna lista znajomych, jedna organizacja.",skip:"UŻYWAJ BEZ LOGOWANIA",skipNote:"Znajomi zostaną wtedy tylko na tym PC. W Ustawienia > SOCIAL I KONTO zalogujesz się później albo wyłączysz funkcje social.",signedIn:"ZALOGOWANO ✓",finishBrowser:"DOKOŃCZ W PRZEGLĄDARCE",opensBrowser:"OTWIERA PRZEGLĄDARKĘ",loading:"ŁADOWANIE…",alertsTitle:"POWIADOMIENIA NA EKRANIE GRY",alertsSub:"Zaproszenia, prośby o dodanie do znajomych i sygnały SOS pojawiają się u góry ekranu gry, więc wiesz, że trzeba odpowiedzieć tutaj.",overGame:"NA EKRANIE GRY",on:"WŁ.",off:"WYŁ.",size:"ROZMIAR",small:"MAŁY",medium:"ŚREDNI",large:"DUŻY",test:"TEST · POKAŻ JEDNO TERAZ W GRZE",alertsNote:"Nie da się ich kliknąć i nigdy nie przejmują myszy ani klawiatury. Gra musi działać w trybie Borderless. Możesz to zmienić w każdej chwili w Ustawienia > NAKŁADKA W GRZE.",looks:"JAK TO WYGLĄDA",sample:"<b>KESTREL</b> zaprasza cię do drużyny · odpowiedz na ekranie Spooner",offNote:"Nic na ekranie gry. Zaproszenia nadal pojawiają się w aplikacji.",accept:"AKCEPTUJĘ",acceptNext:"AKCEPTUJĘ · DALEJ",showHere:"POKAŻ TUTAJ",finish:"ZAKOŃCZ",next:"DALEJ",back:"WSTECZ",stepOf:"KROK {i} Z {n}",changeScreen:"· ZMIENISZ TO W KAŻDEJ CHWILI W USTAWIENIA > EKRAN LUB IKONĄ W ZASOBNIKU",suggested:"SUGEROWANY",main:"GŁÓWNY",scrTitle:"Ekran {n}: {w} x {h}",scrMain:", twój główny ekran",toastSwitch:"PRZEŁĄCZANIE - APLIKACJA URUCHOMI SIĘ PONOWNIE NA WYBRANYM EKRANIE",toastWaitSign:"APLIKACJA PRZEŁĄCZY SIĘ, GDY SKOŃCZYSZ LOGOWANIE",toastTest:"U GÓRY GŁÓWNEGO EKRANU WIDAĆ POWIADOMIENIE TESTOWE",termsBody:["Spooner Systems to nieoficjalna aplikacja stworzona przez fanów: nie jest powiązana z Cloud Imperium ani Corsair, a firmy te jej nie polecają ani nie wspierają, więc nie pytaj o nią supportu CIG. Star Citizen, jego statki (łącznie z modelami), nazwy i cała pozostała zawartość gry należą do Cloud Imperium.","Jest darmowa, nigdy nie będzie na sprzedaż, jest w wersji beta i udostępniana bez gwarancji: używasz jej na własne ryzyko, a przestrzeganie warunków Star Citizen zależy od ciebie. Zmienia ustawienia gry i przypisanie klawiszy tylko wtedy, gdy naciśniesz odpowiednie przyciski, a klawisze wciska tylko wtedy, gdy dotkniesz przycisku, a Star Citizen jest na wierzchu. Patch do gry może sprawić, że część funkcji przestanie działać. Wysyła dane tylko na potrzeby drużyn, znajomych, szukania grupy, organizacji, raportów, które zdecydujesz się wysłać, i sprawdzania aktualizacji. Jeśli włączysz NA INNYM URZĄDZENIU, urządzenia dodane przez ciebie w twojej własnej sieci też mogą pokazywać panel i naciskać jego przyciski, gdy na to zezwolisz.","Pełne warunki i dokładna lista tego, co opuszcza twój PC, są w pliku LICENSE w folderze aplikacji. Jest on po angielsku i obowiązują warunki w języku angielskim. Ta informacja pozostaje w Ustawienia > POMOC I AKTUALIZACJE > O APLIKACJI."]};
