@@ -1343,4 +1343,87 @@ CLOSE THIS WINDOW|このウィンドウを閉じる
 GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|ゲーム終了 · 別ウィンドウを非表示 · 目のボタンで戻ります
 DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|ダブルクリックで Spooner Systems を終了
 HOW IT WORKS|使い方
+LOADOUTS|ロードアウト
+KEEP UP TO 5 WHOLE DASHES: EVERY PAGE, COLOUR AND POP-OUT|ダッシュを丸ごと5つまで保存：全ページ、色、別ウィンドウ
+SHARE ONE AS A FILE|ファイルで共有できます
+EMPTY|空き
+SAVE MY DASH HERE|今のダッシュをここに保存
+IN USE|使用中
+IMPORTED|読み込み済みファイル
+SAVED {}|{} に保存
+SAVED|保存しました
+1 POP-OUT|別ウィンドウ 1
+{#} POP-OUTS|別ウィンドウ {#}
+POP-OUT|別ウィンドウ
+POP-OUTS|別ウィンドウ
+LOAD|読み込む
+OPEN ALL POP-OUTS|別ウィンドウをすべて開く
+SAVE OVER|上書き保存
+EXPORT|書き出す
+YOUR DASH BEFORE THE LAST CHANGE|前回の変更前のダッシュ
+PUT IT BACK|元に戻す
+YOUR DASH BEFORE THE LAST UPDATE|前回の更新前のダッシュ
+PUT MY OLD DASH BACK|以前のダッシュに戻す
+THE APP DIDN'T ANSWER|アプリが応答しませんでした
+NOTHING WAS CHANGED|何も変更していません
+THAT ONE CAN'T BE READ|読み取れません
+YOUR DASH IS BACK|ダッシュを元に戻しました
+LOADED|読み込みました
+RIGHT-CLICK A PANEL FOR ITS POP-OUTS|パネルを右クリックすると別ウィンドウを選べます
+NO ROOM LEFT TO SAVE IT|保存する空きがありません
+SAVED IN YOUR DOWNLOADS FOLDER|ダウンロードフォルダーに保存しました
+IT COULD NOT BE SAVED|保存できませんでした
+THAT FILE ISN'T A SPOONER SYSTEMS LAYOUT|SPOONER SYSTEMS のレイアウトファイルではありません
+ALL 5 ARE FULL|5つとも使用中です
+CLEAR ONE FIRST|先に1つ消してください
+IT'S IN YOUR LOADOUTS|ロードアウトに入りました
+PRESS LOAD TO USE IT|読み込むを押すと使えます
+THIS LAYOUT WAS MADE ON OTHER SCREENS|別の画面構成で作られたレイアウトです
+PICK WHERE ITS POP-OUTS GO. NOTHING OPENS UNTIL YOU POP IT OUT.|別ウィンドウの行き先を選んでください。自分で開くまで何も開きません。
+THEIR SCREEN {#}|相手の画面 {#}
+OFF THEIR SCREENS|相手の画面の外
+SCREEN {#}|画面 {#}
+ALL ON MY MAIN SCREEN|すべて自分のメイン画面へ
+LOAD IT|読み込む
+WHICH SCREEN?|どの画面？
+CHANGE SCREEN|画面を変更
+YOUR POP-OUTS|別ウィンドウ一覧
+BRING HERE|ここへ移動
+CLOSE ALL|すべて閉じる
+FORGET|忘れる
+PUT AWAY FOR NOW|今は非表示
+CLOSED: ITS SCREEN ISN'T THERE|閉じました：画面がありません
+{#} POP-OUTS CLOSED: THEIR SCREEN ISN'T THERE|別ウィンドウを {#} 個閉じました：画面がありません
+POP-OUT CLOSED: ITS SCREEN ISN'T THERE|別ウィンドウを閉じました：画面がありません
+ITS SCREEN IS BACK, AND SO ARE THE POP-OUTS|画面が戻り、別ウィンドウも戻りました
+WHICH POP-OUTS ARE OPEN, AND ON WHICH SCREEN|開いている別ウィンドウと、その画面
+AREN'T IN THE APP ANY MORE|アプリからなくなりました
+ISN'T IN THE APP ANY MORE|アプリからなくなりました
+YOUR SETTINGS CAME WITH YOU|設定を引き継ぎました
+THE PAGES ARE NEW|ページは新しくなりました
+EDIT LAYOUT MAKES THEM YOURS|レイアウトを編集で自分好みにできます
+THIS IS THE NEW LAYOUT|これが新しいレイアウトです
+KEEP IT|これにする
+PUT MINE BACK|自分のに戻す
+{#} NEW PANELS|新しいパネル {#}
+NEW PANEL|新しいパネル
+ADD THEM|追加する
+ADD IT|追加する
+NO THANKS|いいえ
+THERE'S A NEW LAYOUT FOR THIS PAGE|このページに新しいレイアウトがあります
+TRY IT|試す
+KEEP MINE|自分のままにする
+RESET PAGE TO:|ページを戻す先:
+RESET PANEL TO:|パネルを戻す先:
+RESET ALL TO:|すべてを戻す先:
+{} IS BACK TO YOUR LOADOUT|{} をロードアウトの状態に戻しました
+ITS COLOUR AND LOOK ARE BACK TO YOUR LOADOUT|色と見た目をロードアウトの状態に戻しました
+NO ROOM FOR ITS SAVED SIZE HERE|保存したサイズを置く場所がありません
+EVERY PAGE, COLOUR AND LOOK AS YOU LAST SAVED IT|すべてのページ、色、見た目を最後に保存した状態に
+POP-OUTS STAY AS THEY ARE|ポップアウトはそのまま
+EVERY PAGE IS BACK TO YOUR LOADOUT|すべてのページをロードアウトの状態に戻しました
+APP DEFAULT|アプリの標準
+YOUR LOADOUTS STAY SAVED|保存したロードアウトは残ります
+THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|このファイルは書き出し後に変更されています
+ASK FOR A FRESH ONE|新しいファイルをもらってください
 `,FIRST={terms:"はじめる前に",screen:"画面",sign:"サインイン",alerts:"通知",lang:"言語",langAuto:"Windowsの言語に合わせて選択しました。設定 > 言語でいつでも変更できます。",langNote:"設定 > 言語でいつでも変更できます。",screenTitle:"どこに表示しますか？",screenSub:"Windowsでの配置どおりの画面です。画面を選び、次に表示方法を選んでください。",yourScreens:"あなたの画面",identify:"識別 · 各画面の番号を表示",suggestNote:"おすすめ：2560 × 720の32:9画面（Xeneon Edge）、次にメインではない32:9画面。32:9画面がない場合はフローティングウィンドウです。",howOn:"画面{n}での表示方法",fill:"画面全体に表示",fillSub:"ダッシュボードを画面いっぱいに表示します。ゲームの横に置いた32:9タッチスクリーンに最適です。コックピットロックでマウスが入らないようにできます。",float:"フローティングウィンドウ",floatSub:"移動やサイズ変更ができ、ゲームの上に固定もできるウィンドウです。画面が1つの場合や、他の用途にも使う画面に最適です。",mainWarn:"これはメイン画面です。全体に表示するとゲームが隠れます：「フローティングウィンドウ」か別の画面を選んでください。",orientTitle:"横か縦か",wide:"横",upright:"縦",orientNote:"「縦」はアプリのウィンドウを縦長にします。大きな画面の端に置いたり、縦置きの画面全体に表示したりできます。設定 > 画面でいつでも変更できます。",signTitle:"ソーシャル機能にサインイン",signSub:"徒歩、フライト、地上車両、MFD、キーバインドなど、ほかの機能はサインインなしで使えます。",friends:"フレンド",friendsSub:"誰がどこにいるかを確認し、フレンドを追加できます。リストは別のPCにも引き継がれます。",party:"パーティー",partySub:"クルーの体力、船、シールド。",lfg:"パーティー募集",lfgSub:"クルーを探すか、自分のグループを募集できます。",orgs:"組織",orgsSub:"組織タブで参加または設立できます。",signNote:"他の人に見えるのは、ゲームから読み取ったStar Citizenの名前です。TwitchやDiscordは小さなマークで表示されるだけです。サインインはブラウザーで開くため、アプリがパスワードを見ることはありません。パーティーサーバーが保存するのは、TwitchまたはDiscordのユーザー番号と名前、フレンドコード、フレンドリストだけです。",signWith:"サインイン方法",linkNote:"後で両方使うと連携され、フレンドリストと組織が1つにまとまります。",skip:"サインインせずに使う",skipNote:"その場合、フレンドはこのPCにのみ保存されます。後でサインインしたり、ソーシャル機能をオフにしたりするには、設定 > ソーシャルとアカウントを開いてください。",signedIn:"サインイン済み ✓",finishBrowser:"ブラウザーで完了してください",opensBrowser:"ブラウザーが開きます",loading:"読み込み中…",alertsTitle:"ゲーム上の通知",alertsSub:"招待、フレンド申請、救難ビーコンがゲーム画面の上部に表示されるので、ここで応答すべきときがわかります。",overGame:"ゲーム上に表示",on:"オン",off:"オフ",size:"サイズ",small:"小",medium:"中",large:"大",test:"テスト · 今すぐゲーム内に表示",alertsNote:"通知はクリックできず、マウスやキーボードの操作を奪うこともありません。ゲームをBorderlessにする必要があります。設定 > ゲームオーバーレイでいつでも変更できます。",looks:"表示例",sample:"<b>KESTREL</b>からパーティーに招待されました · Spoonerの画面で応答してください",offNote:"ゲーム上には何も表示しません。招待はアプリ内に表示されます。",accept:"同意する",acceptNext:"同意する · 次へ",showHere:"ここに表示",finish:"完了",next:"次へ",back:"戻る",stepOf:"ステップ {i} / {n}",changeScreen:"· 設定 > 画面、またはトレイアイコンからいつでも変更できます",suggested:"おすすめ",main:"メイン",scrTitle:"画面{n}：{w} x {h}",scrMain:"、メイン画面",toastSwitch:"切り替え中 - 選んだ画面でアプリが再起動します",toastWaitSign:"サインインが完了するとアプリが切り替わります",toastTest:"メイン画面の上部にテスト通知を表示しています",termsBody:["Spooner Systemsは非公式のファンメイドアプリです。Cloud ImperiumやCorsairとの提携はなく、承認やサポートも受けていません。このアプリについてCIGサポートに問い合わせないでください。Star Citizen、その船（モデルを含む）、名称、その他すべてのゲームコンテンツはCloud Imperiumに帰属します。","無料で、販売されることはありません。現状のまま提供されるベータ版です。ご利用は自己責任となり、Star Citizenの利用規約を守ることもご自身の責任です。ゲームの設定とキーバインドを変更するのは、そのためのボタンを押したときだけです。キーバインドを押すのは、Star Citizenが最前面にある状態でボタンをタップしたときだけです。ゲームのパッチによって一部が動かなくなることがあります。データを送信するのは、パーティー、フレンド、パーティー募集、組織、自分で送信を選んだレポート、更新の確認のためだけです。「別のデバイスで使う」をオンにすると、自分のネットワークで追加したデバイスにもダッシュボードを表示でき、許可すればそのボタンも押せます。","規約の全文と、PCから送信される内容の詳細は、アプリフォルダーのLICENSEファイルにあります。ファイルは英語で、英語版の規約が適用されます。この案内は、設定 > ヘルプと更新 > このアプリについてでいつでも確認できます。"]};

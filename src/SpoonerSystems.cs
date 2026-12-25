@@ -4280,7 +4280,7 @@ class DashForm : Form
     // brought back if no screen shows it any more
     void PlaceWindow()
     {
-        Rectangle wa = Screen.PrimaryScreen.WorkingArea;
+        Rectangle wa = (startOn ?? (owner != null ? owner.openOn : null) ?? Screen.PrimaryScreen).WorkingArea;
         if (!placed && IsPanelWin(solo) && !(cfg.winW > 0 && cfg.winH > 0))
         {
             placed = true;                              // its real size comes with the page's panelsize
@@ -4316,7 +4316,7 @@ class DashForm : Form
         foreach (var s in Screen.AllScreens)
         {
             var i = Rectangle.Intersect(s.WorkingArea, Bounds);
-            if (i.Width >= 120 && i.Height >= 60) { seen = true; break; }
+            if (i.Width >= Math.Min(120, Width) && i.Height >= Math.Min(60, Height)) { seen = true; break; }   // (a panel under 120 wide was put back in the middle each time)
         }
         if (!seen) Location = new Point(wa.Left + Math.Max(0, (wa.Width - Width) / 2), wa.Top + Math.Max(0, (wa.Height - Height) / 2));
     }
@@ -4755,7 +4755,13 @@ class DashForm : Form
         if (!Solo) await Task.Run(() => StartService());
         Go();
         // the tabs that were in their own windows when the app last closed come back out
-        if (!Solo) { startPops = true; foreach (var t in OpenPops()) PopOut(t); startPops = false; }
+        if (!Solo)
+        {
+            startPops = true;
+            foreach (var t in OpenPops()) { if (AwayFromScreens(t)) { lost[t] = false; Log("pop-out not opened, its screen isn't there: " + t); } else PopOut(t); }
+            startPops = false;
+            var sw = new System.Windows.Forms.Timer { Interval = 1500 }; sw.Tick += delegate { try { ScreenWatch(); } catch (Exception ex) { Log("screens: " + ex.Message); } }; sw.Start();
+        }
     }
 
     // CLOSED AND OPENED AGAIN QUICKLY. Closed from the X at 20:57:36 and opened at 20:57:39: the old web engine was still shutting down and
@@ -4979,7 +4985,8 @@ class DashForm : Form
             else if (msg.Contains("\"type\":\"quit\"")) { if (Solo) BeginInvoke((Action)CloseSolo); else { Log("closed from the X"); BeginInvoke((Action)Quit); } }
             else if (msg.Contains("\"type\":\"hideall\"")) { bool ho = msg.Contains("\"on\":true"); if (!Solo) BeginInvoke((Action)delegate { HideAll(ho); }); }
             else if (msg.Contains("\"type\":\"away\"")) { string ma = msg; if (!Solo) BeginInvoke((Action)delegate { AwayMsg(ma); }); }
-            else if (msg.Contains("\"type\":\"popout\"") && !Solo) { string m3 = msg; BeginInvoke((Action)delegate { PopOut(TabFrom(m3)); }); }
+            else if (msg.Contains("\"type\":\"popout\"") && !Solo) { string m3 = msg; BeginInvoke((Action)delegate { PopOn(TabFrom(m3), GameOverlay.Field(m3, "on")); }); }
+            else if (!Solo && DashMsg(msg)) { }
             // an org window asked for from a solo window (the ORG tab popped out, SOCIAL's cards): the main window opens it
             else if (msg.Contains("\"type\":\"popout\"") && Solo) { string m3 = msg; if (owner != null && !owner.IsDisposed) owner.BeginInvoke((Action)delegate { string t = TabFrom(m3); if (IsOrgWin(t) || IsPanelWin(t) || IsGroupWin(t)) owner.PopOut(t); }); }
             else if (msg.Contains("\"type\":\"keys\"")) { bool on = msg.Contains("\"on\":true"); BeginInvoke((Action)delegate { TakeKeys(on); }); }
@@ -5989,7 +5996,7 @@ class DashForm : Form
         var inside = new List<string>();
         if (IsPanelWin(tab)) { foreach (var kv in pops) if (IsGroupWin(kv.Key) && !kv.Value.IsDisposed && GroupKeys(kv.Key).Contains(tab)) { kv.Value.byHand = true; kv.Value.isAway = false; kv.Value.BringBack(); return; } }   // out already, in a combined window
         else if (IsGroupWin(tab)) { inside = GroupKeys(tab); if (inside.Count < 2) { Log("combined pop-out " + tab + ": no layout kept for it"); SetPopOpen(tab, false); return; } }
-        f = new DashForm(tab, this, env); f.byHand = !startPops;
+        f = new DashForm(tab, this, env); f.byHand = !startPops; f.startOn = openOn; lost.Remove(tab);
         pops[tab] = f;
         if (startPops) f.HandleCreated += delegate { if (startPops) Cloak(f, 1); };
         f.Show(); ApplyAway(); if (startPops) Cloak(f, 0);
@@ -6058,16 +6065,19 @@ class DashForm : Form
         var all = ReadPops();
         foreach (var kv in pops) if (!kv.Value.IsDisposed) { open.Add(kv.Key); if (IsGroupWin(kv.Key)) open.AddRange(KeysOf(all, kv.Key)); }   // the panels inside count as out too
         var shut = new List<Dictionary<string, object>>();                      // combined ones closed lately: the right-click menu offers them again
-        foreach (var kv in all) if (IsGroupWin(kv.Key) && !pops.ContainsKey(kv.Key)) shut.Add(new Dictionary<string, object> { { "id", kv.Key.Substring(6) }, { "keys", KeysOf(all, kv.Key) } });
+        foreach (var kv in all) if (IsGroupWin(kv.Key) && !pops.ContainsKey(kv.Key) && !lost.ContainsKey(kv.Key)) shut.Add(new Dictionary<string, object> { { "id", kv.Key.Substring(6) }, { "keys", KeysOf(all, kv.Key) } });
         var wins = new List<Dictionary<string, object>>();
         foreach (var kv in pops)
         {
             if (kv.Value.IsDisposed) continue;
             string nm = kv.Value.Text; int dash = nm.IndexOf(" - "); if (dash >= 0) nm = nm.Substring(dash + 3);
-            wins.Add(new Dictionary<string, object> { { "id", kv.Key }, { "name", nm }, { "a", kv.Value.SeePct }, { "hover", kv.Value.seeHover }, { "ghost", kv.Value.ghost } });
+            wins.Add(new Dictionary<string, object> { { "id", kv.Key }, { "name", nm }, { "a", kv.Value.SeePct }, { "hover", kv.Value.seeHover }, { "ghost", kv.Value.ghost }, { "scr", Screen.FromControl(kv.Value).DeviceName }, { "vis", kv.Value.Visible }, { "keys", IsGroupWin(kv.Key) ? KeysOf(all, kv.Key) : null } });
         }
+        var at = new Dictionary<string, object>(); var gone = new List<object>();
+        foreach (var kv in all) { var r = PopRect(kv.Value as Dictionary<string, object>); if (!r.IsEmpty && OnAScreen(r)) at[kv.Key] = Screen.FromRectangle(r).DeviceName; }
+        foreach (var k in lost.Keys) gone.Add(new Dictionary<string, object> { { "id", k }, { "keys", IsGroupWin(k) ? KeysOf(all, k) : null } });
         var js = new JavaScriptSerializer();
-        try { core.PostWebMessageAsString("{\"type\":\"popped\",\"tabs\":" + js.Serialize(open) + ",\"wins\":" + js.Serialize(wins) + ",\"groups\":" + js.Serialize(shut) + ",\"hidden\":" + (AwayNow ? "true" : "false") + "}"); } catch { }
+        try { core.PostWebMessageAsString("{\"type\":\"popped\",\"tabs\":" + js.Serialize(open) + ",\"wins\":" + js.Serialize(wins) + ",\"groups\":" + js.Serialize(shut) + ",\"at\":" + js.Serialize(at) + ",\"lost\":" + js.Serialize(gone) + ",\"hidden\":" + (AwayNow ? "true" : "false") + "}"); } catch { }
     }
 
     void CloseSolo() { closingSolo = true; Close(); }
@@ -6304,8 +6314,10 @@ class DashForm : Form
         var mine = new HashSet<string>(KeysOf(all, id)); var shut = new List<KeyValuePair<int, string>>();
         foreach (var k in new List<string>(all.Keys))
         {
-            if (!IsGroupWin(k) || pops.ContainsKey(k)) continue;
-            if (k != id && mine.SetEquals(KeysOf(all, k))) { all.Remove(k); continue; }
+            if (!IsGroupWin(k) || pops.ContainsKey(k) || lost.ContainsKey(k)) continue;
+            bool kept = PopEntry(all, k).TryGetValue("kept", out o) && o is bool && (bool)o;
+            if (k != id && mine.SetEquals(KeysOf(all, k))) { if (kept) PopEntry(all, id)["kept"] = true; all.Remove(k); continue; }
+            if (kept) continue;            // (as long as that loadout's on)
             shut.Add(new KeyValuePair<int, string>(PopEntry(all, k).TryGetValue("closed", out o) && o is int ? (int)o : 0, k));
         }
         shut.Sort(delegate (KeyValuePair<int, string> a, KeyValuePair<int, string> b) { return b.Key.CompareTo(a.Key); });
@@ -6316,8 +6328,9 @@ class DashForm : Form
     string PopsPath { get { return Path.Combine(data, "popouts.json"); } }
     Dictionary<string, object> ReadPops()
     {
-        try { if (File.Exists(PopsPath)) return new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(File.ReadAllText(PopsPath)) ?? new Dictionary<string, object>(); }
-        catch { }
+        foreach (var p in new[] { PopsPath, PopsPath + ".bak" })
+            try { if (File.Exists(p)) { var d = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(File.ReadAllText(p)); if (d != null) return d; } }
+            catch { }
         return new Dictionary<string, object>();
     }
     Dictionary<string, object> PopEntry(Dictionary<string, object> all, string tab)
@@ -6326,7 +6339,207 @@ class DashForm : Form
         if (e == null) { e = new Dictionary<string, object>(); e["pinned"] = true; all[tab] = e; }
         return e;
     }
-    void WritePops(Dictionary<string, object> all) { try { File.WriteAllText(PopsPath, new JavaScriptSerializer().Serialize(all)); } catch { } }
+    void WritePops(Dictionary<string, object> all)
+    {
+        string t = new JavaScriptSerializer().Serialize(all);
+        try { File.WriteAllText(PopsPath + ".new", t); if (File.Exists(PopsPath)) File.Replace(PopsPath + ".new", PopsPath, PopsPath + ".bak", true); else File.Move(PopsPath + ".new", PopsPath); }
+        catch { try { File.WriteAllText(PopsPath, t); } catch { } }
+    }
+
+    // ------------------------------------------------------------ A WHOLE DASH, AND WHICH SCREEN
+    // LOADOUTS: the page asks for every window's place (pops-get) and hands back another set (pops-set): the windows shut, and the ones it names open.
+    // WHICH SCREEN: "a monitor selector when choosing pop outs so people don't end up running windows on screens they don't have using their resources
+    // without them knowing it". A pop-out whose screen goes (unplugged, or off so that Windows drops it) is closed, not moved over the game, and opens
+    // again when the screen's back. The page counts the open ones and says which screen each is on.
+    Screen startOn;                                                                   // (a pop-out's: the screen picked for its first time)
+    readonly Dictionary<string, bool> lost = new Dictionary<string, bool>();          // closed with their screen; true: it was opened by hand
+    readonly Dictionary<string, Rectangle> homes = new Dictionary<string, Rectangle>(), seenAt = new Dictionary<string, Rectangle>();
+    readonly Dictionary<string, string> homeScr = new Dictionary<string, string>();
+    string scrSig; DateTime scrAt; bool scrMoved;
+
+    static bool OnAScreen(Rectangle r)
+    {
+        if (r.Width < 1 || r.Height < 1) return false;
+        foreach (var s in Screen.AllScreens) { var i = Rectangle.Intersect(s.WorkingArea, r); if (i.Width >= Math.Min(120, r.Width) && i.Height >= Math.Min(60, r.Height)) return true; }
+        return false;
+    }
+    static Rectangle PopRect(Dictionary<string, object> e)
+    {
+        object x, y, w, h;
+        if (e == null || !e.TryGetValue("x", out x) || !e.TryGetValue("y", out y) || !e.TryGetValue("w", out w) || !e.TryGetValue("h", out h) || !(x is int) || !(y is int) || !(w is int) || !(h is int) || (int)w < 1 || (int)h < 1) return Rectangle.Empty;
+        return new Rectangle((int)x, (int)y, (int)w, (int)h);
+    }
+    bool AwayFromScreens(string tab) { var r = PopRect(PopEntry(ReadPops(), tab)); return !r.IsEmpty && !OnAScreen(r); }
+    static Screen ScreenOf(string dev) { foreach (var s in Screen.AllScreens) if (string.Equals(s.DeviceName, dev, StringComparison.OrdinalIgnoreCase)) return s; return null; }
+    // the same part of another screen, all of it on it
+    static Rectangle OnScreen(Rectangle r, Screen to)
+    {
+        Rectangle a = Screen.FromRectangle(r).WorkingArea, b = to.WorkingArea;
+        double k = Math.Min(1, Math.Min((double)b.Width / r.Width, (double)b.Height / r.Height));
+        int w = (int)(r.Width * k), h = (int)(r.Height * k);
+        bool was = OnAScreen(r);
+        int x = was ? b.Left + (int)((double)(r.Left - a.Left) / a.Width * b.Width) : b.Left + (b.Width - w) / 2, y = was ? b.Top + (int)((double)(r.Top - a.Top) / a.Height * b.Height) : b.Top + (b.Height - h) / 2;
+        return new Rectangle(Math.Max(b.Left, Math.Min(b.Right - w, x)), Math.Max(b.Top, Math.Min(b.Bottom - h, y)), w, h);
+    }
+    void PutPop(string tab, Rectangle r) { var all = ReadPops(); var e = PopEntry(all, tab); e["x"] = r.X; e["y"] = r.Y; e["w"] = r.Width; e["h"] = r.Height; WritePops(all); }
+    // POP OUT, on the screen picked (none picked: where it was)
+    void PopOn(string tab, string dev)
+    {
+        if (tab == null) return;
+        Screen to = string.IsNullOrEmpty(dev) ? null : ScreenOf(dev);
+        lost.Remove(tab);
+        if (to == null) { PopOut(tab); return; }
+        DashForm f;
+        if (pops.TryGetValue(tab, out f) && !f.IsDisposed) { f.Bounds = OnScreen(f.Bounds, to); f.Remember(); PopOut(tab); TellPopped(); return; }
+        var r = PopRect(PopEntry(ReadPops(), tab));
+        if (!r.IsEmpty) PutPop(tab, OnScreen(r, to));
+        openOn = to; try { PopOut(tab); } finally { openOn = null; }
+    }
+    Screen openOn;
+
+    // the page's own questions; true: it was one of them
+    bool DashMsg(string msg)
+    {
+        string t = msg.Contains("\"type\":\"pops-get\"") ? "get" : msg.Contains("\"type\":\"pops-set\"") ? "set" : msg.Contains("\"type\":\"pops-open\"") ? "open"
+            : msg.Contains("\"type\":\"pop-shut\"") ? "shut" : msg.Contains("\"type\":\"pop-here\"") ? "here" : msg.Contains("\"type\":\"save-file\"") ? "save" : null;
+        if (t == null) return false;
+        BeginInvoke((Action)delegate { try { DashDo(t, msg); } catch (Exception ex) { Log("dash " + t + ": " + ex.Message); } });
+        return true;
+    }
+    static readonly System.Text.RegularExpressions.Regex ASK = new System.Text.RegularExpressions.Regex("^[a-z0-9]{1,12}$");
+    void DashDo(string t, string msg)
+    {
+        var js = new JavaScriptSerializer { MaxJsonLength = 4000000 }; var d = js.Deserialize<Dictionary<string, object>>(msg); object o;
+        string ask = d.TryGetValue("ask", out o) && o is string && ASK.IsMatch((string)o) ? (string)o : "", key = d.TryGetValue("key", out o) ? o as string : null;
+        if (t == "get")
+        {
+            var all = ReadPops(); var w = new Dictionary<string, object>();
+            foreach (var kv in all) if (Array.IndexOf(TABS, kv.Key) >= 0 || IsPanelWin(kv.Key) || IsGroupWin(kv.Key)) { var e = kv.Value as Dictionary<string, object>; if (e != null) w[kv.Key] = e; }     // (never an org's window: it names the org)
+            var sc = new List<object>(); foreach (var s in Screen.AllScreens) sc.Add(new Dictionary<string, object> { { "n", ScreenNo(s) }, { "x", s.Bounds.X }, { "y", s.Bounds.Y }, { "w", s.Bounds.Width }, { "h", s.Bounds.Height }, { "main", s.Primary } });
+            Say(js.Serialize(new Dictionary<string, object> { { "type", "pops-all" }, { "ask", ask }, { "wins", w }, { "screens", sc } }));
+        }
+        else if (t == "set")
+        {
+            var wins = d.TryGetValue("wins", out o) ? o as Dictionary<string, object> : null; if (wins == null || wins.Count > 200) return;
+            foreach (var f in new List<DashForm>(pops.Values)) if (!f.IsDisposed && !IsOrgWin(f.solo)) f.CloseSolo();
+            lost.Clear(); homes.Clear(); seenAt.Clear(); homeScr.Clear();
+            var all = ReadPops(); foreach (var k in new List<string>(all.Keys)) if (Array.IndexOf(TABS, k) >= 0 || IsPanelWin(k) || IsGroupWin(k)) all.Remove(k);
+            foreach (var kv in wins)
+            {
+                bool g = IsGroupWin(kv.Key); if (!g && !IsPanelWin(kv.Key) && Array.IndexOf(TABS, kv.Key) < 0) continue;
+                var q = kv.Value as Dictionary<string, object>; if (q == null) continue;
+                var e = new Dictionary<string, object> { { "pinned", true }, { "open", false } };
+                foreach (var n in new[] { "x", "y", "w", "h", "nw", "nh", "see" }) if (q.TryGetValue(n, out o) && o is int && Math.Abs((long)(int)o) <= 100000) e[n] = o;
+                foreach (var n in new[] { "pinned", "hover", "ghost" }) if (q.TryGetValue(n, out o) && o is bool) e[n] = o;
+                if (g) { object tree = q.TryGetValue("tree", out o) ? PlainTree(o, 0) : null; int n = KeysIn(tree, 0).Count; if (n < 2 || n > 24) continue; e["tree"] = tree; e["kept"] = true; }
+                all[kv.Key] = e;
+            }
+            WritePops(all); int back = 0;
+            if (d.TryGetValue("open", out o) && o is System.Collections.IEnumerable)
+            {
+                startPops = true;
+                try { foreach (var k in (System.Collections.IEnumerable)o) { string s = k as string; if (s == null || !all.ContainsKey(s) || (Array.IndexOf(TABS, s) < 0 && !IsPanelWin(s) && !IsGroupWin(s))) continue; if (AwayFromScreens(s)) { SetPopOpen(s, true); lost[s] = false; } else { PopOut(s); back++; } } }
+                finally { startPops = false; }
+            }
+            Log("dash: " + wins.Count + " window places put in, " + back + " opened"); TellPopped();
+            Say("{\"type\":\"pops-done\",\"ask\":\"" + ask + "\"}");
+        }
+        else if (t == "open") { if (d.TryGetValue("keys", out o) && o is System.Collections.IEnumerable) foreach (var k in (System.Collections.IEnumerable)o) { string s = k as string; if (s != null && (Array.IndexOf(TABS, s) >= 0 || IsPanelWin(s) || (IsGroupWin(s) && ReadPops().ContainsKey(s))) && !AwayFromScreens(s)) PopOut(s); } }
+        else if (t == "shut")
+        {
+            foreach (var kv in new List<KeyValuePair<string, DashForm>>(pops)) if ((key == "*" || key == kv.Key) && !kv.Value.IsDisposed) kv.Value.CloseSolo();
+            if (key != null && key != "*" && lost.Remove(key)) SetPopOpen(key, false);
+            TellPopped();
+        }
+        else if (t == "here" && key != null)
+        {
+            Screen to = Screen.FromControl(this); DashForm f;
+            if (pops.TryGetValue(key, out f) && !f.IsDisposed) { f.byHand = true; f.isAway = false; f.Bounds = OnScreen(Screen.FromControl(f).DeviceName == to.DeviceName ? Middle(f.Bounds, to) : f.Bounds, to); f.Remember(); f.BringBack(); TellPopped(); }
+            else if (lost.ContainsKey(key)) PopOn(key, to.DeviceName);
+        }
+        else if (t == "save")
+        {
+            string name = d.TryGetValue("name", out o) ? o as string : null, text = d.TryGetValue("text", out o) ? o as string : null; bool ok = false;
+            if (text != null && text.Length < 1000000 && text.StartsWith("{\"app\":\"spooner-dash\""))
+                try
+                {
+                    var sb = new System.Text.StringBuilder(); foreach (char c in name ?? "") if (char.IsLetterOrDigit(c) || c == ' ' || c == '-' || c == '_') sb.Append(c);
+                    string nm = sb.ToString().Trim(); if (nm.Length > 24) nm = nm.Substring(0, 24).Trim(); if (nm == "") nm = "layout";
+                    string dir = Downloads(), p = Path.Combine(dir, nm + ".spooner-layout.json"); for (int i = 2; File.Exists(p) && i < 1000; i++) p = Path.Combine(dir, nm + " " + i + ".spooner-layout.json");
+                    File.WriteAllText(p, text, new System.Text.UTF8Encoding(false)); ok = true; Log("a layout saved in Downloads");
+                    if (Environment.GetEnvironmentVariable("SPOONER_NO_EXPLORER") == null) Process.Start("explorer.exe", "/select,\"" + p + "\"");
+                }
+                catch (Exception ex) { Log("saving a layout: " + ex.Message); }
+            Say("{\"type\":\"saved-file\",\"ask\":\"" + ask + "\",\"ok\":" + (ok ? "true" : "false") + "}");
+        }
+    }
+    void Say(string json) { try { if (core != null) core.PostWebMessageAsString(json); } catch { } }
+    static Rectangle Middle(Rectangle r, Screen s) { var b = s.WorkingArea; return new Rectangle(b.Left + (b.Width - r.Width) / 2, b.Top + (b.Height - r.Height) / 2, r.Width, r.Height); }
+    static object PlainTree(object node, int deep)
+    {
+        var d = node as Dictionary<string, object>; object o; if (d == null || deep > 9) return null;
+        if (d.TryGetValue("k", out o) && o is string) return IsPanelWin((string)o) ? new Dictionary<string, object> { { "k", o } } : null;
+        string way = d.TryGetValue("d", out o) ? o as string : null; if (way != "r" && way != "c") return null;
+        var c = new List<object>(); var s = new List<object>(); object l, z; if (!d.TryGetValue("c", out l) || !(l is System.Collections.IList)) return null;
+        var sizes = d.TryGetValue("s", out z) ? z as System.Collections.IList : null; int i = 0;
+        foreach (var x in (System.Collections.IList)l) { var y = PlainTree(x, deep + 1); double n = 100; if (sizes != null && i < sizes.Count) try { n = Convert.ToDouble(sizes[i]); } catch { } if (y != null) { c.Add(y); s.Add(n > 0 && n < 100000 ? n : 100); } i++; }
+        return c.Count > 1 ? new Dictionary<string, object> { { "d", way }, { "c", c }, { "s", s } } : c.Count == 1 ? c[0] : null;
+    }
+    [DllImport("shell32.dll", CharSet = CharSet.Unicode)] static extern int SHGetKnownFolderPath([MarshalAs(UnmanagedType.LPStruct)] Guid id, uint flags, IntPtr token, out IntPtr path);
+    static string Downloads()
+    {
+        IntPtr p = IntPtr.Zero;
+        try { if (SHGetKnownFolderPath(new Guid("374DE290-123F-4565-9164-39C4925E467B"), 0, IntPtr.Zero, out p) == 0) { string s = Marshal.PtrToStringUni(p); if (Directory.Exists(s)) return s; } }
+        catch { }
+        finally { if (p != IntPtr.Zero) Marshal.FreeCoTaskMem(p); }
+        return Environment.GetFolderPath(Environment.SpecialFolder.DesktopDirectory);
+    }
+
+    // every 1.5 s: where each pop-out sits (only once it has sat there for two looks, and only while the screens are the same ones), and a change of
+    // screens, once it has settled for 4 s. Windows moves the windows of a screen that goes before anyone can ask, so where they were is remembered here
+    void ScreenWatch()
+    {
+        if (gone || IsDisposed || Disposing) return;
+        var sig = ""; foreach (var s in Screen.AllScreens) sig += s.DeviceName + s.Bounds + ";";
+        string test = ScreensForTest(); if (test != null) sig += test;
+        if (scrSig == null) scrSig = sig;
+        if (sig != scrSig) { scrSig = sig; scrAt = DateTime.UtcNow; scrMoved = true; return; }
+        if (scrMoved) { if ((DateTime.UtcNow - scrAt).TotalSeconds < 4) return; scrMoved = false; ScreensSettled(); return; }
+        bool tell = false;
+        foreach (var kv in pops)
+        {
+            if (kv.Value.IsDisposed || !kv.Value.IsHandleCreated || kv.Value.WindowState == FormWindowState.Minimized) continue;
+            Rectangle b = kv.Value.Bounds, was; if (seenAt.TryGetValue(kv.Key, out was) && was == b && (!homes.TryGetValue(kv.Key, out was) || was != b))
+            {
+                string dev = Screen.FromRectangle(b).DeviceName, old; homes[kv.Key] = b; if (!homeScr.TryGetValue(kv.Key, out old) || old != dev) { homeScr[kv.Key] = dev; tell = true; }
+            }
+            seenAt[kv.Key] = b;
+        }
+        if (tell) TellPopped();
+    }
+    // (the tests can't unplug a screen: a file names one that counts as gone)
+    string ScreensForTest() { try { string p = Path.Combine(data, "test-screen-gone.txt"); return cfg.port != 7820 && cfg.port != 7880 && File.Exists(p) ? File.ReadAllText(p).Trim() : null; } catch { return null; } }
+    bool Gone(string dev) { return ScreenOf(dev) == null || dev == ScreensForTest(); }
+    void ScreensSettled()
+    {
+        int shut = 0, back = 0;
+        foreach (var kv in new List<KeyValuePair<string, DashForm>>(pops))
+        {
+            Rectangle h; string dev; if (kv.Value.IsDisposed || IsOrgWin(kv.Key) || !homes.TryGetValue(kv.Key, out h) || !homeScr.TryGetValue(kv.Key, out dev) || !Gone(dev)) continue;
+            if (ScreensForTest() == null && OnAScreen(h)) continue;                    // (the same place under another name)
+            bool hand = kv.Value.byHand; lost[kv.Key] = hand; kv.Value.CloseSolo(); PutPop(kv.Key, h); SetPopOpen(kv.Key, true); lostOn[kv.Key] = dev; shut++;
+        }
+        foreach (var k in new List<string>(lost.Keys))
+        {
+            string dev; if (AwayFromScreens(k) || (lostOn.TryGetValue(k, out dev) && dev == ScreensForTest())) continue;
+            bool hand = lost[k]; lost.Remove(k); lostOn.Remove(k); startPops = true; try { PopOut(k); } finally { startPops = false; }
+            DashForm f; if (hand && pops.TryGetValue(k, out f)) { f.byHand = true; ApplyAway(); } back++;
+        }
+        seenAt.Clear(); if (shut + back == 0) return;
+        Log("screens changed: " + shut + " pop-outs closed with theirs, " + back + " back"); TellPopped();
+        if (shut > 0) Say("{\"type\":\"pops-lost\",\"n\":" + shut + "}"); else Say("{\"type\":\"pops-back\",\"n\":" + back + "}");
+    }
+    readonly Dictionary<string, string> lostOn = new Dictionary<string, string>();
     List<string> OpenPops()
     {
         var list = new List<string>();

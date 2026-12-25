@@ -1343,4 +1343,87 @@ CLOSE THIS WINDOW|SLUIT DIT VENSTER
 GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|SPEL GESLOTEN · LOSSE PANELEN VERBORGEN · HET OOG HAALT ZE TERUG
 DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|DUBBELKLIK OM SPOONER SYSTEMS TE SLUITEN
 HOW IT WORKS|ZO WERKT HET
+LOADOUTS|OPGESLAGEN INDELINGEN
+KEEP UP TO 5 WHOLE DASHES: EVERY PAGE, COLOUR AND POP-OUT|BEWAAR 5 COMPLETE DASHBOARDS: ELKE PAGINA, KLEUR EN POP-OUT
+SHARE ONE AS A FILE|DEEL ER EEN ALS BESTAND
+EMPTY|LEEG
+SAVE MY DASH HERE|MIJN DASHBOARD HIER OPSLAAN
+IN USE|IN GEBRUIK
+IMPORTED|GEÏMPORTEERD
+SAVED {}|OPGESLAGEN {}
+SAVED|OPGESLAGEN
+1 POP-OUT|1 POP-OUT
+{#} POP-OUTS|{#} POP-OUTS
+POP-OUT|POP-OUT
+POP-OUTS|POP-OUTS
+LOAD|LADEN
+OPEN ALL POP-OUTS|ALLE POP-OUTS OPENEN
+SAVE OVER|OVERSCHRIJVEN
+EXPORT|EXPORTEREN
+YOUR DASH BEFORE THE LAST CHANGE|JE DASHBOARD VOOR DE LAATSTE WIJZIGING
+PUT IT BACK|TERUGZETTEN
+YOUR DASH BEFORE THE LAST UPDATE|JE DASHBOARD VOOR DE LAATSTE UPDATE
+PUT MY OLD DASH BACK|MIJN OUDE DASHBOARD TERUGZETTEN
+THE APP DIDN'T ANSWER|DE APP GAF GEEN ANTWOORD
+NOTHING WAS CHANGED|ER IS NIETS GEWIJZIGD
+THAT ONE CAN'T BE READ|DIE IS NIET TE LEZEN
+YOUR DASH IS BACK|JE DASHBOARD IS TERUG
+LOADED|GELADEN
+RIGHT-CLICK A PANEL FOR ITS POP-OUTS|RECHTSKLIK OP EEN PANEEL VOOR DE POP-OUTS
+NO ROOM LEFT TO SAVE IT|GEEN RUIMTE MEER OM OP TE SLAAN
+SAVED IN YOUR DOWNLOADS FOLDER|OPGESLAGEN IN JE MAP DOWNLOADS
+IT COULD NOT BE SAVED|OPSLAAN IS NIET GELUKT
+THAT FILE ISN'T A SPOONER SYSTEMS LAYOUT|DAT BESTAND IS GEEN INDELING VAN SPOONER SYSTEMS
+ALL 5 ARE FULL|ALLE 5 ZIJN VOL
+CLEAR ONE FIRST|MAAK ER EERST EEN LEEG
+IT'S IN YOUR LOADOUTS|HIJ STAAT BIJ JE INDELINGEN
+PRESS LOAD TO USE IT|DRUK OP LADEN OM HEM TE GEBRUIKEN
+THIS LAYOUT WAS MADE ON OTHER SCREENS|DEZE INDELING IS OP ANDERE SCHERMEN GEMAAKT
+PICK WHERE ITS POP-OUTS GO. NOTHING OPENS UNTIL YOU POP IT OUT.|KIES WAAR DE POP-OUTS KOMEN. ER GAAT NIETS OPEN TOT JIJ HET OPENT.
+THEIR SCREEN {#}|HUN SCHERM {#}
+OFF THEIR SCREENS|BUITEN HUN SCHERMEN
+SCREEN {#}|SCHERM {#}
+ALL ON MY MAIN SCREEN|ALLES OP MIJN HOOFDSCHERM
+LOAD IT|LADEN
+WHICH SCREEN?|WELK SCHERM?
+CHANGE SCREEN|ANDER SCHERM
+YOUR POP-OUTS|JE POP-OUTS
+BRING HERE|HIERHEEN HALEN
+CLOSE ALL|ALLES SLUITEN
+FORGET|VERGETEN
+PUT AWAY FOR NOW|NU EVEN VERBORGEN
+CLOSED: ITS SCREEN ISN'T THERE|GESLOTEN: HET SCHERM IS ER NIET
+{#} POP-OUTS CLOSED: THEIR SCREEN ISN'T THERE|{#} POP-OUTS GESLOTEN: HUN SCHERM IS ER NIET
+POP-OUT CLOSED: ITS SCREEN ISN'T THERE|POP-OUT GESLOTEN: HET SCHERM IS ER NIET
+ITS SCREEN IS BACK, AND SO ARE THE POP-OUTS|HET SCHERM IS TERUG, EN DE POP-OUTS OOK
+WHICH POP-OUTS ARE OPEN, AND ON WHICH SCREEN|WELKE POP-OUTS OPEN ZIJN, EN OP WELK SCHERM
+AREN'T IN THE APP ANY MORE|ZITTEN NIET MEER IN DE APP
+ISN'T IN THE APP ANY MORE|ZIT NIET MEER IN DE APP
+YOUR SETTINGS CAME WITH YOU|JE INSTELLINGEN ZIJN MEEGEKOMEN
+THE PAGES ARE NEW|DE PAGINA'S ZIJN NIEUW
+EDIT LAYOUT MAKES THEM YOURS|MET INDELING BEWERKEN MAAK JE ZE VAN JOU
+THIS IS THE NEW LAYOUT|DIT IS DE NIEUWE INDELING
+KEEP IT|HOUDEN
+PUT MINE BACK|DE MIJNE TERUGZETTEN
+{#} NEW PANELS|{#} NIEUWE PANELEN
+NEW PANEL|NIEUW PANEEL
+ADD THEM|TOEVOEGEN
+ADD IT|TOEVOEGEN
+NO THANKS|NEE, BEDANKT
+THERE'S A NEW LAYOUT FOR THIS PAGE|ER IS EEN NIEUWE INDELING VOOR DEZE PAGINA
+TRY IT|PROBEREN
+KEEP MINE|DE MIJNE HOUDEN
+RESET PAGE TO:|PAGINA TERUG NAAR:
+RESET PANEL TO:|PANEEL TERUG NAAR:
+RESET ALL TO:|ALLES TERUG NAAR:
+{} IS BACK TO YOUR LOADOUT|{} IS WEER ZOALS OPGESLAGEN
+ITS COLOUR AND LOOK ARE BACK TO YOUR LOADOUT|KLEUR EN UITERLIJK ZIJN WEER ZOALS OPGESLAGEN
+NO ROOM FOR ITS SAVED SIZE HERE|HIER IS GEEN PLEK VOOR DE OPGESLAGEN GROOTTE
+EVERY PAGE, COLOUR AND LOOK AS YOU LAST SAVED IT|ELKE PAGINA, KLEUR EN STIJL ZOALS JE DIE HET LAATST OPSLOEG
+POP-OUTS STAY AS THEY ARE|VENSTERS BLIJVEN ZOALS ZE ZIJN
+EVERY PAGE IS BACK TO YOUR LOADOUT|ALLE PAGINA'S ZIJN WEER ZOALS OPGESLAGEN
+APP DEFAULT|APP-STANDAARD
+YOUR LOADOUTS STAY SAVED|JE OPGESLAGEN INDELINGEN BLIJVEN BEWAARD
+THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|DAT BESTAND IS NA HET EXPORTEREN GEWIJZIGD
+ASK FOR A FRESH ONE|VRAAG OM EEN NIEUW BESTAND
 `,FIRST={terms:"VOOR JE BEGINT",screen:"SCHERM",sign:"INLOGGEN",alerts:"MELDINGEN",lang:"TAAL",langAuto:"Gekozen op basis van je Windows-taal. Je kunt het altijd wijzigen in Instellingen > TAAL.",langNote:"Je kunt het altijd wijzigen in Instellingen > TAAL.",screenTitle:"WAAR MOET HET KOMEN?",screenSub:"Je schermen, zoals Windows ze heeft ingedeeld. Kies er een, en dan hoe het daar verschijnt.",yourScreens:"JE SCHERMEN",identify:"HERKENNEN · TOON ELK NUMMER",suggestNote:"Voorgesteld: een 32:9-scherm van 2560 × 720 (een Xeneon Edge), dan een 32:9-scherm dat niet je hoofdscherm is. Zonder 32:9-scherm een zwevend venster.",howOn:"ZO VERSCHIJNT HET OP SCHERM {n}",fill:"SCHERM VULLEN",fillSub:"Het hele dashboard, van rand tot rand. Het best op een 32:9-touchscreen naast de game. COCKPITSLOT houdt je muis ervan af.",float:"ZWEVEND VENSTER",floatSub:"Een venster dat je kunt verplaatsen, van grootte veranderen en boven de game vastzetten. Het best met één scherm, of een scherm dat je ook voor andere dingen gebruikt.",mainWarn:"Dit is je hoofdscherm. Als je het vult, is de game niet meer te zien: kies ZWEVEND VENSTER of een ander scherm.",orientTitle:"HORIZONTAAL OF VERTICAAL",wide:"HORIZONTAAL",upright:"VERTICAAL",orientNote:"Verticaal maakt het venster van de app hoog: langs de zijkant van een groot scherm, of vullend op een scherm dat op zijn kant staat. Je kunt het altijd wijzigen in Instellingen > SCHERM.",signTitle:"LOG IN VOOR HET SOCIALE DEEL",signSub:"Al het andere werkt ook zonder: TE VOET, VLUCHT, GROND, MFD en KEYBINDS.",friends:"VRIENDEN",friendsSub:"Zie wie er online is en waar, en voeg mensen toe. Je lijst gaat mee naar een andere pc.",party:"PARTY",partySub:"De gezondheid, schepen en schilden van je crew.",lfg:"GROEP ZOEKEN",lfgSub:"Vind een crew, of plaats je eigen groep.",orgs:"ORGS",orgsSub:"Word lid of start er een in de tab ORG.",signNote:"Anderen zien je Star Citizen-naam, uitgelezen uit de game; Twitch of Discord is alleen te zien als klein teken. Inloggen gaat via je browser, dus de app ziet je wachtwoord nooit. De partyserver bewaart alleen je Twitch- of Discord-gebruikersnummer en -naam, je vriendcode en je vriendenlijst.",signWith:"INLOGGEN MET",linkNote:"Gebruik je later allebei, dan worden ze gekoppeld: één vriendenlijst, één org.",skip:"GEBRUIKEN ZONDER INLOGGEN",skipNote:"Je vrienden blijven dan op deze pc. Via Instellingen > SOCIAL EN ACCOUNT kun je later inloggen of het sociale deel uitzetten.",signedIn:"INGELOGD ✓",finishBrowser:"ROND AF IN JE BROWSER",opensBrowser:"OPENT JE BROWSER",loading:"LADEN…",alertsTitle:"MELDINGEN BOVENOP DE GAME",alertsSub:"Uitnodigingen, vriendschapsverzoeken en noodsignalen verschijnen boven in het gamescherm, zodat je weet dat je hier moet reageren.",overGame:"BOVENOP DE GAME",on:"AAN",off:"UIT",size:"GROOTTE",small:"KLEIN",medium:"MIDDEL",large:"GROOT",test:"TEST · TOON ER NU EEN IN DE GAME",alertsNote:"Je kunt er niet op klikken, en ze nemen nooit je muis of toetsenbord over. De game moet ervoor in Borderless draaien. Je kunt het altijd wijzigen in Instellingen > GAME-OVERLAY.",looks:"ZO ZIET HET ERUIT",sample:"<b>KESTREL</b> heeft je uitgenodigd voor een party · reageer op je Spooner-scherm",offNote:"Niets bovenop de game. Uitnodigingen verschijnen nog wel in de app.",accept:"IK GA AKKOORD",acceptNext:"IK GA AKKOORD · VOLGENDE",showHere:"HIER TONEN",finish:"KLAAR",next:"VOLGENDE",back:"TERUG",stepOf:"STAP {i} VAN {n}",changeScreen:"· ALTIJD TE WIJZIGEN IN INSTELLINGEN > SCHERM, OF VIA HET TRAYICOON",suggested:"VOORGESTELD",main:"HOOFD",scrTitle:"Scherm {n}: {w} x {h}",scrMain:", je hoofdscherm",toastSwitch:"WISSELEN - DE APP START OPNIEUW OP HET GEKOZEN SCHERM",toastWaitSign:"DE APP WISSELT ZODRA JE KLAAR BENT MET INLOGGEN",toastTest:"ER STAAT EEN TESTMELDING BOVENAAN JE HOOFDSCHERM",termsBody:["Spooner Systems is onofficieel en door fans gemaakt: het is niet verbonden aan Cloud Imperium of Corsair en wordt niet door hen aanbevolen of ondersteund, dus vraag er de support van CIG niet naar. Star Citizen, de schepen (ook de modellen), namen en alle andere content uit de game zijn van Cloud Imperium.","Het is gratis, nooit te koop, zonder garantie en in bèta: je gebruikt het op eigen risico, en je bent zelf verantwoordelijk voor het naleven van de voorwaarden van Star Citizen. Het wijzigt je game-instellingen en keybinds alleen als je op die knoppen drukt, en drukt keybinds alleen in als je op een knop tikt terwijl Star Citizen het voorste venster is. Door een patch van de game kunnen onderdelen stoppen met werken. Het verstuurt alleen iets voor party's, vrienden, groep zoeken, orgs, rapporten die je zelf verstuurt en het controleren op updates. Als je OP EEN ANDER APPARAAT aanzet, kunnen apparaten die je op je eigen netwerk toevoegt het dash ook tonen, en de knoppen indrukken zodra je dat toestaat.","De volledige voorwaarden, en precies wat je pc verlaat, staan in het bestand LICENSE in de appmap. Dat is in het Engels, en de Engelse voorwaarden gelden. Deze tekst blijft staan in Instellingen > HULP EN UPDATES > INFO."]};

@@ -1343,4 +1343,87 @@ CLOSE THIS WINDOW|ZAVŘÍT TOTO OKNO
 GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|HRA ZAVŘENA · OKNA SKRYTA · OKO JE VRÁTÍ
 DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|DVOJKLIKEM ZAVŘEŠ SPOONER SYSTEMS
 HOW IT WORKS|JAK TO FUNGUJE
+LOADOUTS|ULOŽENÁ ROZVRŽENÍ
+KEEP UP TO 5 WHOLE DASHES: EVERY PAGE, COLOUR AND POP-OUT|AŽ 5 CELÝCH PANELŮ: KAŽDÁ STRÁNKA, BARVA I OKNO
+SHARE ONE AS A FILE|SDÍLEJ JEDNO JAKO SOUBOR
+EMPTY|PRÁZDNÉ
+SAVE MY DASH HERE|ULOŽIT MŮJ PANEL SEM
+IN USE|POUŽÍVÁ SE
+IMPORTED|IMPORTOVÁNO
+SAVED {}|ULOŽENO {}
+SAVED|ULOŽENO
+1 POP-OUT|1 OKNO
+{#} POP-OUTS|OKNA: {#}
+POP-OUT|OKNO
+POP-OUTS|OKNA
+LOAD|NAČÍST
+OPEN ALL POP-OUTS|OTEVŘÍT VŠECHNA OKNA
+SAVE OVER|PŘEPSAT
+EXPORT|EXPORTOVAT
+YOUR DASH BEFORE THE LAST CHANGE|TVŮJ PANEL PŘED POSLEDNÍ ZMĚNOU
+PUT IT BACK|VRÁTIT ZPĚT
+YOUR DASH BEFORE THE LAST UPDATE|TVŮJ PANEL PŘED POSLEDNÍ AKTUALIZACÍ
+PUT MY OLD DASH BACK|VRÁTIT MŮJ STARÝ PANEL
+THE APP DIDN'T ANSWER|APLIKACE NEODPOVĚDĚLA
+NOTHING WAS CHANGED|NIC SE NEZMĚNILO
+THAT ONE CAN'T BE READ|TOHLE NEJDE PŘEČÍST
+YOUR DASH IS BACK|TVŮJ PANEL JE ZPĚT
+LOADED|NAČTENO
+RIGHT-CLICK A PANEL FOR ITS POP-OUTS|KLIKNI NA PANEL PRAVÝM TLAČÍTKEM PRO JEHO OKNA
+NO ROOM LEFT TO SAVE IT|NENÍ MÍSTO NA ULOŽENÍ
+SAVED IN YOUR DOWNLOADS FOLDER|ULOŽENO VE SLOŽCE STAŽENÉ SOUBORY
+IT COULD NOT BE SAVED|NEPODAŘILO SE ULOŽIT
+THAT FILE ISN'T A SPOONER SYSTEMS LAYOUT|TENHLE SOUBOR NENÍ ROZVRŽENÍ SPOONER SYSTEMS
+ALL 5 ARE FULL|VŠECH 5 JE PLNÝCH
+CLEAR ONE FIRST|NEJDŘÍV JEDNO VYMAŽ
+IT'S IN YOUR LOADOUTS|JE V ULOŽENÝCH ROZVRŽENÍCH
+PRESS LOAD TO USE IT|POUŽIJEŠ HO TLAČÍTKEM NAČÍST
+THIS LAYOUT WAS MADE ON OTHER SCREENS|ROZVRŽENÍ VZNIKLO NA JINÝCH OBRAZOVKÁCH
+PICK WHERE ITS POP-OUTS GO. NOTHING OPENS UNTIL YOU POP IT OUT.|VYBER, KAM PŮJDOU JEHO OKNA. NIC SE NEOTEVŘE, DOKUD HO NEODEPNEŠ.
+THEIR SCREEN {#}|JEJICH OBRAZOVKA {#}
+OFF THEIR SCREENS|MIMO JEJICH OBRAZOVKY
+SCREEN {#}|OBRAZOVKA {#}
+ALL ON MY MAIN SCREEN|VŠE NA MOU HLAVNÍ OBRAZOVKU
+LOAD IT|NAČÍST
+WHICH SCREEN?|KTERÁ OBRAZOVKA?
+CHANGE SCREEN|ZMĚNIT OBRAZOVKU
+YOUR POP-OUTS|TVOJE OKNA
+BRING HERE|PŘESUNOUT SEM
+CLOSE ALL|ZAVŘÍT VŠE
+FORGET|ZAPOMENOUT
+PUT AWAY FOR NOW|ZATÍM SKRYTÉ
+CLOSED: ITS SCREEN ISN'T THERE|ZAVŘENO: OBRAZOVKA CHYBÍ
+{#} POP-OUTS CLOSED: THEIR SCREEN ISN'T THERE|ZAVŘENÁ OKNA: {#}. JEJICH OBRAZOVKA CHYBÍ
+POP-OUT CLOSED: ITS SCREEN ISN'T THERE|OKNO ZAVŘENO: OBRAZOVKA CHYBÍ
+ITS SCREEN IS BACK, AND SO ARE THE POP-OUTS|OBRAZOVKA JE ZPĚT A OKNA TAKY
+WHICH POP-OUTS ARE OPEN, AND ON WHICH SCREEN|KTERÁ OKNA JSOU OTEVŘENÁ A NA KTERÉ OBRAZOVCE
+AREN'T IN THE APP ANY MORE|UŽ V APLIKACI NEJSOU
+ISN'T IN THE APP ANY MORE|UŽ V APLIKACI NENÍ
+YOUR SETTINGS CAME WITH YOU|TVOJE NASTAVENÍ PŘEŠLO S TEBOU
+THE PAGES ARE NEW|STRÁNKY JSOU NOVÉ
+EDIT LAYOUT MAKES THEM YOURS|UPRAV SI JE V ÚPRAVĚ ROZVRŽENÍ
+THIS IS THE NEW LAYOUT|TOHLE JE NOVÉ ROZVRŽENÍ
+KEEP IT|NECHAT
+PUT MINE BACK|VRÁTIT MOJE
+{#} NEW PANELS|NOVÉ PANELY: {#}
+NEW PANEL|NOVÝ PANEL
+ADD THEM|PŘIDAT JE
+ADD IT|PŘIDAT
+NO THANKS|NE, DÍKY
+THERE'S A NEW LAYOUT FOR THIS PAGE|TAHLE STRÁNKA MÁ NOVÉ ROZVRŽENÍ
+TRY IT|VYZKOUŠET
+KEEP MINE|NECHAT MOJE
+RESET PAGE TO:|VRÁTIT STRÁNKU NA:
+RESET PANEL TO:|VRÁTIT PANEL NA:
+RESET ALL TO:|VRÁTIT VŠE NA:
+{} IS BACK TO YOUR LOADOUT|{}: OBNOVENO ULOŽENÉ ROZVRŽENÍ
+ITS COLOUR AND LOOK ARE BACK TO YOUR LOADOUT|BARVA A VZHLED JSOU ZASE Z ULOŽENÉHO ROZVRŽENÍ
+NO ROOM FOR ITS SAVED SIZE HERE|NENÍ TU MÍSTO PRO ULOŽENOU VELIKOST
+EVERY PAGE, COLOUR AND LOOK AS YOU LAST SAVED IT|KAŽDÁ STRÁNKA, BARVA A VZHLED JAKO PŘI POSLEDNÍM ULOŽENÍ
+POP-OUTS STAY AS THEY ARE|OKNA ZŮSTANOU, JAK JSOU
+EVERY PAGE IS BACK TO YOUR LOADOUT|VŠECHNY STRÁNKY JSOU ZASE Z ULOŽENÉHO ROZVRŽENÍ
+APP DEFAULT|VÝCHOZÍ NASTAVENÍ APLIKACE
+YOUR LOADOUTS STAY SAVED|TVÁ ULOŽENÁ ROZVRŽENÍ ZŮSTANOU
+THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|TEN SOUBOR BYL PO EXPORTU ZMĚNĚN
+ASK FOR A FRESH ONE|POŽÁDEJ O NOVÝ
 `,FIRST={terms:"NEŽ ZAČNEŠ",screen:"OBRAZOVKA",sign:"PŘIHLÁŠENÍ",alerts:"OZNÁMENÍ",lang:"JAZYK",langAuto:"Vybráno podle jazyka Windows. Kdykoli ho změníš v Nastavení > JAZYK.",langNote:"Kdykoli ho změníš v Nastavení > JAZYK.",screenTitle:"KDE SE MÁ ZOBRAZIT?",screenSub:"Tvoje obrazovky tak, jak je má uspořádané Windows. Vyber jednu a pak, jak se na ní aplikace zobrazí.",yourScreens:"TVOJE OBRAZOVKY",identify:"ROZPOZNAT · UKÁZAT ČÍSLA",suggestNote:"Doporučení: obrazovka 32:9 s rozlišením 2560 × 720 (Xeneon Edge), pak obrazovka 32:9, která není tvoje hlavní. Bez obrazovky 32:9 plovoucí okno.",howOn:"JAK SE ZOBRAZÍ NA OBRAZOVCE {n}",fill:"VYPLNIT OBRAZOVKU",fillSub:"Celý dashboard od okraje k okraji. Nejlepší na dotykové obrazovce 32:9 vedle hry. COCKPIT LOCK na ni nepustí myš.",float:"PLOVOUCÍ OKNO",floatSub:"Okno, které můžeš přesouvat, měnit mu velikost a připnout ho nad hru. Nejlepší s jednou obrazovkou nebo s obrazovkou, kterou používáš i na jiné věci.",mainWarn:"Tohle je tvoje hlavní obrazovka. Když ji vyplníš, zakryješ hru: zvol PLOVOUCÍ OKNO nebo jinou obrazovku.",orientTitle:"HORIZONTÁLNĚ, NEBO VERTIKÁLNĚ",wide:"HORIZONTÁLNÍ",upright:"VERTIKÁLNÍ",orientNote:"Vertikální udělá okno aplikace vysoké: u kraje velké obrazovky, nebo přes celou obrazovku postavenou na výšku. Kdykoli to změníš v Nastavení > OBRAZOVKA.",signTitle:"PŘIHLAS SE PRO KOMUNITNÍ FUNKCE",signSub:"Všechno ostatní funguje i bez toho: PĚŠKY, LET, VOZIDLO, MFD a KLÁVESY.",friends:"PŘÁTELÉ",friendsSub:"Uvidíš, kdo je online a kde, a můžeš přidávat lidi. Seznam se přenese i na jiné PC.",party:"SKUPINA",partySub:"Zdraví, lodě a štíty tvojí posádky.",lfg:"HLEDÁNÍ SKUPINY",lfgSub:"Najdi si posádku nebo nabídni vlastní skupinu.",orgs:"ORGANIZACE",orgsSub:"Přidej se k nějaké nebo založ vlastní na kartě ORG.",signNote:"Ostatní vidí tvoje jméno ze Star Citizen, načtené ze hry; Twitch nebo Discord se ukáže jen jako malá značka. Přihlášení se otevře v prohlížeči, takže aplikace nikdy neuvidí tvoje heslo. Server skupin si ukládá jen tvoje uživatelské číslo a jméno z Twitche nebo Discordu, tvůj kód přítele a seznam přátel.",signWith:"PŘIHLÁSIT SE PŘES",linkNote:"Když později použiješ oba, propojí se: jeden seznam přátel, jedna organizace.",skip:"POUŽÍVAT BEZ PŘIHLÁŠENÍ",skipNote:"Přátelé pak zůstanou na tomto PC. V Nastavení > KOMUNITA A ÚČET se můžeš přihlásit později nebo komunitní funkce vypnout.",signedIn:"PŘIHLÁŠENO ✓",finishBrowser:"DOKONČI V PROHLÍŽEČI",opensBrowser:"OTEVŘE PROHLÍŽEČ",loading:"NAČÍTÁNÍ…",alertsTitle:"OZNÁMENÍ NAD HROU",alertsSub:"Pozvánky, žádosti o přátelství a SOS signály vyskočí nahoře na obrazovce hry, ať víš, že máš odpovědět tady.",overGame:"NAD HROU",on:"ZAP.",off:"VYP.",size:"VELIKOST",small:"MALÁ",medium:"STŘEDNÍ",large:"VELKÁ",test:"TEST · UKÁZAT JEDNO TEĎ VE HŘE",alertsNote:"Nedá se na ně kliknout a nikdy ti nevezmou myš ani klávesnici. Hra musí běžet v režimu Borderless. Kdykoli to změníš v Nastavení > HERNÍ OVERLAY.",looks:"JAK TO VYPADÁ",sample:"<b>KESTREL</b> tě zve do skupiny · odpověz na obrazovce Spooner",offNote:"Nad hrou se nic neukáže. Pozvánky uvidíš dál v aplikaci.",accept:"SOUHLASÍM",acceptNext:"SOUHLASÍM · DALŠÍ",showHere:"ZOBRAZIT TADY",finish:"DOKONČIT",next:"DALŠÍ",back:"ZPĚT",stepOf:"KROK {i} Z {n}",changeScreen:"· KDYKOLI ZMĚNÍŠ V NASTAVENÍ > OBRAZOVKA NEBO PŘES TRAY IKONU",suggested:"DOPORUČENO",main:"HLAVNÍ",scrTitle:"Obrazovka {n}: {w} x {h}",scrMain:", tvoje hlavní obrazovka",toastSwitch:"PŘEPÍNÁNÍ - APLIKACE SE RESTARTUJE NA VYBRANÉ OBRAZOVCE",toastWaitSign:"APLIKACE SE PŘEPNE, AŽ DOKONČÍŠ PŘIHLÁŠENÍ",toastTest:"NAHOŘE NA HLAVNÍ OBRAZOVCE SE UKAZUJE TESTOVACÍ OZNÁMENÍ",termsBody:["Spooner Systems je neoficiální fanouškovský projekt: není spojený s Cloud Imperium ani Corsair a ani jedna z těchto firem ho neschvaluje ani nepodporuje, takže se na něj prosím neptej podpory CIG. Star Citizen, jeho lodě (včetně modelů), názvy a veškerý další herní obsah patří Cloud Imperium.","Je zdarma, nikdy nebude na prodej, je poskytován tak, jak je, a je to beta: používáš ho na vlastní riziko a dodržování podmínek Star Citizen je na tobě. Nastavení hry a klávesy mění, jen když stiskneš příslušná tlačítka, a klávesy mačká, jen když klepneš na tlačítko a Star Citizen je v popředí. Herní patch může některé části vyřadit z provozu. Data odesílá jen kvůli skupinám, přátelům, hledání skupiny, organizacím, hlášením, která se rozhodneš poslat, a kontrole aktualizací. Když zapneš NA JINÉM ZAŘÍZENÍ, zařízení, která přidáš ve své vlastní síti, mohou panel také zobrazit a mačkat jeho tlačítka, jakmile to povolíš.","Úplné podmínky a přesný seznam toho, co opouští tvoje PC, najdeš v souboru LICENSE ve složce aplikace. Je v angličtině a platí anglické znění podmínek. Tato poznámka zůstává v Nastavení > POMOC A AKTUALIZACE > O APLIKACI."]};

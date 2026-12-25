@@ -1343,4 +1343,87 @@ CLOSE THIS WINDOW|ZAMKNIJ TO OKNO
 GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|GRA ZAMKNIĘTA · OKNA UKRYTE · OKO JE PRZYWRACA
 DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|KLIKNIJ DWUKROTNIE, ABY ZAMKNĄĆ SPOONER SYSTEMS
 HOW IT WORKS|JAK TO DZIAŁA
+LOADOUTS|ZAPISANE UKŁADY
+KEEP UP TO 5 WHOLE DASHES: EVERY PAGE, COLOUR AND POP-OUT|DO 5 CAŁYCH PULPITÓW: STRONY, KOLORY I OKNA
+SHARE ONE AS A FILE|UDOSTĘPNIJ JEDEN JAKO PLIK
+EMPTY|PUSTE
+SAVE MY DASH HERE|ZAPISZ TU MÓJ PULPIT
+IN USE|W UŻYCIU
+IMPORTED|ZAIMPORTOWANY
+SAVED {}|ZAPISANO {}
+SAVED|ZAPISANO
+1 POP-OUT|1 OKNO
+{#} POP-OUTS|OKNA: {#}
+POP-OUT|OKNO
+POP-OUTS|OKNA
+LOAD|WCZYTAJ
+OPEN ALL POP-OUTS|OTWÓRZ WSZYSTKIE OKNA
+SAVE OVER|NADPISZ
+EXPORT|EKSPORTUJ
+YOUR DASH BEFORE THE LAST CHANGE|TWÓJ PULPIT PRZED OSTATNIĄ ZMIANĄ
+PUT IT BACK|PRZYWRÓĆ
+YOUR DASH BEFORE THE LAST UPDATE|TWÓJ PULPIT PRZED OSTATNIĄ AKTUALIZACJĄ
+PUT MY OLD DASH BACK|PRZYWRÓĆ MÓJ STARY PULPIT
+THE APP DIDN'T ANSWER|APLIKACJA NIE ODPOWIEDZIAŁA
+NOTHING WAS CHANGED|NIC SIĘ NIE ZMIENIŁO
+THAT ONE CAN'T BE READ|NIE DA SIĘ TEGO ODCZYTAĆ
+YOUR DASH IS BACK|TWÓJ PULPIT WRÓCIŁ
+LOADED|WCZYTANO
+RIGHT-CLICK A PANEL FOR ITS POP-OUTS|KLIKNIJ PANEL PRAWYM PRZYCISKIEM, BY ZOBACZYĆ JEGO OKNA
+NO ROOM LEFT TO SAVE IT|BRAK MIEJSCA NA ZAPIS
+SAVED IN YOUR DOWNLOADS FOLDER|ZAPISANO W FOLDERZE POBRANE
+IT COULD NOT BE SAVED|NIE UDAŁO SIĘ ZAPISAĆ
+THAT FILE ISN'T A SPOONER SYSTEMS LAYOUT|TEN PLIK NIE JEST UKŁADEM SPOONER SYSTEMS
+ALL 5 ARE FULL|WSZYSTKIE 5 SĄ ZAJĘTE
+CLEAR ONE FIRST|NAJPIERW WYCZYŚĆ JEDEN
+IT'S IN YOUR LOADOUTS|JEST W ZAPISANYCH UKŁADACH
+PRESS LOAD TO USE IT|NACIŚNIJ WCZYTAJ, BY GO UŻYĆ
+THIS LAYOUT WAS MADE ON OTHER SCREENS|TEN UKŁAD POWSTAŁ NA INNYCH EKRANACH
+PICK WHERE ITS POP-OUTS GO. NOTHING OPENS UNTIL YOU POP IT OUT.|WYBIERZ, GDZIE TRAFIĄ JEGO OKNA. NIC SIĘ NIE OTWORZY, DOPÓKI GO NIE ODEPNIESZ.
+THEIR SCREEN {#}|ICH EKRAN {#}
+OFF THEIR SCREENS|POZA ICH EKRANAMI
+SCREEN {#}|EKRAN {#}
+ALL ON MY MAIN SCREEN|WSZYSTKO NA MÓJ GŁÓWNY EKRAN
+LOAD IT|WCZYTAJ
+WHICH SCREEN?|KTÓRY EKRAN?
+CHANGE SCREEN|ZMIEŃ EKRAN
+YOUR POP-OUTS|TWOJE OKNA
+BRING HERE|PRZENIEŚ TUTAJ
+CLOSE ALL|ZAMKNIJ WSZYSTKIE
+FORGET|ZAPOMNIJ
+PUT AWAY FOR NOW|NA RAZIE UKRYTE
+CLOSED: ITS SCREEN ISN'T THERE|ZAMKNIĘTE: BRAK JEGO EKRANU
+{#} POP-OUTS CLOSED: THEIR SCREEN ISN'T THERE|ZAMKNIĘTE OKNA: {#}. BRAK ICH EKRANU
+POP-OUT CLOSED: ITS SCREEN ISN'T THERE|OKNO ZAMKNIĘTE: BRAK JEGO EKRANU
+ITS SCREEN IS BACK, AND SO ARE THE POP-OUTS|EKRAN WRÓCIŁ, A OKNA RAZEM Z NIM
+WHICH POP-OUTS ARE OPEN, AND ON WHICH SCREEN|KTÓRE OKNA SĄ OTWARTE I NA KTÓRYM EKRANIE
+AREN'T IN THE APP ANY MORE|NIE MA ICH JUŻ W APLIKACJI
+ISN'T IN THE APP ANY MORE|NIE MA GO JUŻ W APLIKACJI
+YOUR SETTINGS CAME WITH YOU|TWOJE USTAWIENIA PRZESZŁY Z TOBĄ
+THE PAGES ARE NEW|STRONY SĄ NOWE
+EDIT LAYOUT MAKES THEM YOURS|EDYTUJ UKŁAD, BY JE DOPASOWAĆ
+THIS IS THE NEW LAYOUT|TO JEST NOWY UKŁAD
+KEEP IT|ZOSTAW GO
+PUT MINE BACK|PRZYWRÓĆ MÓJ
+{#} NEW PANELS|NOWE PANELE: {#}
+NEW PANEL|NOWY PANEL
+ADD THEM|DODAJ JE
+ADD IT|DODAJ GO
+NO THANKS|NIE, DZIĘKI
+THERE'S A NEW LAYOUT FOR THIS PAGE|JEST NOWY UKŁAD TEJ STRONY
+TRY IT|WYPRÓBUJ
+KEEP MINE|ZOSTAW MÓJ
+RESET PAGE TO:|PRZYWRÓĆ STRONĘ DO:
+RESET PANEL TO:|PRZYWRÓĆ PANEL DO:
+RESET ALL TO:|PRZYWRÓĆ WSZYSTKO DO:
+{} IS BACK TO YOUR LOADOUT|{}: PRZYWRÓCONO ZAPISANY UKŁAD
+ITS COLOUR AND LOOK ARE BACK TO YOUR LOADOUT|KOLOR I WYGLĄD SĄ ZNÓW Z ZAPISANEGO UKŁADU
+NO ROOM FOR ITS SAVED SIZE HERE|NIE MA TU MIEJSCA NA ZAPISANY ROZMIAR
+EVERY PAGE, COLOUR AND LOOK AS YOU LAST SAVED IT|KAŻDA STRONA, KOLOR I WYGLĄD JAK PRZY OSTATNIM ZAPISIE
+POP-OUTS STAY AS THEY ARE|OKNA ZOSTAJĄ BEZ ZMIAN
+EVERY PAGE IS BACK TO YOUR LOADOUT|PRZYWRÓCONO WSZYSTKIE STRONY Z ZAPISANEGO UKŁADU
+APP DEFAULT|DOMYŚLNE APLIKACJI
+YOUR LOADOUTS STAY SAVED|TWOJE ZAPISANE UKŁADY ZOSTAJĄ
+THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|TEN PLIK ZMIENIONO PO EKSPORCIE
+ASK FOR A FRESH ONE|POPROŚ O NOWY
 `,FIRST={terms:"ZANIM ZACZNIESZ",screen:"EKRAN",sign:"ZALOGUJ SIĘ",alerts:"POWIADOMIENIA",lang:"JĘZYK",langAuto:"Wybrany według języka Windows. Możesz go zmienić w każdej chwili w Ustawienia > JĘZYK.",langNote:"Możesz go zmienić w każdej chwili w Ustawienia > JĘZYK.",screenTitle:"GDZIE MA SIĘ WYŚWIETLAĆ?",screenSub:"Twoje ekrany w układzie z Windows. Wybierz jeden, a potem sposób wyświetlania.",yourScreens:"TWOJE EKRANY",identify:"ROZPOZNAJ · POKAŻ NUMERY EKRANÓW",suggestNote:"Sugestia: ekran 32:9 o rozdzielczości 2560 × 720 (Xeneon Edge), potem ekran 32:9, który nie jest główny. Bez ekranu 32:9: pływające okno.",howOn:"JAK WYŚWIETLAĆ NA EKRANIE {n}",fill:"WYPEŁNIJ EKRAN",fillSub:"Cały dashboard, od krawędzi do krawędzi. Najlepsze na ekranie dotykowym 32:9 obok gry. BLOKADA KOKPITU nie wpuszcza na niego myszy.",float:"PŁYWAJĄCE OKNO",floatSub:"Okno, które możesz przesuwać, skalować i przypiąć nad grą. Najlepsze przy jednym ekranie lub ekranie używanym też do innych rzeczy.",mainWarn:"To twój główny ekran. Wypełnienie go zasłoni grę: wybierz PŁYWAJĄCE OKNO albo inny ekran.",orientTitle:"POZIOMO CZY PIONOWO",wide:"POZIOMO",upright:"PIONOWO",orientNote:"W pionie okno aplikacji jest wysokie: z boku dużego ekranu albo na całym ekranie ustawionym pionowo. Możesz to zmienić w każdej chwili w Ustawienia > EKRAN.",signTitle:"ZALOGUJ SIĘ DO FUNKCJI SOCIAL",signSub:"Cała reszta działa bez tego: PIESZO, LOT, POJAZDY, MFD i KLAWISZE.",friends:"ZNAJOMI",friendsSub:"Zobacz, kto jest online i gdzie, i dodawaj ludzi. Twoja lista przejdzie z tobą na inny PC.",party:"DRUŻYNA",partySub:"Zdrowie, statki i tarcze twojej załogi.",lfg:"SZUKANIE GRUPY",lfgSub:"Znajdź załogę albo ogłoś własną grupę.",orgs:"ORGANIZACJE",orgsSub:"Dołącz do organizacji albo załóż własną na karcie ORG.",signNote:"Inni widzą twoją nazwę ze Star Citizen, odczytaną z gry; Twitch lub Discord to tylko mały znaczek. Logowanie otwiera się w przeglądarce, więc aplikacja nigdy nie widzi twojego hasła. Serwer drużyn przechowuje tylko twój numer i nazwę użytkownika Twitch lub Discord, twój kod znajomego i listę znajomych.",signWith:"ZALOGUJ SIĘ PRZEZ",linkNote:"Użyj później obu, a zostaną połączone: jedna lista znajomych, jedna organizacja.",skip:"UŻYWAJ BEZ LOGOWANIA",skipNote:"Znajomi zostaną wtedy tylko na tym PC. W Ustawienia > SOCIAL I KONTO zalogujesz się później albo wyłączysz funkcje social.",signedIn:"ZALOGOWANO ✓",finishBrowser:"DOKOŃCZ W PRZEGLĄDARCE",opensBrowser:"OTWIERA PRZEGLĄDARKĘ",loading:"ŁADOWANIE…",alertsTitle:"POWIADOMIENIA NA EKRANIE GRY",alertsSub:"Zaproszenia, prośby o dodanie do znajomych i sygnały SOS pojawiają się u góry ekranu gry, więc wiesz, że trzeba odpowiedzieć tutaj.",overGame:"NA EKRANIE GRY",on:"WŁ.",off:"WYŁ.",size:"ROZMIAR",small:"MAŁY",medium:"ŚREDNI",large:"DUŻY",test:"TEST · POKAŻ JEDNO TERAZ W GRZE",alertsNote:"Nie da się ich kliknąć i nigdy nie przejmują myszy ani klawiatury. Gra musi działać w trybie Borderless. Możesz to zmienić w każdej chwili w Ustawienia > NAKŁADKA W GRZE.",looks:"JAK TO WYGLĄDA",sample:"<b>KESTREL</b> zaprasza cię do drużyny · odpowiedz na ekranie Spooner",offNote:"Nic na ekranie gry. Zaproszenia nadal pojawiają się w aplikacji.",accept:"AKCEPTUJĘ",acceptNext:"AKCEPTUJĘ · DALEJ",showHere:"POKAŻ TUTAJ",finish:"ZAKOŃCZ",next:"DALEJ",back:"WSTECZ",stepOf:"KROK {i} Z {n}",changeScreen:"· ZMIENISZ TO W KAŻDEJ CHWILI W USTAWIENIA > EKRAN LUB IKONĄ W ZASOBNIKU",suggested:"SUGEROWANY",main:"GŁÓWNY",scrTitle:"Ekran {n}: {w} x {h}",scrMain:", twój główny ekran",toastSwitch:"PRZEŁĄCZANIE - APLIKACJA URUCHOMI SIĘ PONOWNIE NA WYBRANYM EKRANIE",toastWaitSign:"APLIKACJA PRZEŁĄCZY SIĘ, GDY SKOŃCZYSZ LOGOWANIE",toastTest:"U GÓRY GŁÓWNEGO EKRANU WIDAĆ POWIADOMIENIE TESTOWE",termsBody:["Spooner Systems to nieoficjalna aplikacja stworzona przez fanów: nie jest powiązana z Cloud Imperium ani Corsair, a firmy te jej nie polecają ani nie wspierają, więc nie pytaj o nią supportu CIG. Star Citizen, jego statki (łącznie z modelami), nazwy i cała pozostała zawartość gry należą do Cloud Imperium.","Jest darmowa, nigdy nie będzie na sprzedaż, jest w wersji beta i udostępniana bez gwarancji: używasz jej na własne ryzyko, a przestrzeganie warunków Star Citizen zależy od ciebie. Zmienia ustawienia gry i przypisanie klawiszy tylko wtedy, gdy naciśniesz odpowiednie przyciski, a klawisze wciska tylko wtedy, gdy dotkniesz przycisku, a Star Citizen jest na wierzchu. Patch do gry może sprawić, że część funkcji przestanie działać. Wysyła dane tylko na potrzeby drużyn, znajomych, szukania grupy, organizacji, raportów, które zdecydujesz się wysłać, i sprawdzania aktualizacji. Jeśli włączysz NA INNYM URZĄDZENIU, urządzenia dodane przez ciebie w twojej własnej sieci też mogą pokazywać panel i naciskać jego przyciski, gdy na to zezwolisz.","Pełne warunki i dokładna lista tego, co opuszcza twój PC, są w pliku LICENSE w folderze aplikacji. Jest on po angielsku i obowiązują warunki w języku angielskim. Ta informacja pozostaje w Ustawienia > POMOC I AKTUALIZACJE > O APLIKACJI."]};

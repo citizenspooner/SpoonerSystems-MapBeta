@@ -1343,4 +1343,87 @@ CLOSE THIS WINDOW|关闭此窗口
 GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|游戏已关闭 · 弹出面板已隐藏 · 点眼睛图标恢复
 DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|双击关闭 Spooner Systems
 HOW IT WORKS|使用说明
+LOADOUTS|配置方案
+KEEP UP TO 5 WHOLE DASHES: EVERY PAGE, COLOUR AND POP-OUT|最多保存 5 套完整面板：所有页面、颜色和弹出窗口
+SHARE ONE AS A FILE|可作为文件分享
+EMPTY|空
+SAVE MY DASH HERE|把我的面板保存到这里
+IN USE|使用中
+IMPORTED|已导入
+SAVED {}|保存于 {}
+SAVED|已保存
+1 POP-OUT|1 个弹出窗口
+{#} POP-OUTS|{#} 个弹出窗口
+POP-OUT|弹出窗口
+POP-OUTS|弹出窗口
+LOAD|载入
+OPEN ALL POP-OUTS|打开所有弹出窗口
+SAVE OVER|覆盖保存
+EXPORT|导出
+YOUR DASH BEFORE THE LAST CHANGE|上次更改前的面板
+PUT IT BACK|恢复
+YOUR DASH BEFORE THE LAST UPDATE|上次更新前的面板
+PUT MY OLD DASH BACK|恢复我的旧面板
+THE APP DIDN'T ANSWER|应用没有响应
+NOTHING WAS CHANGED|没有任何更改
+THAT ONE CAN'T BE READ|无法读取
+YOUR DASH IS BACK|你的面板已恢复
+LOADED|已载入
+RIGHT-CLICK A PANEL FOR ITS POP-OUTS|右键点击面板可选择弹出窗口
+NO ROOM LEFT TO SAVE IT|没有空间可保存
+SAVED IN YOUR DOWNLOADS FOLDER|已保存到下载文件夹
+IT COULD NOT BE SAVED|无法保存
+THAT FILE ISN'T A SPOONER SYSTEMS LAYOUT|该文件不是 SPOONER SYSTEMS 布局
+ALL 5 ARE FULL|5 个位置都满了
+CLEAR ONE FIRST|请先清空一个
+IT'S IN YOUR LOADOUTS|已放入你的配置方案
+PRESS LOAD TO USE IT|按“载入”即可使用
+THIS LAYOUT WAS MADE ON OTHER SCREENS|此布局是在其他屏幕上制作的
+PICK WHERE ITS POP-OUTS GO. NOTHING OPENS UNTIL YOU POP IT OUT.|选择弹出窗口放在哪里。在你弹出之前不会打开任何窗口。
+THEIR SCREEN {#}|对方的屏幕 {#}
+OFF THEIR SCREENS|在对方屏幕之外
+SCREEN {#}|屏幕 {#}
+ALL ON MY MAIN SCREEN|全部放到我的主屏幕
+LOAD IT|载入
+WHICH SCREEN?|哪个屏幕？
+CHANGE SCREEN|更换屏幕
+YOUR POP-OUTS|你的弹出窗口
+BRING HERE|移到这里
+CLOSE ALL|全部关闭
+FORGET|忘记
+PUT AWAY FOR NOW|暂时隐藏
+CLOSED: ITS SCREEN ISN'T THERE|已关闭：屏幕不在
+{#} POP-OUTS CLOSED: THEIR SCREEN ISN'T THERE|{#} 个弹出窗口已关闭：屏幕不在
+POP-OUT CLOSED: ITS SCREEN ISN'T THERE|弹出窗口已关闭：屏幕不在
+ITS SCREEN IS BACK, AND SO ARE THE POP-OUTS|屏幕已恢复，弹出窗口也回来了
+WHICH POP-OUTS ARE OPEN, AND ON WHICH SCREEN|哪些弹出窗口打开着，在哪个屏幕
+AREN'T IN THE APP ANY MORE|应用中已不再提供
+ISN'T IN THE APP ANY MORE|应用中已不再提供
+YOUR SETTINGS CAME WITH YOU|你的设置已一并带来
+THE PAGES ARE NEW|页面是全新的
+EDIT LAYOUT MAKES THEM YOURS|用“编辑布局”调整成你的样子
+THIS IS THE NEW LAYOUT|这是新布局
+KEEP IT|保留新的
+PUT MINE BACK|恢复我的
+{#} NEW PANELS|{#} 个新面板
+NEW PANEL|新面板
+ADD THEM|添加
+ADD IT|添加
+NO THANKS|不用了
+THERE'S A NEW LAYOUT FOR THIS PAGE|此页面有新布局
+TRY IT|试试看
+KEEP MINE|保留我的
+RESET PAGE TO:|页面恢复为：
+RESET PANEL TO:|面板恢复为：
+RESET ALL TO:|全部恢复为：
+{} IS BACK TO YOUR LOADOUT|{} 已恢复为你的配置方案
+ITS COLOUR AND LOOK ARE BACK TO YOUR LOADOUT|颜色和外观已恢复为你的配置方案
+NO ROOM FOR ITS SAVED SIZE HERE|这里放不下它保存的大小
+EVERY PAGE, COLOUR AND LOOK AS YOU LAST SAVED IT|所有页面、颜色和外观恢复到上次保存的样子
+POP-OUTS STAY AS THEY ARE|弹出窗口保持不变
+EVERY PAGE IS BACK TO YOUR LOADOUT|所有页面已恢复为你的配置方案
+APP DEFAULT|应用默认
+YOUR LOADOUTS STAY SAVED|你的配置方案会保留
+THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|该文件在导出后被修改过
+ASK FOR A FRESH ONE|请索取一份新的
 `,FIRST={terms:"开始之前",screen:"屏幕",sign:"登录",alerts:"通知",lang:"语言",langAuto:"已根据你的 Windows 语言选择。可随时在 设置 > 语言 中更改。",langNote:"可随时在 设置 > 语言 中更改。",screenTitle:"显示在哪里？",screenSub:"这是你的屏幕，按 Windows 中的排列显示。选择一块，再选择显示方式。",yourScreens:"你的屏幕",identify:"识别 · 显示各屏幕编号",suggestNote:"推荐顺序：2560 × 720 的 32:9 屏幕（Xeneon Edge），其次是非主屏幕的 32:9 屏幕。没有 32:9 屏幕时，推荐悬浮窗口。",howOn:"在屏幕 {n} 上的显示方式",fill:"铺满屏幕",fillSub:"完整的仪表盘，铺满整块屏幕。最适合放在游戏旁的 32:9 触摸屏。COCKPIT LOCK 可防止鼠标进入。",float:"悬浮窗口",floatSub:"可移动、可调整大小，并能置顶在游戏上的窗口。最适合只有一块屏幕，或该屏幕还有其他用途的情况。",mainWarn:"这是你的主屏幕，铺满会挡住游戏：请选择悬浮窗口或其他屏幕。",orientTitle:"水平或垂直",wide:"水平",upright:"垂直",orientNote:"垂直会让应用窗口变为竖长：可放在大屏幕的一侧，或铺满竖放的屏幕。可随时在 设置 > 屏幕 中更改。",signTitle:"登录以使用社交功能",signSub:"其他功能无需登录即可使用：步行、飞行、地面、MFD 和键位。",friends:"好友",friendsSub:"查看谁在线、在哪里，并添加好友。换电脑后列表也会跟着你。",party:"队伍",partySub:"队友的生命、舰船和护盾。",lfg:"寻找队伍",lfgSub:"寻找队友，或发布自己的队伍。",orgs:"组织",orgsSub:"在 ORG 标签页中加入或创建组织。",signNote:"其他人看到的是从游戏中读取的 Star Citizen 名称；Twitch 或 Discord 只显示为一个小标记。登录在浏览器中进行，因此应用不会接触到你的密码。队伍服务器只保存你的 Twitch 或 Discord 用户编号和名称、你的好友代码以及好友列表。",signWith:"登录方式",linkNote:"以后两个都用时会自动关联：共用一份好友列表和一个组织。",skip:"不登录直接使用",skipNote:"这样好友只保存在这台电脑上。以后可在 设置 > 社交与账号 中登录，或关闭社交功能。",signedIn:"已登录 ✓",finishBrowser:"请在浏览器中完成",opensBrowser:"将打开浏览器",loading:"加载中…",alertsTitle:"游戏画面上的通知",alertsSub:"邀请、好友请求和求救信标会在游戏画面顶部弹出，提醒你在这里回应。",overGame:"游戏叠加层",on:"开",off:"关",size:"大小",small:"小",medium:"中",large:"大",test:"测试 · 立即在游戏中显示一条",alertsNote:"通知无法点击，也绝不会抢占鼠标或键盘。游戏需设为 Borderless。可随时在 设置 > 游戏叠加层 中更改。",looks:"显示效果",sample:"<b>KESTREL</b> 邀请你加入队伍 · 请在 Spooner 屏幕上回应",offNote:"游戏画面上不显示任何内容。邀请仍会在应用中显示。",accept:"我接受",acceptNext:"我接受 · 下一步",showHere:"在此显示",finish:"完成",next:"下一步",back:"返回",stepOf:"第 {i} 步，共 {n} 步",changeScreen:"· 可随时在 设置 > 屏幕 或托盘图标中更改",suggested:"推荐",main:"主屏幕",scrTitle:"屏幕 {n}：{w} x {h}",scrMain:"，你的主屏幕",toastSwitch:"正在切换 - 应用将在你选择的屏幕上重新启动",toastWaitSign:"完成登录后应用将自动切换",toastTest:"测试通知正显示在主屏幕顶部",termsBody:["Spooner Systems 是非官方的玩家自制应用：与 Cloud Imperium 或 Corsair 没有关联，也未获其认可或支持，因此请不要向 CIG 客服咨询本应用。Star Citizen 及其舰船（包括模型）、名称和所有其他游戏内容均归 Cloud Imperium 所有。","本应用免费，绝不出售，按现状提供，且为测试版：使用风险由你自行承担，遵守 Star Citizen 自身的条款也由你自己负责。只有当你按下相应按钮时，它才会更改你的游戏设置和键位；只有当 Star Citizen 在最前面且你点击按钮时，它才会按下键位。游戏更新可能导致部分功能失效。它仅为队伍、好友、寻找队伍、组织、你选择发送的报告以及检查更新而发送数据。如果你开启“在其他设备上使用”，你在自己网络中添加的设备也能显示仪表板，并在你允许后按下其中的按钮。","完整条款以及哪些数据会离开你的电脑，都写在应用文件夹的 LICENSE 文件中。该文件为英文，以英文条款为准。本说明可随时在 设置 > 帮助与更新 > 关于 中查看。"]};

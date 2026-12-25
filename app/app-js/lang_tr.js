@@ -1343,4 +1343,87 @@ CLOSE THIS WINDOW|BU PENCEREYİ KAPAT
 GAME CLOSED · POPPED-OUT PANELS HIDDEN · THE EYE BRINGS THEM BACK|OYUN KAPANDI · PENCERELER GİZLENDİ · GÖZ ONLARI GERİ GETİRİR
 DOUBLE-CLICK TO CLOSE SPOONER SYSTEMS|SPOONER SYSTEMS'İ KAPATMAK İÇİN ÇİFT TIKLA
 HOW IT WORKS|NASIL ÇALIŞIR
+LOADOUTS|KAYITLI DÜZENLER
+KEEP UP TO 5 WHOLE DASHES: EVERY PAGE, COLOUR AND POP-OUT|5 TAM GÖSTERGE PANELİ SAKLA: TÜM SAYFALAR, RENKLER VE PENCERELER
+SHARE ONE AS A FILE|BİRİNİ DOSYA OLARAK PAYLAŞ
+EMPTY|BOŞ
+SAVE MY DASH HERE|PANELİMİ BURAYA KAYDET
+IN USE|KULLANIMDA
+IMPORTED|İÇE AKTARILDI
+SAVED {}|KAYIT: {}
+SAVED|KAYDEDİLDİ
+1 POP-OUT|1 PENCERE
+{#} POP-OUTS|{#} PENCERE
+POP-OUT|PENCERE
+POP-OUTS|PENCERE
+LOAD|YÜKLE
+OPEN ALL POP-OUTS|TÜM PENCERELERİ AÇ
+SAVE OVER|ÜZERİNE KAYDET
+EXPORT|DIŞA AKTAR
+YOUR DASH BEFORE THE LAST CHANGE|SON DEĞİŞİKLİKTEN ÖNCEKİ PANELİN
+PUT IT BACK|GERİ GETİR
+YOUR DASH BEFORE THE LAST UPDATE|SON GÜNCELLEMEDEN ÖNCEKİ PANELİN
+PUT MY OLD DASH BACK|ESKİ PANELİMİ GERİ GETİR
+THE APP DIDN'T ANSWER|UYGULAMA YANIT VERMEDİ
+NOTHING WAS CHANGED|HİÇBİR ŞEY DEĞİŞMEDİ
+THAT ONE CAN'T BE READ|BU OKUNAMIYOR
+YOUR DASH IS BACK|PANELİN GERİ GELDİ
+LOADED|YÜKLENDİ
+RIGHT-CLICK A PANEL FOR ITS POP-OUTS|PENCERELERİ İÇİN PANELE SAĞ TIKLA
+NO ROOM LEFT TO SAVE IT|KAYDETMEK İÇİN YER KALMADI
+SAVED IN YOUR DOWNLOADS FOLDER|İNDİRİLENLER KLASÖRÜNE KAYDEDİLDİ
+IT COULD NOT BE SAVED|KAYDEDİLEMEDİ
+THAT FILE ISN'T A SPOONER SYSTEMS LAYOUT|BU DOSYA BİR SPOONER SYSTEMS DÜZENİ DEĞİL
+ALL 5 ARE FULL|5 YERİN HEPSİ DOLU
+CLEAR ONE FIRST|ÖNCE BİRİNİ TEMİZLE
+IT'S IN YOUR LOADOUTS|KAYITLI DÜZENLERİNDE
+PRESS LOAD TO USE IT|KULLANMAK İÇİN YÜKLE'YE BAS
+THIS LAYOUT WAS MADE ON OTHER SCREENS|BU DÜZEN BAŞKA EKRANLARDA YAPILDI
+PICK WHERE ITS POP-OUTS GO. NOTHING OPENS UNTIL YOU POP IT OUT.|PENCERELERİNİN NEREYE GİDECEĞİNİ SEÇ. SEN AYIRANA KADAR HİÇBİRİ AÇILMAZ.
+THEIR SCREEN {#}|ONLARIN EKRANI {#}
+OFF THEIR SCREENS|ONLARIN EKRANLARININ DIŞINDA
+SCREEN {#}|EKRAN {#}
+ALL ON MY MAIN SCREEN|HEPSİ ANA EKRANIMA
+LOAD IT|YÜKLE
+WHICH SCREEN?|HANGİ EKRAN?
+CHANGE SCREEN|EKRANI DEĞİŞTİR
+YOUR POP-OUTS|PENCERELERİN
+BRING HERE|BURAYA GETİR
+CLOSE ALL|HEPSİNİ KAPAT
+FORGET|UNUT
+PUT AWAY FOR NOW|ŞİMDİLİK GİZLİ
+CLOSED: ITS SCREEN ISN'T THERE|KAPANDI: EKRANI YOK
+{#} POP-OUTS CLOSED: THEIR SCREEN ISN'T THERE|{#} PENCERE KAPANDI: EKRANLARI YOK
+POP-OUT CLOSED: ITS SCREEN ISN'T THERE|PENCERE KAPANDI: EKRANI YOK
+ITS SCREEN IS BACK, AND SO ARE THE POP-OUTS|EKRAN GERİ GELDİ, PENCERELER DE
+WHICH POP-OUTS ARE OPEN, AND ON WHICH SCREEN|HANGİ PENCERELER AÇIK, HANGİ EKRANDA
+AREN'T IN THE APP ANY MORE|ARTIK UYGULAMADA YOK
+ISN'T IN THE APP ANY MORE|ARTIK UYGULAMADA YOK
+YOUR SETTINGS CAME WITH YOU|AYARLARIN SENİNLE GELDİ
+THE PAGES ARE NEW|SAYFALAR YENİ
+EDIT LAYOUT MAKES THEM YOURS|DÜZENİ DEĞİŞTİR İLE KENDİNE GÖRE AYARLA
+THIS IS THE NEW LAYOUT|YENİ DÜZEN BU
+KEEP IT|KALSIN
+PUT MINE BACK|BENİMKİNİ GERİ GETİR
+{#} NEW PANELS|{#} YENİ PANEL
+NEW PANEL|YENİ PANEL
+ADD THEM|EKLE
+ADD IT|EKLE
+NO THANKS|HAYIR, TEŞEKKÜRLER
+THERE'S A NEW LAYOUT FOR THIS PAGE|BU SAYFA İÇİN YENİ BİR DÜZEN VAR
+TRY IT|DENE
+KEEP MINE|BENİMKİ KALSIN
+RESET PAGE TO:|SAYFAYI ŞUNA DÖNDÜR:
+RESET PANEL TO:|PANELİ ŞUNA DÖNDÜR:
+RESET ALL TO:|HEPSİNİ ŞUNA DÖNDÜR:
+{} IS BACK TO YOUR LOADOUT|{} KAYITLI DÜZENİNE DÖNDÜ
+ITS COLOUR AND LOOK ARE BACK TO YOUR LOADOUT|RENGİ VE GÖRÜNÜMÜ KAYITLI DÜZENİNE DÖNDÜ
+NO ROOM FOR ITS SAVED SIZE HERE|KAYITLI BOYUTU İÇİN BURADA YER YOK
+EVERY PAGE, COLOUR AND LOOK AS YOU LAST SAVED IT|HER SAYFA, RENK VE GÖRÜNÜM SON KAYDETTİĞİN GİBİ
+POP-OUTS STAY AS THEY ARE|PENCERELER OLDUĞU GİBİ KALIR
+EVERY PAGE IS BACK TO YOUR LOADOUT|TÜM SAYFALAR KAYITLI DÜZENİNE DÖNDÜ
+APP DEFAULT|UYGULAMA VARSAYILANI
+YOUR LOADOUTS STAY SAVED|KAYITLI DÜZENLERİN SİLİNMEZ
+THAT FILE WAS CHANGED AFTER IT WAS EXPORTED|BU DOSYA DIŞA AKTARILDIKTAN SONRA DEĞİŞTİRİLMİŞ
+ASK FOR A FRESH ONE|YENİSİNİ İSTE
 `,FIRST={terms:"BAŞLAMADAN ÖNCE",screen:"EKRAN",sign:"GİRİŞ YAP",alerts:"BİLDİRİMLER",lang:"DİL",langAuto:"Windows dilinden seçildi. İstediğin zaman Ayarlar > DİL bölümünden değiştirebilirsin.",langNote:"İstediğin zaman Ayarlar > DİL bölümünden değiştirebilirsin.",screenTitle:"NEREDE GÖRÜNSÜN?",screenSub:"Ekranların, Windows'taki yerleşimiyle. Birini seç, sonra orada nasıl görüneceğini belirle.",yourScreens:"EKRANLARIN",identify:"TANI · HER NUMARAYI GÖSTER",suggestNote:"Öneri: 2560 × 720 çözünürlüklü 32:9 bir ekran (Xeneon Edge), yoksa ana ekranın olmayan 32:9 bir ekran. 32:9 ekran yoksa kayan pencere.",howOn:"EKRAN {n} ÜZERİNDE NASIL GÖRÜNSÜN",fill:"EKRANI KAPLA",fillSub:"Kenardan kenara tüm pano. En iyisi, oyunun yanındaki 32:9 bir dokunmatik ekran. COCKPIT LOCK fareni ondan uzak tutar.",float:"KAYAN PENCERE",floatSub:"Taşıyıp boyutlandırabildiğin, oyunun üstüne sabitleyebildiğin bir pencere. Tek ekranın varsa ya da ekranı başka işler için de kullanıyorsan en iyisi.",mainWarn:"Bu senin ana ekranın. Kaplarsan oyunu örter: KAYAN PENCERE'yi ya da başka bir ekranı seç.",orientTitle:"YATAY YA DA DİKEY",wide:"YATAY",upright:"DİKEY",orientNote:"Dikey, uygulamanın penceresini uzun yapar: büyük bir ekranın kenarında ya da dik duran bir ekranı kaplayacak şekilde. İstediğin zaman Ayarlar > EKRAN bölümünden değiştirebilirsin.",signTitle:"SOSYAL ÖZELLİKLER İÇİN GİRİŞ YAP",signSub:"Geri kalan her şey giriş yapmadan da çalışır: YAYA, UÇUŞ, KARA, MFD ve TUŞLAR.",friends:"ARKADAŞLAR",friendsSub:"Kimin çevrimiçi ve nerede olduğunu gör, yeni kişiler ekle. Listen başka bir bilgisayara da seninle gelir.",party:"PARTİ",partySub:"Mürettebatının sağlığı, gemileri ve kalkanları.",lfg:"GRUP ARAMA",lfgSub:"Bir mürettebat bul ya da kendi grubunu ilan et.",orgs:"ORGLAR",orgsSub:"ORG sekmesinde birine katıl ya da yenisini kur.",signNote:"Diğerleri, oyundan okunan Star Citizen adını görür; Twitch ya da Discord yalnızca küçük bir işaret olarak görünür. Giriş tarayıcında açılır, yani uygulama parolanı asla görmez. Parti sunucusu yalnızca Twitch ya da Discord kullanıcı numaranı ve adını, arkadaş kodunu ve arkadaş listeni saklar.",signWith:"ŞUNUNLA GİRİŞ YAP",linkNote:"Sonradan ikisini de kullanırsan birbirine bağlanırlar: tek arkadaş listesi, tek org.",skip:"GİRİŞ YAPMADAN KULLAN",skipNote:"O zaman arkadaşların bu bilgisayarda kalır. Ayarlar > SOSYAL VE HESAP bölümünden sonra giriş yapabilir ya da sosyal özellikleri kapatabilirsin.",signedIn:"GİRİŞ YAPILDI ✓",finishBrowser:"TARAYICINDA TAMAMLA",opensBrowser:"TARAYICINI AÇAR",loading:"YÜKLENİYOR…",alertsTitle:"OYUNUN ÜSTÜNDE BİLDİRİMLER",alertsSub:"Davetler, arkadaşlık istekleri ve imdat çağrıları oyun ekranının üst kısmında belirir; böylece buradan yanıtlaman gerektiğini bilirsin.",overGame:"OYUNUN ÜSTÜNDE",on:"AÇIK",off:"KAPALI",size:"BOYUT",small:"KÜÇÜK",medium:"ORTA",large:"BÜYÜK",test:"TEST · ŞİMDİ OYUNDA BİR TANE GÖSTER",alertsNote:"Onlara tıklayamazsın; fareni ya da klavyeni de asla ele geçirmezler. Oyunun Borderless modunda olması gerekir. İstediğin zaman Ayarlar > OYUN KATMANI bölümünden değiştirebilirsin.",looks:"NASIL GÖRÜNÜR",sample:"<b>KESTREL</b> seni bir partiye davet etti · Spooner ekranından yanıtla",offNote:"Oyunun üstünde hiçbir şey çıkmaz. Davetler yine uygulamada görünür.",accept:"KABUL EDİYORUM",acceptNext:"KABUL EDİYORUM · İLERİ",showHere:"BURADA GÖSTER",finish:"BİTİR",next:"İLERİ",back:"GERİ",stepOf:"ADIM {i} / {n}",changeScreen:"· İSTEDİĞİN ZAMAN AYARLAR > EKRAN BÖLÜMÜNDEN YA DA TEPSİ SİMGESİNDEN DEĞİŞTİR",suggested:"ÖNERİLEN",main:"ANA",scrTitle:"Ekran {n}: {w} x {h}",scrMain:", ana ekranın",toastSwitch:"GEÇİLİYOR - UYGULAMA SEÇTİĞİN EKRANDA YENİDEN BAŞLIYOR",toastWaitSign:"GİRİŞİ TAMAMLADIĞINDA UYGULAMA GEÇİŞ YAPACAK",toastTest:"ANA EKRANININ ÜSTÜNDE BİR TEST BİLDİRİMİ GÖRÜNÜYOR",termsBody:["Spooner Systems resmî değildir, hayran yapımıdır: Cloud Imperium ya da Corsair ile bağlantılı değildir, onlar tarafından onaylanmaz veya desteklenmez; bu yüzden lütfen CIG desteğine bunu sorma. Star Citizen, gemileri (modelleri dahil), adları ve diğer tüm oyun içeriği Cloud Imperium'a aittir.","Ücretsizdir, asla satılmaz, olduğu gibi sunulur ve betadır: kendi sorumluluğunda kullanırsın ve Star Citizen'ın kendi koşullarına uymak sana aittir. Oyun ayarlarını ve tuş atamalarını yalnızca ilgili düğmelere bastığında değiştirir; tuşlara da yalnızca Star Citizen öndeyken bir düğmeye dokunduğunda basar. Bir oyun yaması bazı bölümlerini çalışmaz hâle getirebilir. Yalnızca partiler, arkadaşlar, grup arama, orglar, göndermeyi seçtiğin raporlar ve güncelleme denetimleri için veri gönderir. BAŞKA CİHAZDA KULLAN'ı açarsan, kendi ağında eklediğin cihazlar da paneli gösterebilir ve sen izin verince düğmelerine basabilir.","Koşulların tamamı ve bilgisayarından tam olarak nelerin çıktığı, uygulama klasöründeki LICENSE dosyasında yazar. Dosya İngilizcedir ve İngilizce koşullar geçerlidir. Bu not Ayarlar > YARDIM VE GÜNCELLEMELER > HAKKINDA bölümünde kalır."]};
