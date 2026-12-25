@@ -1197,7 +1197,9 @@ sealed class MiningScanner
         int ph = PinHue;
         if (Cool(ph))                              // not warm makers (Argo, Drake): their pale orange edges would read as text
             for (int y = 0; y < h; y++) { int r = y * stride, o = y * w; for (int x = 0; x < w; x++, r += 4) { int B = px[r], G = px[r + 1], R = px[r + 2], mx = Math.Max(R, Math.Max(G, B)), mn = Math.Min(R, Math.Min(G, B)); if (mx - mn < mx / 2 && Maker(R, G, B, ph)) lo[o + x] = (byte)(mn + (mx - mn) / 4); } }
-        // scaled up (smooth), then black text on white
+        // scaled up (smooth), then black text on white. Never past what Windows' OCR takes: a 32:9 screen (7680x2160, 5120x1440) came to
+        // 10,240 across, over its 10,000, so every look at the whole screen failed (reports #166, #189, #194)
+        float fit = Windows.Media.Ocr.OcrEngine.MaxImageDimension / (Math.Max(w, h) * s); if (fit < 1) s *= fit;
         int W = Math.Max(1, (int)(w * s)), H = Math.Max(1, (int)(h * s));
         var o8 = new byte[W * H];
         for (int Y = 0; Y < H; Y++)
@@ -4753,7 +4755,7 @@ class DashForm : Form
         if (!Solo) await Task.Run(() => StartService());
         Go();
         // the tabs that were in their own windows when the app last closed come back out
-        if (!Solo) foreach (var t in OpenPops()) PopOut(t);
+        if (!Solo) { startPops = true; foreach (var t in OpenPops()) PopOut(t); startPops = false; }
     }
 
     // CLOSED AND OPENED AGAIN QUICKLY. Closed from the X at 20:57:36 and opened at 20:57:39: the old web engine was still shutting down and
@@ -5753,7 +5755,7 @@ class DashForm : Form
             reset.Click += delegate { cfg.winW = 0; placed = false; PlaceWindow(); Remember(); };
             menu.Items.Add(reset);
         }
-        if (pops.Count > 0) { var hp = new ToolStripMenuItem("Hide popped-out panels"); hp.Checked = awayAll; hp.Click += delegate { HideAll(!awayAll); }; menu.Items.Add(hp); }
+        if (pops.Count > 0) { var hp = new ToolStripMenuItem("Hide popped-out panels"); hp.Checked = AwayNow; hp.Click += delegate { HideAll(!AwayNow); }; menu.Items.Add(hp); }
         bool anyGhost = false;
         foreach (var f in pops.Values) if (!f.IsDisposed && f.ghost) anyGhost = true;
         if (anyGhost)
@@ -5983,29 +5985,45 @@ class DashForm : Form
         if (tab == null || core == null) return;
         if (awayAll) HideAll(false);
         DashForm f;
-        if (pops.TryGetValue(tab, out f) && !f.IsDisposed) { f.BringBack(); return; }
+        if (pops.TryGetValue(tab, out f) && !f.IsDisposed) { f.byHand = true; f.isAway = false; f.BringBack(); return; }
         var inside = new List<string>();
-        if (IsPanelWin(tab)) { foreach (var kv in pops) if (IsGroupWin(kv.Key) && !kv.Value.IsDisposed && GroupKeys(kv.Key).Contains(tab)) { kv.Value.BringBack(); return; } }   // out already, in a combined window
+        if (IsPanelWin(tab)) { foreach (var kv in pops) if (IsGroupWin(kv.Key) && !kv.Value.IsDisposed && GroupKeys(kv.Key).Contains(tab)) { kv.Value.byHand = true; kv.Value.isAway = false; kv.Value.BringBack(); return; } }   // out already, in a combined window
         else if (IsGroupWin(tab)) { inside = GroupKeys(tab); if (inside.Count < 2) { Log("combined pop-out " + tab + ": no layout kept for it"); SetPopOpen(tab, false); return; } }
-        f = new DashForm(tab, this, env);
+        f = new DashForm(tab, this, env); f.byHand = !startPops;
         pops[tab] = f;
-        f.Show();
+        if (startPops) f.HandleCreated += delegate { if (startPops) Cloak(f, 1); };
+        f.Show(); ApplyAway(); if (startPops) Cloak(f, 0);
         SetPopOpen(tab, true);
         Log("tab in its own window: " + tab + (inside.Count > 0 ? " (" + string.Join(", ", inside.ToArray()) + ")" : ""));
         foreach (var k in inside) if (pops.TryGetValue(k, out f) && !f.IsDisposed) f.CloseSolo();   // each panel once: it's in the combined one now
         TellPopped(); ApplyAway();
     }
 
-    List<string> awayKeys = new List<string>(); bool isAway, awayAll;
+    List<string> awayKeys = new List<string>(); bool isAway, awayAll, byHand;
+    bool gameWait = true, peek, startPops;       // (the main window's)
+    bool AwayNow { get { return awayAll || (gameWait && !peek); } }
+    [DllImport("dwmapi.dll", EntryPoint = "DwmSetWindowAttribute")] static extern int DwmCloak(IntPtr h, int what, ref int v, int size);
+    static void Cloak(Form f, int on) { try { DwmCloak(f.Handle, 13, ref on, 4); } catch { } }      // not drawn while it's opened and put away: no blink at the start
     // every pop-out out of the way for now, and back (the page's button, the tray). Hidden, not closed; not kept when the app closes
-    void HideAll(bool on) { awayAll = on; Log(on ? "pop-outs hidden" : "pop-outs shown again"); ApplyAway(); TellPopped(); }
+    void HideAll(bool on)
+    {
+        if (gameWait) { awayAll = false; peek = !on; if (on) foreach (var f in pops.Values) f.byHand = false; }
+        else awayAll = on;
+        Log(on ? "pop-outs hidden" : "pop-outs shown again"); ApplyAway(); TellPopped();
+    }
     void AwayMsg(string json)
     {
         try
         {
             var d = new JavaScriptSerializer().Deserialize<Dictionary<string, object>>(json); object o; var l = new List<string>();
             if (d.TryGetValue("keys", out o) && o is System.Collections.IEnumerable) foreach (var k in (System.Collections.IEnumerable)o) if (k is string && IsPanelWin((string)k)) l.Add((string)k);
-            awayKeys = l; ApplyAway();
+            awayKeys = l; bool told = false;
+            if (d.TryGetValue("wait", out o) && o is bool && (bool)o != gameWait)
+            {
+                gameWait = (bool)o; peek = false; told = true; foreach (var f in pops.Values) f.byHand = false;
+                Log(gameWait ? "popped-out panels: put away till the game is on" : "popped-out panels: the game is on");
+            }
+            ApplyAway(); if (told) TellPopped();
         }
         catch (Exception ex) { Log("panels away: " + ex.Message); }
     }
@@ -6016,7 +6034,7 @@ class DashForm : Form
         {
             if (f.IsDisposed || !f.IsHandleCreated || !(awayAll || f.isAway || IsPanelWin(f.solo) || IsGroupWin(f.solo))) continue;
             var ks = IsGroupWin(f.solo) ? GroupKeys(f.solo) : new List<string> { f.solo };
-            bool hide = awayAll || (ks.Count > 0 && ks.TrueForAll(k => awayKeys.Contains(k)));
+            bool hide = awayAll || (gameWait && !peek && !f.byHand && (IsPanelWin(f.solo) || IsGroupWin(f.solo))) || (!gameWait && ks.Count > 0 && ks.TrueForAll(k => awayKeys.Contains(k)));
             if (hide && f.Visible) { f.isAway = true; f.Hide(); gone++; }
             else if (!hide && f.isAway) { f.isAway = false; if (!f.Visible) { f.Show(); back++; } }
         }
@@ -6049,7 +6067,7 @@ class DashForm : Form
             wins.Add(new Dictionary<string, object> { { "id", kv.Key }, { "name", nm }, { "a", kv.Value.SeePct }, { "hover", kv.Value.seeHover }, { "ghost", kv.Value.ghost } });
         }
         var js = new JavaScriptSerializer();
-        try { core.PostWebMessageAsString("{\"type\":\"popped\",\"tabs\":" + js.Serialize(open) + ",\"wins\":" + js.Serialize(wins) + ",\"groups\":" + js.Serialize(shut) + ",\"hidden\":" + (awayAll ? "true" : "false") + "}"); } catch { }
+        try { core.PostWebMessageAsString("{\"type\":\"popped\",\"tabs\":" + js.Serialize(open) + ",\"wins\":" + js.Serialize(wins) + ",\"groups\":" + js.Serialize(shut) + ",\"hidden\":" + (AwayNow ? "true" : "false") + "}"); } catch { }
     }
 
     void CloseSolo() { closingSolo = true; Close(); }
