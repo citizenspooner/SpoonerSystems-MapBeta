@@ -10,7 +10,7 @@ flight data, contracts and your own vitals on a second screen or in a floating
 window, so you can hide the in-game HUD and still see everything. Tap its
 buttons to press your own keybinds in the game.
 
-**Beta 0.1.83.2 - open to everyone: in the app, Settings > Help and updates > GET THE BETA. Newer and less tested than the normal version.**
+**There is no beta right now. Everything from the last one is in the normal version, Beta 0.2: get it at https://github.com/citizenspooner/SpoonerSystems-Beta (the app updates itself to it). When a new beta opens, it will be here.**
 
 Unofficial and fan-made: not affiliated with, endorsed or supported by Cloud
 Imperium or Corsair (please don't ask CIG support about it). Star Citizen(R),
