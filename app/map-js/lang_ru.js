@@ -1069,6 +1069,25 @@ THIS PICTURE AND YOUR NUMBER GO TO SPOONER SYSTEMS. NOT YOUR NAME|ЭТОТ СН�
 SHARED TO HELP EVERYONE|ОТПРАВЛЕНО, ЧТОБЫ ПОМОЧЬ ВСЕМ
 SENDS THE SMALL PICTURE AND YOUR NUMBER, SO THE SCANNER GETS BETTER FOR ALL. NOT YOUR NAME. IT CAN'T BE TAKEN BACK|ОТПРАВЛЯЕТ МАЛЕНЬКИЙ СНИМОК И ТВОЁ ЧИСЛО, ЧТОБЫ СКАНЕР СТАЛ ЛУЧШЕ ДЛЯ ВСЕХ. ИМЯ НЕ ОТПРАВЛЯЕТСЯ. ОТОЗВАТЬ НЕЛЬЗЯ
 PICTURES OF SCAN NUMBERS ONLY GO IF YOU SWITCH ON SHARE TO HELP EVERYONE.|СНИМКИ ЧИСЕЛ СКАНА ОТПРАВЛЯЮТСЯ, ТОЛЬКО ЕСЛИ ВКЛЮЧИТЬ «ДЕЛИТЬСЯ, ЧТОБЫ ПОМОЧЬ ВСЕМ».
+REFINERY ORDER READ|ЗАКАЗ НА ПЕРЕРАБОТКУ ПРОЧИТАН
+FIX THE TIME|ИСПРАВИТЬ ВРЕМЯ
+NO ORDER READ HERE|ЗДЕСЬ ЗАКАЗ НЕ ПРОЧИТАН
+IF ONE IS RUNNING, ADD IT YOURSELF AND YOU'LL STILL GET THE ALERT.|ЕСЛИ ЗАКАЗ ИДЁТ, ДОБАВЬТЕ ЕГО САМИ, И ОПОВЕЩЕНИЕ ВСЁ РАВНО ПРИДЁТ.
+ADD IT YOURSELF|ДОБАВИТЬ ВРУЧНУЮ
+HOW LONG IS LEFT?|СКОЛЬКО ОСТАЛОСЬ?
+THE APP FOUND YOUR ORDER BUT CAN'T READ ITS TIME.|ПРИЛОЖЕНИЕ НАШЛО ЗАКАЗ, НО НЕ МОЖЕТ ПРОЧИТАТЬ ВРЕМЯ.
+TYPE WHAT TIME REMAINING SAYS.|ВВЕДИТЕ ТО, ЧТО НАПИСАНО В TIME REMAINING.
+AMOUNT NOT READ|КОЛИЧЕСТВО НЕ ПРОЧИТАНО
+REFINERY TIME CHECKED|ВРЕМЯ ПЕРЕРАБОТКИ ПРОВЕРЕНО
+NO NUMBER READ YET. PING, OR TYPE THE ONE YOU SEE|ЧИСЛО ПОКА НЕ ПРОЧИТАНО. СДЕЛАЙТЕ ПИНГ ИЛИ ВВЕДИТЕ ТО, ЧТО ВИДИТЕ
+TYPE IT|ВВЕСТИ
+TYPE THE NUMBER YOU SEE|ВВЕДИТЕ ЧИСЛО, КОТОРОЕ ВИДИТЕ
+MINING THEN SHOWS WHAT THE ROCK IS.|MINING ПОКАЖЕТ, ЧТО ЭТО ЗА КАМЕНЬ.
+TRYING AGAIN|ПРОБУЮ СНОВА
+THE CONNECTION DROPPED, TRYING AGAIN|СОЕДИНЕНИЕ ПРЕРВАНО, ПРОБУЮ СНОВА
+THE DOWNLOAD KEPT DROPPING OUT: CHECK YOUR INTERNET, THEN PRESS INSTALL TO TRY AGAIN|ЗАГРУЗКА ПОСТОЯННО ПРЕРЫВАЛАСЬ: ПРОВЕРЬТЕ ИНТЕРНЕТ И НАЖМИТЕ INSTALL
+THE SECURE CONNECTION WAS BLOCKED: LET SPOONER SYSTEMS THROUGH YOUR ANTIVIRUS, VPN OR FIREWALL, THEN PRESS CHECK NOW|ЗАЩИЩЁННОЕ СОЕДИНЕНИЕ ЗАБЛОКИРОВАНО: РАЗРЕШИТЕ SPOONER SYSTEMS В АНТИВИРУСЕ, VPN ИЛИ БРАНДМАУЭРЕ И НАЖМИТЕ CHECK NOW
+THE SECURE CONNECTION FAILED BECAUSE YOUR PC'S DATE OR TIME LOOKS WRONG: SET IT IN WINDOWS, THEN PRESS CHECK NOW|ЗАЩИЩЁННОЕ СОЕДИНЕНИЕ НЕ УДАЛОСЬ: ДАТА ИЛИ ВРЕМЯ НА ПК, ПОХОЖЕ, НЕВЕРНЫ. ИСПРАВЬТЕ ИХ В WINDOWS И НАЖМИТЕ CHECK NOW
 USES A LITTLE MORE BATTERY|РАСХОДУЕТ ЧУТЬ БОЛЬШЕ ЗАРЯДА
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКА ПАНЕЛЬ ОТКРЫТА НА ЭТОМ УСТРОЙСТВЕ
 KEEP SCREEN ON|НЕ ГАСИТЬ ЭКРАН

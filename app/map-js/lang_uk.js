@@ -1069,6 +1069,25 @@ THIS PICTURE AND YOUR NUMBER GO TO SPOONER SYSTEMS. NOT YOUR NAME|ЦЕЙ ЗНІ�
 SHARED TO HELP EVERYONE|НАДІСЛАНО, ЩОБ ДОПОМОГТИ ВСІМ
 SENDS THE SMALL PICTURE AND YOUR NUMBER, SO THE SCANNER GETS BETTER FOR ALL. NOT YOUR NAME. IT CAN'T BE TAKEN BACK|НАДСИЛАЄ МАЛЕНЬКИЙ ЗНІМОК І ТВОЄ ЧИСЛО, ЩОБ СКАНЕР СТАВ КРАЩИМ ДЛЯ ВСІХ. ІМ'Я НЕ НАДСИЛАЄТЬСЯ. ВІДКЛИКАТИ НЕ МОЖНА
 PICTURES OF SCAN NUMBERS ONLY GO IF YOU SWITCH ON SHARE TO HELP EVERYONE.|ЗНІМКИ ЧИСЕЛ СКАНУ НАДСИЛАЮТЬСЯ, ЛИШЕ ЯКЩО УВІМКНУТИ «ДІЛИТИСЯ, ЩОБ ДОПОМОГТИ ВСІМ».
+REFINERY ORDER READ|ЗАМОВЛЕННЯ НА ПЕРЕРОБКУ ПРОЧИТАНО
+FIX THE TIME|ВИПРАВИТИ ЧАС
+NO ORDER READ HERE|ТУТ ЗАМОВЛЕННЯ НЕ ПРОЧИТАНО
+IF ONE IS RUNNING, ADD IT YOURSELF AND YOU'LL STILL GET THE ALERT.|ЯКЩО ЗАМОВЛЕННЯ ВИКОНУЄТЬСЯ, ДОДАЙТЕ ЙОГО САМІ, І СПОВІЩЕННЯ ВСЕ ОДНО ПРИЙДЕ.
+ADD IT YOURSELF|ДОДАТИ ВРУЧНУ
+HOW LONG IS LEFT?|СКІЛЬКИ ЗАЛИШИЛОСЯ?
+THE APP FOUND YOUR ORDER BUT CAN'T READ ITS TIME.|ЗАСТОСУНОК ЗНАЙШОВ ЗАМОВЛЕННЯ, АЛЕ НЕ МОЖЕ ПРОЧИТАТИ ЧАС.
+TYPE WHAT TIME REMAINING SAYS.|ВВЕДІТЬ ТЕ, ЩО НАПИСАНО В TIME REMAINING.
+AMOUNT NOT READ|КІЛЬКІСТЬ НЕ ПРОЧИТАНО
+REFINERY TIME CHECKED|ЧАС ПЕРЕРОБКИ ПЕРЕВІРЕНО
+NO NUMBER READ YET. PING, OR TYPE THE ONE YOU SEE|ЧИСЛО ЩЕ НЕ ПРОЧИТАНО. ЗРОБІТЬ ПІНГ АБО ВВЕДІТЬ ТЕ, ЩО БАЧИТЕ
+TYPE IT|ВВЕСТИ
+TYPE THE NUMBER YOU SEE|ВВЕДІТЬ ЧИСЛО, ЯКЕ БАЧИТЕ
+MINING THEN SHOWS WHAT THE ROCK IS.|MINING ПОКАЖЕ, ЩО ЦЕ ЗА КАМІНЬ.
+TRYING AGAIN|ПРОБУЮ ЗНОВУ
+THE CONNECTION DROPPED, TRYING AGAIN|З'ЄДНАННЯ ПЕРЕРВАНО, ПРОБУЮ ЗНОВУ
+THE DOWNLOAD KEPT DROPPING OUT: CHECK YOUR INTERNET, THEN PRESS INSTALL TO TRY AGAIN|ЗАВАНТАЖЕННЯ ПОСТІЙНО ПЕРЕРИВАЛОСЯ: ПЕРЕВІР ІНТЕРНЕТ І НАТИСНИ INSTALL
+THE SECURE CONNECTION WAS BLOCKED: LET SPOONER SYSTEMS THROUGH YOUR ANTIVIRUS, VPN OR FIREWALL, THEN PRESS CHECK NOW|ЗАХИЩЕНЕ З'ЄДНАННЯ ЗАБЛОКОВАНО: ДОЗВОЛЬ SPOONER SYSTEMS В АНТИВІРУСІ, VPN ЧИ БРАНДМАУЕРІ ТА НАТИСНИ CHECK NOW
+THE SECURE CONNECTION FAILED BECAUSE YOUR PC'S DATE OR TIME LOOKS WRONG: SET IT IN WINDOWS, THEN PRESS CHECK NOW|ЗАХИЩЕНЕ З'ЄДНАННЯ НЕ ВДАЛОСЯ, БО ДАТА ЧИ ЧАС ПК, СХОЖЕ, НЕПРАВИЛЬНІ: ВИПРАВ ЇХ У WINDOWS І НАТИСНИ CHECK NOW
 USES A LITTLE MORE BATTERY|ВИТРАЧАЄ ТРОХИ БІЛЬШЕ ЗАРЯДУ
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКИ ПАНЕЛЬ ВІДКРИТА НА ЦЬОМУ ПРИСТРОЇ
 KEEP SCREEN ON|НЕ ГАСИТИ ЕКРАН

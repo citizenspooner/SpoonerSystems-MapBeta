@@ -1964,7 +1964,7 @@ sealed class ListVotes
 sealed class RefineryReader
 {
     public sealed class Order { public int no; public string time = "", rows = ""; }       // rows: LETTERS,quality,yield,to do,done|...
-    public sealed class Look { public string place = "", why = ""; public List<Order> orders = new List<Order>(); }
+    public sealed class Look { public string place = "", why = ""; public int unread; public List<Order> orders = new List<Order>(); }
     struct Word { public string t; public float x, y, w, h; public float Mid { get { return x + w / 2; } } public float Low { get { return y + h / 2; } } }
     readonly Func<byte[], int, int, Windows.Media.Ocr.OcrResult> ocr;
     public RefineryReader(Func<byte[], int, int, Windows.Media.Ocr.OcrResult> ocr) { this.ocr = ocr; }
@@ -2071,7 +2071,7 @@ sealed class RefineryReader
             if (!any || L.orders.Count >= 6) continue;
             var o = Both(Card(bmp, time, head, 1900f), Card(bmp, time, head, 2500f)) ?? Both(Card(bmp, time, head, 1500f), Card(bmp, time, head, 3100f)); if (o != null) L.orders.Add(o); else unread++;
         }
-        L.why = times + " x TIME REMAINING, " + heads + " x PROCESSING" + (unread > 0 ? ", " + unread + " found but its time not read" : "");
+        L.unread = unread; L.why = times + " x TIME REMAINING, " + heads + " x PROCESSING" + (unread > 0 ? ", " + unread + " found but its time not read" : "");
     }
     // where things are on a card: across from TIME REMAINING's left edge and down from PROCESSING, as shares of its height
     static readonly float[] Cols = { .387f, .481f, .575f, .667f };              // quality, yield, to do, done: the middle of each
@@ -6081,7 +6081,7 @@ class DashForm : Form
         }
         if (l.orders.Count == 0) said += "; no order read (" + l.why + ")";
         if (said != refSaid && refLines < 150) { refSaid = said; refLines++; Log("refinery terminal: " + said); }
-        TellMining("{\"type\":\"refinery\",\"place\":\"" + l.place + "\",\"orders\":[" + j + "]}");
+        TellMining("{\"type\":\"refinery\",\"place\":\"" + l.place + "\",\"unread\":" + l.unread + ",\"orders\":[" + j + "]}");
     }
     // WHAT IT IS (15 Dec): what the rock is made of, and what's in the hold. Letters, digits, dots and "?" only, so no escaping
     string listSaid = "", holdSaid = ""; int listLines;
