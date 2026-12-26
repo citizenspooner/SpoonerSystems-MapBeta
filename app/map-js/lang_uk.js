@@ -983,6 +983,71 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|ТИ У СПИСКУ ТЕС�
 YOU'RE ON THE MAP TESTER LIST|ТИ У СПИСКУ ТЕСТЕРІВ КАРТИ
 NO BETA IS OUT YET|БЕТИ ЩЕ НЕМАЄ
 GET THE BETA|ОТРИМАТИ БЕТУ
+WHAT HAPPENED?|ЩО СТАЛОСЯ?
+WHERE WAS IT?|ДЕ ЦЕ БУЛО?
+PULLED OUT OF QUANTUM|ВИТЯГНУЛИ З КВАНТА
+ATTACKING PILOTS|НАПАДАЮТЬ НА ПІЛОТІВ
+PLAYERS FIGHTING|ГРАВЦІ БʼЮТЬСЯ
+CAMPING|ЗАСІДКА
+WAITING FOR PEOPLE|ЧЕКАЮТЬ НА ЛЮДЕЙ
+ANY OTHER DANGER|БУДЬ-ЯКА ІНША НЕБЕЗПЕКА
+RIGHT HERE|САМЕ ТУТ
+SOMEWHERE ELSE|В ІНШОМУ МІСЦІ
+PICK ON THE MAP|ВИБРАТИ НА КАРТІ
+REPORT IT|ПОВІДОМИТИ
+REPORTED. THANK YOU|НАДІСЛАНО. ДЯКУЄМО
+NOT SHARED|НЕ НАДІСЛАНО
+BACK|НАЗАД
+GO BACK|НАЗАД
+FROM|ВІД
+TO|ДО
+PLACE|МІСЦЕ
+{} STILL THERE?|{}: ЩЕ ТАМ?
+{} REPORTED AHEAD|{} ПОПЕРЕДУ
+{} REPORTED NEAR YOU|{} ПОРУЧ ІЗ ТОБОЮ
+SHOW ME|ПОКАЗАТИ
+YOU'RE DOWN. REPORT WHAT HAPPENED?|ТЕБЕ ПОРАНЕНО. ПОВІДОМИТИ, ЩО СТАЛОСЯ?
+{}: TAP THE FIRST PLACE ON THE MAP|{}: ТОРКНИСЯ ПЕРШОГО МІСЦЯ НА КАРТІ
+{}: TAP THE SECOND PLACE ON THE MAP|{}: ТОРКНИСЯ ДРУГОГО МІСЦЯ НА КАРТІ
+{}: TAP THE PLACE ON THE MAP|{}: ТОРКНИСЯ МІСЦЯ НА КАРТІ
+OPEN REPORTS|АКТИВНІ ПОВІДОМЛЕННЯ
+EARLIER|РАНІШЕ
+YOUR RANK|ТВІЙ РАНГ
+NEW|НОВИЙ
+TRUSTED|НАДІЙНИЙ
+SCOUT|РОЗВІДНИК
+GONE|ВЖЕ НЕМАЄ
+IT'S OVER NOW|ВЖЕ СКІНЧИЛОСЯ
+THANKS. IT STAYS UP FOR ANOTHER HOUR|ДЯКУЄМО. ЗАЛИШИТЬСЯ ЩЕ НА ГОДИНУ
+THANKS. IT RUNS OUT SOONER NOW|ДЯКУЄМО. ТЕПЕР ЗНИКНЕ РАНІШЕ
+DANGER REPORTS|ПОВІДОМЛЕННЯ ПРО НЕБЕЗПЕКУ
+WARNS YOU, AND ASKS IF IT'S STILL THERE ONCE YOU'RE THROUGH|ПОПЕРЕДЖАЄ Й ПИТАЄ, ЧИ ЩЕ ТАМ, КОЛИ ПРОЛЕТИШ
+HOW DID THEY DO?|ЯК УСЕ ПРОЙШЛО?
+GOOD|ДОБРЕ
+NOT GOOD|НЕ ДУЖЕ
+THEY NEVER CAME|ТАК І НЕ ПРИБУВ
+THANK YOU|ДЯКУЄМО
+SAVED ME|ВРЯТУВАВ МЕНЕ
+FAST|ШВИДКО
+FRIENDLY|ДРУЖНІЙ
+{} SAYS THANK YOU|{} ДЯКУЄ
+{#} PILOTS HELPED|ДОПОМІГ ПІЛОТАМ: {#}
+TRUSTED REPORTER|НАДІЙНИЙ ІНФОРМАТОР
+MEDIC|МЕДИК
+TRUSTED MEDIC|НАДІЙНИЙ МЕДИК
+TOP MEDIC|НАЙКРАЩИЙ МЕДИК
+WINGMAN|ВЕДЕНИЙ
+TRUSTED WINGMAN|НАДІЙНИЙ ВЕДЕНИЙ
+TOP WINGMAN|НАЙКРАЩИЙ ВЕДЕНИЙ
+MINING CREW|ШАХТАР
+TRUSTED MINING CREW|НАДІЙНИЙ ШАХТАР
+TOP MINING CREW|НАЙКРАЩИЙ ШАХТАР
+REFUELLER|ЗАПРАВНИК
+TRUSTED REFUELLER|НАДІЙНИЙ ЗАПРАВНИК
+TOP REFUELLER|НАЙКРАЩИЙ ЗАПРАВНИК
+GET BEACONS|ОТРИМУВАТИ МАЯКИ
+ACTION HERO|ГЕРОЙ БОЙОВИКА
+ROBOT|РОБОТ
 USES A LITTLE MORE BATTERY|ВИТРАЧАЄ ТРОХИ БІЛЬШЕ ЗАРЯДУ
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКИ ПАНЕЛЬ ВІДКРИТА НА ЦЬОМУ ПРИСТРОЇ
 KEEP SCREEN ON|НЕ ГАСИТИ ЕКРАН

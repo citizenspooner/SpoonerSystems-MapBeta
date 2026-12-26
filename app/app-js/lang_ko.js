@@ -983,6 +983,71 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|테스터 명단에 있습�
 YOU'RE ON THE MAP TESTER LIST|지도 테스터 명단에 있습니다
 NO BETA IS OUT YET|아직 나온 베타가 없습니다
 GET THE BETA|베타 받기
+WHAT HAPPENED?|무슨 일이 있었나요?
+WHERE WAS IT?|어디였나요?
+PULLED OUT OF QUANTUM|퀀텀에서 끌려 나옴
+ATTACKING PILOTS|조종사를 공격 중
+PLAYERS FIGHTING|플레이어 간 전투
+CAMPING|매복
+WAITING FOR PEOPLE|사람을 기다리는 중
+ANY OTHER DANGER|그 밖의 위험
+RIGHT HERE|바로 여기
+SOMEWHERE ELSE|다른 곳
+PICK ON THE MAP|지도에서 선택
+REPORT IT|신고하기
+REPORTED. THANK YOU|신고했습니다. 감사합니다
+NOT SHARED|공유되지 않음
+BACK|뒤로
+GO BACK|돌아가기
+FROM|출발
+TO|도착
+PLACE|장소
+{} STILL THERE?|{} 아직 있나요?
+{} REPORTED AHEAD|전방에 {} 신고됨
+{} REPORTED NEAR YOU|근처에 {} 신고됨
+SHOW ME|보기
+YOU'RE DOWN. REPORT WHAT HAPPENED?|쓰러졌습니다. 무슨 일인지 신고할까요?
+{}: TAP THE FIRST PLACE ON THE MAP|{}: 지도에서 첫 번째 장소를 누르세요
+{}: TAP THE SECOND PLACE ON THE MAP|{}: 지도에서 두 번째 장소를 누르세요
+{}: TAP THE PLACE ON THE MAP|{}: 지도에서 장소를 누르세요
+OPEN REPORTS|열린 신고
+EARLIER|이전
+YOUR RANK|내 등급
+NEW|신규
+TRUSTED|신뢰됨
+SCOUT|정찰병
+GONE|사라짐
+IT'S OVER NOW|이제 끝났어요
+THANKS. IT STAYS UP FOR ANOTHER HOUR|감사합니다. 한 시간 더 표시됩니다
+THANKS. IT RUNS OUT SOONER NOW|감사합니다. 더 빨리 사라집니다
+DANGER REPORTS|위험 신고
+WARNS YOU, AND ASKS IF IT'S STILL THERE ONCE YOU'RE THROUGH|경고하고, 통과한 뒤 아직 있는지 묻습니다
+HOW DID THEY DO?|도움은 어땠나요?
+GOOD|좋았어요
+NOT GOOD|별로였어요
+THEY NEVER CAME|오지 않았어요
+THANK YOU|감사합니다
+SAVED ME|나를 구해줌
+FAST|빠름
+FRIENDLY|친절함
+{} SAYS THANK YOU|{} 님이 감사 인사를 보냈습니다
+{#} PILOTS HELPED|조종사 {#}명 지원
+TRUSTED REPORTER|신뢰받는 신고자
+MEDIC|의무병
+TRUSTED MEDIC|신뢰받는 의무병
+TOP MEDIC|최고의 의무병
+WINGMAN|윙맨
+TRUSTED WINGMAN|신뢰받는 윙맨
+TOP WINGMAN|최고의 윙맨
+MINING CREW|채굴 대원
+TRUSTED MINING CREW|신뢰받는 채굴 대원
+TOP MINING CREW|최고의 채굴 대원
+REFUELLER|급유병
+TRUSTED REFUELLER|신뢰받는 급유병
+TOP REFUELLER|최고의 급유병
+GET BEACONS|비콘 받기
+ACTION HERO|액션 히어로
+ROBOT|로봇
 USES A LITTLE MORE BATTERY|배터리를 조금 더 씁니다
 WHILE THE DASH IS OPEN ON THIS DEVICE|이 기기에서 대시가 열려 있는 동안
 KEEP SCREEN ON|화면 켜 두기

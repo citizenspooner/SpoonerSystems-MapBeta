@@ -983,6 +983,71 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|ТЫ В СПИСКЕ ТЕС�
 YOU'RE ON THE MAP TESTER LIST|ТЫ В СПИСКЕ ТЕСТЕРОВ КАРТЫ
 NO BETA IS OUT YET|БЕТЫ ПОКА НЕТ
 GET THE BETA|СКАЧАТЬ БЕТУ
+WHAT HAPPENED?|ЧТО СЛУЧИЛОСЬ?
+WHERE WAS IT?|ГДЕ ЭТО БЫЛО?
+PULLED OUT OF QUANTUM|ВЫДЕРНУЛИ ИЗ КВАНТА
+ATTACKING PILOTS|НАПАДАЮТ НА ПИЛОТОВ
+PLAYERS FIGHTING|ИГРОКИ СРАЖАЮТСЯ
+CAMPING|ЗАСАДА
+WAITING FOR PEOPLE|ЖДУТ ЛЮДЕЙ
+ANY OTHER DANGER|ЛЮБАЯ ДРУГАЯ ОПАСНОСТЬ
+RIGHT HERE|ПРЯМО ЗДЕСЬ
+SOMEWHERE ELSE|В ДРУГОМ МЕСТЕ
+PICK ON THE MAP|ВЫБРАТЬ НА КАРТЕ
+REPORT IT|СООБЩИТЬ
+REPORTED. THANK YOU|ОТПРАВЛЕНО. СПАСИБО
+NOT SHARED|НЕ ОТПРАВЛЕНО
+BACK|НАЗАД
+GO BACK|НАЗАД
+FROM|ОТ
+TO|ДО
+PLACE|МЕСТО
+{} STILL THERE?|{}: ЕЩЁ ТАМ?
+{} REPORTED AHEAD|{} ВПЕРЕДИ
+{} REPORTED NEAR YOU|{} РЯДОМ С ТОБОЙ
+SHOW ME|ПОКАЗАТЬ
+YOU'RE DOWN. REPORT WHAT HAPPENED?|ТЫ РАНЕН. СООБЩИТЬ, ЧТО СЛУЧИЛОСЬ?
+{}: TAP THE FIRST PLACE ON THE MAP|{}: НАЖМИ ПЕРВОЕ МЕСТО НА КАРТЕ
+{}: TAP THE SECOND PLACE ON THE MAP|{}: НАЖМИ ВТОРОЕ МЕСТО НА КАРТЕ
+{}: TAP THE PLACE ON THE MAP|{}: НАЖМИ МЕСТО НА КАРТЕ
+OPEN REPORTS|АКТИВНЫЕ СООБЩЕНИЯ
+EARLIER|РАНЕЕ
+YOUR RANK|ТВОЙ РАНГ
+NEW|НОВЫЙ
+TRUSTED|НАДЁЖНЫЙ
+SCOUT|РАЗВЕДЧИК
+GONE|НЕТ БОЛЬШЕ
+IT'S OVER NOW|УЖЕ ЗАКОНЧИЛОСЬ
+THANKS. IT STAYS UP FOR ANOTHER HOUR|СПАСИБО. ОСТАНЕТСЯ ЕЩЁ НА ЧАС
+THANKS. IT RUNS OUT SOONER NOW|СПАСИБО. ТЕПЕРЬ ИСЧЕЗНЕТ РАНЬШЕ
+DANGER REPORTS|СООБЩЕНИЯ ОБ ОПАСНОСТИ
+WARNS YOU, AND ASKS IF IT'S STILL THERE ONCE YOU'RE THROUGH|ПРЕДУПРЕЖДАЕТ И СПРАШИВАЕТ, ТАМ ЛИ ЕЩЁ, КОГДА ПРОЛЕТИШЬ
+HOW DID THEY DO?|КАК ВСЁ ПРОШЛО?
+GOOD|ХОРОШО
+NOT GOOD|ПЛОХО
+THEY NEVER CAME|ТАК И НЕ ПРИБЫЛ
+THANK YOU|СПАСИБО
+SAVED ME|СПАС МЕНЯ
+FAST|БЫСТРО
+FRIENDLY|ДРУЖЕЛЮБНО
+{} SAYS THANK YOU|{} БЛАГОДАРИТ
+{#} PILOTS HELPED|ПОМОГ ПИЛОТАМ: {#}
+TRUSTED REPORTER|НАДЁЖНЫЙ ИНФОРМАТОР
+MEDIC|МЕДИК
+TRUSTED MEDIC|НАДЁЖНЫЙ МЕДИК
+TOP MEDIC|ЛУЧШИЙ МЕДИК
+WINGMAN|ВЕДОМЫЙ
+TRUSTED WINGMAN|НАДЁЖНЫЙ ВЕДОМЫЙ
+TOP WINGMAN|ЛУЧШИЙ ВЕДОМЫЙ
+MINING CREW|ШАХТЁР
+TRUSTED MINING CREW|НАДЁЖНЫЙ ШАХТЁР
+TOP MINING CREW|ЛУЧШИЙ ШАХТЁР
+REFUELLER|ЗАПРАВЩИК
+TRUSTED REFUELLER|НАДЁЖНЫЙ ЗАПРАВЩИК
+TOP REFUELLER|ЛУЧШИЙ ЗАПРАВЩИК
+GET BEACONS|ПОЛУЧАТЬ МАЯКИ
+ACTION HERO|ГЕРОЙ БОЕВИКА
+ROBOT|РОБОТ
 USES A LITTLE MORE BATTERY|РАСХОДУЕТ ЧУТЬ БОЛЬШЕ ЗАРЯДА
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКА ПАНЕЛЬ ОТКРЫТА НА ЭТОМ УСТРОЙСТВЕ
 KEEP SCREEN ON|НЕ ГАСИТЬ ЭКРАН

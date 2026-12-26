@@ -983,6 +983,71 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|テスターリストに登�
 YOU'RE ON THE MAP TESTER LIST|マップのテスターリストに登録されています
 NO BETA IS OUT YET|ベータ版はまだありません
 GET THE BETA|ベータ版を入手
+WHAT HAPPENED?|何がありましたか？
+WHERE WAS IT?|場所はどこですか？
+PULLED OUT OF QUANTUM|クォンタムから引き出された
+ATTACKING PILOTS|パイロットを攻撃中
+PLAYERS FIGHTING|プレイヤー同士の戦闘
+CAMPING|待ち伏せ
+WAITING FOR PEOPLE|人を待っている
+ANY OTHER DANGER|その他の危険
+RIGHT HERE|ここ
+SOMEWHERE ELSE|別の場所
+PICK ON THE MAP|マップで選ぶ
+REPORT IT|報告する
+REPORTED. THANK YOU|報告しました。ありがとう
+NOT SHARED|共有されていません
+BACK|戻る
+GO BACK|戻る
+FROM|出発
+TO|到着
+PLACE|場所
+{} STILL THERE?|{}はまだいますか？
+{} REPORTED AHEAD|前方に{}の報告
+{} REPORTED NEAR YOU|近くに{}の報告
+SHOW ME|表示する
+YOU'RE DOWN. REPORT WHAT HAPPENED?|ダウンしました。何があったか報告しますか？
+{}: TAP THE FIRST PLACE ON THE MAP|{}：マップで最初の場所をタップ
+{}: TAP THE SECOND PLACE ON THE MAP|{}：マップで2つ目の場所をタップ
+{}: TAP THE PLACE ON THE MAP|{}：マップで場所をタップ
+OPEN REPORTS|現在の報告
+EARLIER|以前
+YOUR RANK|あなたのランク
+NEW|新規
+TRUSTED|信頼済み
+SCOUT|スカウト
+GONE|もういない
+IT'S OVER NOW|終わりました
+THANKS. IT STAYS UP FOR ANOTHER HOUR|ありがとう。あと1時間表示されます
+THANKS. IT RUNS OUT SOONER NOW|ありがとう。早めに消えます
+DANGER REPORTS|危険の報告
+WARNS YOU, AND ASKS IF IT'S STILL THERE ONCE YOU'RE THROUGH|警告し、通過後にまだいるか尋ねます
+HOW DID THEY DO?|助けはどうでしたか？
+GOOD|良かった
+NOT GOOD|良くなかった
+THEY NEVER CAME|来なかった
+THANK YOU|ありがとう
+SAVED ME|助けてくれた
+FAST|速い
+FRIENDLY|親切
+{} SAYS THANK YOU|{}からありがとう
+{#} PILOTS HELPED|{#}人を支援
+TRUSTED REPORTER|信頼できる報告者
+MEDIC|メディック
+TRUSTED MEDIC|信頼できるメディック
+TOP MEDIC|トップメディック
+WINGMAN|僚機
+TRUSTED WINGMAN|信頼できる僚機
+TOP WINGMAN|トップ僚機
+MINING CREW|採掘クルー
+TRUSTED MINING CREW|信頼できる採掘クルー
+TOP MINING CREW|トップ採掘クルー
+REFUELLER|給油係
+TRUSTED REFUELLER|信頼できる給油係
+TOP REFUELLER|トップ給油係
+GET BEACONS|ビーコンを受け取る
+ACTION HERO|アクションヒーロー
+ROBOT|ロボット
 USES A LITTLE MORE BATTERY|電池の減りが少し早くなります
 WHILE THE DASH IS OPEN ON THIS DEVICE|この端末でダッシュを開いている間
 KEEP SCREEN ON|画面をつけたままにする
