@@ -983,6 +983,12 @@ YOU'RE ON THE TESTER LIST. YOU CAN GO BACK ANY TIME|ТЫ В СПИСКЕ ТЕС�
 YOU'RE ON THE MAP TESTER LIST|ТЫ В СПИСКЕ ТЕСТЕРОВ КАРТЫ
 NO BETA IS OUT YET|БЕТЫ ПОКА НЕТ
 GET THE BETA|СКАЧАТЬ БЕТУ
+USES A LITTLE MORE BATTERY|РАСХОДУЕТ ЧУТЬ БОЛЬШЕ ЗАРЯДА
+WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКА ПАНЕЛЬ ОТКРЫТА НА ЭТОМ УСТРОЙСТВЕ
+KEEP SCREEN ON|НЕ ГАСИТЬ ЭКРАН
+PRESS SHARE, THEN ADD TO HOME SCREEN, AND OPEN IT FROM ITS ICON|НАЖМИ ПОДЕЛИТЬСЯ, ЗАТЕМ НА ЭКРАН ДОМОЙ, И ОТКРОЙ ПО ЗНАЧКУ
+HIDES THE BROWSER'S ADDRESS BAR ON THIS DEVICE|СКРЫВАЕТ АДРЕСНУЮ СТРОКУ БРАУЗЕРА НА ЭТОМ УСТРОЙСТВЕ
+FULL SCREEN|ПОЛНЫЙ ЭКРАН
 YOU CAN GO BACK ANY TIME|ВЕРНУТЬСЯ МОЖНО В ЛЮБОЙ МОМЕНТ
 YOU'RE ON THE BETA|ТЫ В БЕТЕ
 BACK TO NORMAL|ВЕРНУТЬ ОБЫЧНУЮ
