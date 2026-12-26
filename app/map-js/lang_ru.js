@@ -1048,6 +1048,27 @@ TOP REFUELLER|ЛУЧШИЙ ЗАПРАВЩИК
 GET BEACONS|ПОЛУЧАТЬ МАЯКИ
 ACTION HERO|ГЕРОЙ БОЕВИКА
 ROBOT|РОБОТ
+WHAT NUMBER DO YOU SEE?|КАКОЕ ЧИСЛО ТЫ ВИДИШЬ?
+THE SCANNER CAN'T READ THIS ONE. TYPE IT, AND IT LEARNS HOW NUMBERS LOOK ON YOUR SCREEN.|СКАНЕР НЕ МОЖЕТ ЭТО ПРОЧИТАТЬ. ВВЕДИ ЧИСЛО, И ОН ЗАПОМНИТ, КАК ЦИФРЫ ВЫГЛЯДЯТ НА ТВОЁМ ЭКРАНЕ.
+STAYS ON THIS PC|ОСТАЁТСЯ НА ЭТОМ ПК
+NO ROCK HAS THAT NUMBER. PRESS AGAIN IF YOU'RE SURE|НИ У ОДНОЙ ПОРОДЫ НЕТ ТАКОГО ЧИСЛА. НАЖМИ ЕЩЁ РАЗ, ЕСЛИ УВЕРЕН
+SKIP|ПРОПУСТИТЬ
+DON'T ASK AGAIN|БОЛЬШЕ НЕ СПРАШИВАТЬ
+GOT IT, THANKS|ПОНЯЛ, СПАСИБО
+IT KNOWS THESE DIGITS ON YOUR SCREEN NOW|ТЕПЕРЬ ОН ЗНАЕТ ЭТИ ЦИФРЫ НА ТВОЁМ ЭКРАНЕ
+THANKS|СПАСИБО
+THAT PICTURE WAS TOO BLURRY TO LEARN FROM. IT WILL ASK AGAIN ANOTHER TIME|СНИМОК СЛИШКОМ РАЗМЫТ ДЛЯ ОБУЧЕНИЯ. СПРОСИТ СНОВА В ДРУГОЙ РАЗ
+ASK ABOUT NUMBERS IT CAN'T READ|СПРАШИВАТЬ О ЧИСЛАХ, КОТОРЫЕ НЕ УДАЁТСЯ ПРОЧИТАТЬ
+LEARNED FROM YOUR ANSWERS|УЗНАЛ ИЗ ТВОИХ ОТВЕТОВ
+PRESS AGAIN TO FORGET|НАЖМИ ЕЩЁ РАЗ, ЧТОБЫ ЗАБЫТЬ
+OK. SWITCH IT BACK ON IN SETTINGS › GAME OVERLAY|ОК. ВКЛЮЧИТЬ СНОВА: НАСТРОЙКИ › GAME OVERLAY
+THE SCANNER FORGOT WHAT IT LEARNED|СКАНЕР ЗАБЫЛ ВСЁ, ЧТО УЗНАЛ
+THE SMALL PICTURE IS THE MIDDLE OF YOUR SCREEN AT FULL SIZE. PRESS ✕ TO LEAVE IT OUT|МАЛЕНЬКИЙ СНИМОК - СЕРЕДИНА ЭКРАНА В ПОЛНОМ РАЗМЕРЕ. ✕ УБЕРЁТ ЕГО
+SHARE TO HELP EVERYONE|ДЕЛИТЬСЯ, ЧТОБЫ ПОМОЧЬ ВСЕМ
+THIS PICTURE AND YOUR NUMBER GO TO SPOONER SYSTEMS. NOT YOUR NAME|ЭТОТ СНИМОК И ТВОЁ ЧИСЛО ОТПРАВЯТСЯ В SPOONER SYSTEMS. ТВОЁ ИМЯ - НЕТ
+SHARED TO HELP EVERYONE|ОТПРАВЛЕНО, ЧТОБЫ ПОМОЧЬ ВСЕМ
+SENDS THE SMALL PICTURE AND YOUR NUMBER, SO THE SCANNER GETS BETTER FOR ALL. NOT YOUR NAME. IT CAN'T BE TAKEN BACK|ОТПРАВЛЯЕТ МАЛЕНЬКИЙ СНИМОК И ТВОЁ ЧИСЛО, ЧТОБЫ СКАНЕР СТАЛ ЛУЧШЕ ДЛЯ ВСЕХ. ИМЯ НЕ ОТПРАВЛЯЕТСЯ. ОТОЗВАТЬ НЕЛЬЗЯ
+PICTURES OF SCAN NUMBERS ONLY GO IF YOU SWITCH ON SHARE TO HELP EVERYONE.|СНИМКИ ЧИСЕЛ СКАНА ОТПРАВЛЯЮТСЯ, ТОЛЬКО ЕСЛИ ВКЛЮЧИТЬ «ДЕЛИТЬСЯ, ЧТОБЫ ПОМОЧЬ ВСЕМ».
 USES A LITTLE MORE BATTERY|РАСХОДУЕТ ЧУТЬ БОЛЬШЕ ЗАРЯДА
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКА ПАНЕЛЬ ОТКРЫТА НА ЭТОМ УСТРОЙСТВЕ
 KEEP SCREEN ON|НЕ ГАСИТЬ ЭКРАН

@@ -786,7 +786,34 @@ sealed class MiningScanner
     static readonly System.Text.RegularExpressions.Regex Num =
         new System.Text.RegularExpressions.Regex(@"(?<![\d.,])(\d{1,3})[.,] ?(\d{3})(?![\d.,])");
 
-    public sealed class Hit { public int value; public Rectangle box; public int pin; }
+    public sealed class Hit { public int value; public Rectangle box; public int pin; public bool loose; }
+
+    // the numbers rocks can have: each signature times the rocks in a cluster, from the page's own list ("3170x12,...").
+    // Of 33 reports nearly all read nothing rather than something wrong, and nine threw away a real one whose comma was lost (9500, 3200).
+    // So a listed number counts without its comma, still only beside the pin; and one that isn't listed (two ores side by side give those)
+    // is shown only once it has been read the same at several sizes. The list never changes what was read.
+    volatile HashSet<int> known; string knownFrom = "";
+    public int KnownCount { get { var k = known; return k == null ? 0 : k.Count; } }
+    public void SetKnown(string t)
+    {
+        if (t == null || t == knownFrom || t.Length > 2000) return; knownFrom = t; var k = new HashSet<int>();
+        foreach (System.Text.RegularExpressions.Match m in System.Text.RegularExpressions.Regex.Matches(t, @"(\d{3,5})x(\d{1,2})")) { int a = int.Parse(m.Groups[1].Value), n = int.Parse(m.Groups[2].Value); for (int i = 1; i <= n; i++) if (a * i >= 1000 && a * i < 1000000) k.Add(a * i); }
+        known = k.Count > 20 ? k : null;
+    }
+    bool Listed(int v) { var k = known; return k == null || k.Contains(v); }
+    static readonly System.Text.RegularExpressions.Regex Loose = new System.Text.RegularExpressions.Regex(@"(?<![\d.,])(\d{1,3})[., ]{0,2}(\d{3})(?!\d)");
+    // the readings since the last number went: is this one sure? Listed: twice running, as ever (three times without its comma). Not listed:
+    // five of the last seven, and nothing listed among them twice
+    readonly List<int> heard = new List<int>();
+    public bool Sure(Hit h, int running)
+    {
+        heard.Add(h.value); if (heard.Count > 7) heard.RemoveAt(0);
+        if (known == null) return running >= 2;
+        if (Listed(h.value)) { if (h.loose) return running >= 3; if (running >= 2) return true; int c = 0; for (int i = Math.Max(0, heard.Count - 4); i < heard.Count; i++) if (heard[i] == h.value) c++; return c >= 2 && heard.Exists(x => !Listed(x)); }
+        int same = 0; foreach (int x in heard) { if (x == h.value) same++; else if (Listed(x) && heard.FindAll(y => y == x).Count >= 2) return false; }
+        return same >= 5;
+    }
+    public void Forget() { heard.Clear(); }
 
     public MiningScanner(Action<string> log) { this.log = log; }
 
@@ -854,7 +881,7 @@ sealed class MiningScanner
         {
             Why = !Enabled ? "off" : !Wanted ? "not scanning" : "the game isn't in front";
             Said(Why, Rectangle.Empty);
-            if (!box.IsEmpty) { box = Rectangle.Empty; candCount = 0; if (Lost != null) Lost(); }
+            if (!box.IsEmpty) { box = Rectangle.Empty; candCount = 0; heard.Clear(); if (Lost != null) Lost(); }
             NoRock(); if (!Enabled || !Wanted) Gone(Why);
             Thread.Sleep(400); return;
         }
@@ -877,7 +904,7 @@ sealed class MiningScanner
         }
         int t0 = Environment.TickCount;
         Hit h = null;
-        if (!box.IsEmpty) { h = Look(Around(box, scr), 3f); Looks++; spellLooks++; }
+        if (!box.IsEmpty) { h = Look(Around(box, scr), candCount > 0 && !Listed(candidate) ? new[] { 3f, 2.4f, 3.6f, 2.7f }[candCount % 4] : 3f); Looks++; spellLooks++; }   // not a listed number: at other sizes too
         // the middle first: the scan number sits just
         // above the crosshair on the rock you're aiming at (every scan seen so far: 50% across, 39% down), so that part - a
         // quarter of the screen, read in about a third of the time - every 0.6 s (0.9 s once nothing has been seen for a
@@ -886,7 +913,7 @@ sealed class MiningScanner
         if (h == null && Environment.TickCount - lastMid > (idle > 30 ? 900 : 600))
         {
             lastMid = Environment.TickCount; Mids++; spellMids++;
-            h = Look(Middle(scr), sc);
+            ScreenTall = scr.Height; ScreenWide = scr.Width; Unread = null; h = Look(Middle(scr), sc); Wonder(h);
         }
         if (h == null && Environment.TickCount - lastFull > (idle > 30 ? 6000 : 3000))
         {
@@ -898,15 +925,16 @@ sealed class MiningScanner
         if (h == null && Miss != "") spellMiss = Miss;
         if (h != null)
         {
+            readAt = Environment.TickCount;
             if (candCount >= 1 && h.value == candidate) spellReads++;
             box = h.box; misses = 0; idle = 0;
             if (h.value == candidate) candCount++; else { candidate = h.value; candCount = 1; }
-            if (candCount >= 2 && Found != null) Found(h.value, h.box);
-            Thread.Sleep(candCount >= 2 ? 300 : 60);   // read once: the second read, to be sure, straight after (was 300 ms)
+            bool sure = Sure(h, candCount); if (sure && Found != null) Found(h.value, h.box);
+            Thread.Sleep(sure ? 300 : 60);   // read once: the second read, to be sure, straight after (was 300 ms)
         }
         else
         {
-            if (!box.IsEmpty && ++misses >= 4) { box = Rectangle.Empty; candCount = 0; if (Lost != null) Lost(); }
+            if (!box.IsEmpty && ++misses >= 4) { box = Rectangle.Empty; candCount = 0; heard.Clear(); if (Lost != null) Lost(); }
             if (box.IsEmpty) idle++;
             Thread.Sleep(200);
         }
@@ -1095,8 +1123,9 @@ sealed class MiningScanner
     // the game's screen as it is now, the dash's own windows over it blacked out like every scanner read, at most
     // 1920 wide, as a JPEG. what: "front" (the game was the window in front), "behind" (another window may cover it),
     // or why there's no picture. Asked for only by a tap, and the page shows it before anything is sent.
-    public static byte[] Shot(out string what, out int w, out int h)
+    public static byte[] Shot(out string what, out int w, out int h, out byte[] mid)
     {
+        mid = null;
         w = h = 0; what = "";
         IntPtr wnd = IntPtr.Zero, fg = Native.GetForegroundWindow();
         if (fg != IntPtr.Zero)
@@ -1119,6 +1148,16 @@ sealed class MiningScanner
                 g.CopyFromScreen(scr.Left, scr.Top, 0, 0, scr.Size, CopyPixelOperation.SourceCopy);
                 foreach (var o in mine) g.FillRectangle(Brushes.Black, o.Left - scr.Left, o.Top - scr.Top, o.Width, o.Height);
             }
+            if (scr.Width > 1920) try
+            {
+                int mw = Math.Min((int)(scr.Width * .34f), (int)(scr.Height * .8f)), mh = (int)(scr.Height * .42f);
+                using (var part = bmp.Clone(new Rectangle((scr.Width - mw) / 2, (int)(scr.Height * .14f), mw, mh), bmp.PixelFormat))
+                    foreach (long q in new[] { 90L, 80L, 68L, 50L })
+                    {
+                        System.Drawing.Imaging.ImageCodecInfo jp = null; foreach (var c in System.Drawing.Imaging.ImageCodecInfo.GetImageEncoders()) if (c.MimeType == "image/jpeg") jp = c;
+                        using (var ep = new System.Drawing.Imaging.EncoderParameters(1)) using (var ms = new MemoryStream()) { ep.Param[0] = new System.Drawing.Imaging.EncoderParameter(System.Drawing.Imaging.Encoder.Quality, q); part.Save(ms, jp, ep); if (ms.Length < 980000) { mid = ms.ToArray(); break; } }   // the reports take 1,400,000 letters a picture
+                    }
+            } catch { mid = null; }
             float k = Math.Min(1f, 1920f / scr.Width);
             w = Math.Max(1, (int)(scr.Width * k)); h = Math.Max(1, (int)(scr.Height * k));
             using (var small = new Bitmap(w, h, System.Drawing.Imaging.PixelFormat.Format24bppRgb))
@@ -1216,7 +1255,7 @@ sealed class MiningScanner
             }
         }
         Windows.Media.Ocr.OcrResult res = Ocr(o8, W, H);
-        Hit best = null;
+        Hit best = null; byte[] upLo = null, up3 = null; List<int[]> pins = null; Action shapes = () => { if (pins == null) { up3 = Stands(px, stride, lo, w, h, s, out upLo); pins = Pins(up3, w, h, s, px, stride, lessons, TaughtTall(s)); } };   // only when the plain way isn't enough
         string miss = "", digits = ""; int digitsScore = 0;
         foreach (var line in res.Lines)
         {
@@ -1232,8 +1271,11 @@ sealed class MiningScanner
                 int score = nd + (d.Length > nd ? 2 : 0);   // the most number-like: more digits, a separator
                 if (nd >= 3 && d.Length <= 12 && score > digitsScore) { digits = d.ToString(); digitsScore = score; }
             }
-            foreach (System.Text.RegularExpressions.Match m in Num.Matches(text))
+            var ms = new List<System.Text.RegularExpressions.Match>(); foreach (System.Text.RegularExpressions.Match m in Num.Matches(text)) ms.Add(m); int whole = ms.Count;
+            if (known != null) foreach (System.Text.RegularExpressions.Match m in Loose.Matches(text)) { int v = int.Parse(m.Groups[1].Value + m.Groups[2].Value); if (v >= 1000 && Listed(v) && !ms.Exists(x => x.Index < m.Index + m.Length && m.Index < x.Index + x.Length)) ms.Add(m); }
+            for (int mi = 0; mi < ms.Count; mi++)
             {
+                var m = ms[mi];
                 int v = int.Parse(m.Groups[1].Value + m.Groups[2].Value);
                 if (v < 1000) continue;
                 float l = float.MaxValue, t = float.MaxValue, r = float.MinValue, b = float.MinValue;
@@ -1250,14 +1292,346 @@ sealed class MiningScanner
                 if (pin >= 6 && Before(lo, w, h, local)) { miss = m.Value + " with more just left of it"; continue; }
                 if (pin < 6 && miss == "") miss = m.Value + " with no pin beside it (" + pin + " pin px; looking for orange" + (PinHue >= 0 ? " or hue " + PinHue : "") + "; most colourful there " + Orangest(px, stride, w, h, local) + ")";
                 if (pin < 6 || (best != null && best.pin >= pin)) continue;
-                best = new Hit { value = v, pin = pin, box = new Rectangle(local.X + origin.X, local.Y + origin.Y, local.Width, local.Height) };
+                if (mi >= whole) shapes();
+                if (mi >= whole && !pins.Exists(p => p[2] < local.Left + local.Height / 3 && local.Left - p[2] < local.Height * 1.3f && p[1] < local.Bottom && p[1] + p[3] > local.Top && p[3] < local.Height * 2.6f)) continue;   // without its comma: only beside a pin of the right shape (a rock's own label said RS 3600)
+                best = new Hit { value = v, pin = pin, loose = mi >= whole, box = new Rectangle(local.X + origin.X, local.Y + origin.Y, local.Width, local.Height) };
             }
         }
         // read by the OCR: the shapes have the last word if they fit a narrow face well (16,364 read as 6,364)
         { var p = ByPin(px, stride, w, h, origin, lo, s, best == null); if (best == null || (p != null && NarrowFit > .78f && Math.Abs(p.box.Y - best.box.Y) < 2 * p.box.Height)) best = p ?? best; }
+        if (best == null) { shapes(); best = Beside(pins, upLo, up3, w, h, origin); if (best == null && (Unread = Boxed(px, stride, w, h)) != null) Keep(bmp, px, stride, origin); }
         Miss = best != null ? "" : miss != "" ? miss : digits != "" ? "digits " + digits + " (not a scan number)" : "";
         return best;
     }
+
+    // (26 Dec, the testers' own pictures) the pin is a drop on a wide foot in every ship, whatever its colour, and a sky, a planet or a rock of the same
+    // colour hid it. So: what stands out from its own surroundings, that shape, and then only the patch beside it, enlarged.
+    // How much brighter each pixel is than those around it, in the colour where it shows most (and in the darkest one, for white digits)
+    static byte[] Stands(byte[] px, int stride, byte[] lo, int w, int h, float s, out byte[] upLo)
+    {
+        int rad = Math.Max(5, (int)(24f / s)); var best = new byte[w * h]; upLo = new byte[w * h]; var col = new int[4][];
+        for (int c = 0; c < 4; c++) col[c] = new int[w]; var run = new int[4];
+        for (int y = -rad; y < h; y++)
+        {
+            int add = y + rad, sub = y - rad - 1;
+            if (add < h) for (int x = 0, i = add * stride; x < w; x++, i += 4) { col[0][x] += px[i]; col[1][x] += px[i + 1]; col[2][x] += px[i + 2]; col[3][x] += lo[add * w + x]; }
+            if (sub >= 0) for (int x = 0, i = sub * stride; x < w; x++, i += 4) { col[0][x] -= px[i]; col[1][x] -= px[i + 1]; col[2][x] -= px[i + 2]; col[3][x] -= lo[sub * w + x]; }
+            if (y < 0) continue; int rows = Math.Min(h - 1, y + rad) - Math.Max(0, y - rad) + 1;
+            for (int c = 0; c < 4; c++) { run[c] = 0; for (int x = 0; x < rad && x < w; x++) run[c] += col[c][x]; }
+            for (int x = 0, i = y * stride, k = y * w; x < w; x++, i += 4, k++)
+            {
+                int a = x + rad, b = x - rad - 1; for (int c = 0; c < 4; c++) { if (a < w) run[c] += col[c][a]; if (b >= 0) run[c] -= col[c][b]; }
+                int n = rows * (Math.Min(w - 1, a) - Math.Max(0, x - rad) + 1);
+                int d = Math.Max(px[i] - run[0] / n, Math.Max(px[i + 1] - run[1] / n, px[i + 2] - run[2] / n)), e = lo[k] - run[3] / n;
+                best[k] = (byte)(d < 0 ? 0 : d); upLo[k] = (byte)(e < 0 ? 0 : e);
+            }
+        }
+        return best;
+    }
+    // the shapes like the pin: left, top, right, height
+    static List<int[]> Pins(byte[] up, int w, int h, float s, byte[] px, int stride, List<Lesson> taught, float tall)
+    {
+        var found = new List<int[]>(); float want = 37.4f / s; int most = (int)(want * 2.2f);
+        var ways = new List<int> { 24, 48, 49, 72 }; for (int i = 0; i < taught.Count && ways.Count < 7; i++) if (!taught.Exists(q => taught.IndexOf(q) < i && q.Like(taught[i]))) ways.Add(-1 - i);   // and in a colour the player has shown it
+        foreach (int way in ways)
+        {
+            int cut = way & ~1, down = way == 49 ? 2 : 0;                     // the drop and its foot sit a little further apart in some
+            var on = new bool[up.Length]; for (int i = 0; i < up.Length; i++) on[i] = way < 0 ? taught[-1 - way].Colour(px, i / w * stride + i % w * 4) : up[i] > cut; var stack = new Stack<int>(); var part = new List<int>(); int near = s < 1.6f ? 2 : 1;
+            for (int i0 = 0; i0 < on.Length; i0++)
+            {
+                if (!on[i0]) continue; int l = w, r = 0, t = h, b = 0; part.Clear(); stack.Push(i0); on[i0] = false;
+                while (stack.Count > 0)
+                {
+                    int q = stack.Pop(), x = q % w, y = q / w; if (part.Count < 6000) part.Add(q); l = Math.Min(l, x); r = Math.Max(r, x); t = Math.Min(t, y); b = Math.Max(b, y);
+                    for (int dy = -near - 1 - down; dy <= near + 1 + down; dy++) for (int dx = -near - down / 2; dx <= near + down / 2; dx++) { int xx = x + dx, yy = y + dy; if (xx >= 0 && xx < w && yy >= 0 && yy < h && on[yy * w + xx]) { on[yy * w + xx] = false; stack.Push(yy * w + xx); } }
+                }
+                int pw = r - l + 1, ph = b - t + 1, n = part.Count; if (ph < 9 || ph < want * .55f || ph > most || pw < ph * .55f || pw > ph * 1.3f || n < pw * ph * .2f || n > pw * ph * .85f) continue;
+                // the foot is wide, the drop's point just above it narrow, its head wider again: and the same left and right
+                var wide = new int[ph]; int left = 0; var lo1 = new int[ph]; var hi1 = new int[ph]; for (int k = 0; k < ph; k++) { lo1[k] = w; hi1[k] = -1; }
+                foreach (int q in part) { int x = q % w, k = q / w - t; lo1[k] = Math.Min(lo1[k], x); hi1[k] = Math.Max(hi1[k], x); if (2 * x < l + r) left++; }
+                for (int k = 0; k < ph; k++) wide[k] = hi1[k] < 0 ? 0 : hi1[k] - lo1[k] + 1;
+                int foot = 0, head = 0, waist = w, wm = 0; for (int k = 0; k < ph; k++) { if (k >= ph * .7f) foot = Math.Max(foot, wide[k]); else if (k < ph * .5f) head = Math.Max(head, wide[k]); if (k >= ph * .5f && k < ph * .85f && wide[k] < waist) { waist = wide[k]; wm = hi1[k] < 0 ? l + r : lo1[k] + hi1[k]; } }
+                if (foot < pw * .8f || head < pw * .4f || head > foot * 1.05f || waist > head * .75f || waist > pw * .5f || Math.Abs(wm - l - r) > pw * .4f || Math.Abs(left - n / 2) > n * .2f) continue;
+                if (!found.Exists(p => Math.Abs(p[0] - l) < 4 && Math.Abs(p[1] - t) < 4)) found.Add(new[] { l, t, r, ph });
+            }
+        }
+        if (tall > 0) want = tall;
+        found.Sort((p, q) => Math.Abs(Math.Log(p[3] / want)).CompareTo(Math.Abs(Math.Log(q[3] / want)))); return found;
+    }
+    Hit Beside(List<int[]> pins, byte[] upLo, byte[] up3, int w, int h, Point origin)
+    {
+        int tried = 0, kind = -1; Unread = null; seen.Clear();
+        foreach (var p in pins)
+        {
+            int l = p[0], t = p[1], r = p[2], ph = p[3], x0 = r + 2, x1 = Math.Min(w, r + (int)(ph * 4.6f)), y0 = Math.Max(0, t - ph / 10), y1 = Math.Min(h, t + ph + ph / 10), cw = x1 - x0, ch = y1 - y0; if (cw < ph || ch < 8) continue;
+            kind = -1;
+            foreach (var up in new[] { upLo, up3 })
+            {
+                kind++;
+                int top = 0, ink = 0, edge = 0, il = w, ir = 0, it = h, ib = 0; for (int y = y0; y < y1; y++) for (int x = x0; x < x1; x++) top = Math.Max(top, up[y * w + x]); if (top < 30) continue;
+                for (int y = y0; y < y1; y++) for (int x = x0; x < x1; x++) if (up[y * w + x] > top / 2) { ink++; il = Math.Min(il, x); ir = Math.Max(ir, x); it = Math.Min(it, y); ib = Math.Max(ib, y); if (y < t + ph * .1f || y >= y1 - ch * .06f) edge++; }
+                if (ink < ph || ink > cw * ch * .5f || edge > ink * .12f || ir - il < ph * .9f || il - r > ph * 1.2f || ib - it < ph * .35f || ib - it > ph * .95f) continue;           // digits, with the pill clear above and below
+                if (tried++ > 7) return null;
+                int v = Taught(up, w, h, r, t, ph, top, kind); if (v == 0) v = Enlarged(up, w, x0, t, r, t + ph - 1, ph, top, true);
+                if (v == 0 && ir - il > ph * 1.25f && ir - il < ph * 3.9f && il - r < ph * .9f && ib - it > ph * .4f && ib - it < ph * .85f) seen.Add(new Tag { l = l, t = t, r = r, ph = ph, kind = kind, top = top, up = up, w = w, h = h, X = ir });
+                if (v > 0) return new Hit { value = v, pin = ph, loose = true, box = new Rectangle(x0 + origin.X, t + ph / 4 + origin.Y, (int)(ph * 1.6f), ph / 2) };
+            }
+        }
+        return null;
+    }
+
+    // ---- WHAT NUMBER DO YOU SEE? A tag that's plainly there but can't be read, several looks running: the page
+    // shows a picture of it and asks, once. The answer teaches this PC the shapes of those digits, where they sit beside the pin, how big
+    // the pin is and its colour. Kept in data\scanner-learned.txt, never sent. A digit nobody has shown it is never guessed.
+    public sealed class Tag { public int l, t, r, ph, kind, top, w, h, X, Y, R, G, B; public byte[] up; public byte[] Jpg; public int tall; }
+    public sealed class Piece { public int d, wide; public float[] a; }                   // d: 0-9, 10 the comma
+    public sealed class Lesson
+    {
+        public int value, kind, tall, ph, R, G, B; public float off, dig; public List<Piece> pieces = new List<Piece>();
+        public bool Like(Lesson o) { return Math.Abs(R - o.R) < 24 && Math.Abs(G - o.G) < 24 && Math.Abs(B - o.B) < 24; }
+        public bool Colour(byte[] px, int i) { return Math.Abs(px[i] - B) < 42 && Math.Abs(px[i + 1] - G) < 42 && Math.Abs(px[i + 2] - R) < 42; }
+        public string Line()
+        {
+            var c = System.Globalization.CultureInfo.InvariantCulture; var sb = new System.Text.StringBuilder();
+            sb.Append(string.Join("|", new[] { "1", value.ToString(c), kind.ToString(c), tall.ToString(c), ph.ToString(c), R.ToString(c), G.ToString(c), B.ToString(c), off.ToString("0.###", c), dig.ToString("0.###", c) }));
+            foreach (var p in pieces) sb.Append("|" + p.d + ":" + p.wide + ":" + Convert.ToBase64String(Array.ConvertAll(p.a, v => (byte)Math.Max(0, Math.Min(255, v * 255))))); return sb.ToString();
+        }
+        public static Lesson From(string t)
+        {
+            try
+            {
+                var c = System.Globalization.CultureInfo.InvariantCulture; var q = t.Split('|'); if (q.Length < 15 || q[0] != "1") return null;
+                var k = new Lesson { value = int.Parse(q[1], c), kind = int.Parse(q[2], c), tall = int.Parse(q[3], c), ph = int.Parse(q[4], c), R = int.Parse(q[5], c), G = int.Parse(q[6], c), B = int.Parse(q[7], c), off = float.Parse(q[8], c), dig = float.Parse(q[9], c) };
+                for (int i = 10; i < q.Length; i++) { var e = q[i].Split(':'); var p = new Piece { d = int.Parse(e[0], c), wide = int.Parse(e[1], c), a = Array.ConvertAll(Convert.FromBase64String(e[2]), b => b / 255f) }; if (p.d < 0 || p.d > 10 || p.wide < 1 || p.wide > 60 || p.a.Length != p.wide * LH) return null; k.pieces.Add(p); }
+                return k;
+            }
+            catch { return null; }
+        }
+    }
+    const int LH = 24, LD = 18;                      // a strip of digits: 18 cells tall, three spare above and below
+    volatile List<Lesson> lessons = new List<Lesson>(); public string LessonFile = ""; public int ScreenTall, ScreenWide;
+    public Tag Unread; public Action<Tag> Ask; public volatile bool Asks = true;
+    public int LessonCount { get { return lessons.Count; } }
+    public string DigitsKnown { get { string t = ""; var k = lessons; for (int d = 0; d < 10; d++) if (k.Exists(x => x.pieces.Exists(p => p.d == d))) t += d; return t; } }
+    public void LoadLessons(string file)
+    {
+        LessonFile = file; var k = new List<Lesson>();
+        try { if (System.IO.File.Exists(file)) foreach (var t in System.IO.File.ReadAllLines(file)) { if (t == "ask off") Asks = false; var q = Lesson.From(t); if (q != null && k.Count < 30) k.Add(q); } } catch (Exception e) { log("mining scanner: what it learned could not be read (" + e.Message + ")"); }
+        lessons = k; if (k.Count > 0) log("mining scanner: learned from " + k.Count + " answers on this PC, digits " + DigitsKnown);
+    }
+    void SaveLessons()
+    {
+        if (LessonFile == "") return;
+        try { var t = new List<string>(); if (!Asks) t.Add("ask off"); foreach (var k in lessons) t.Add(k.Line()); System.IO.File.WriteAllLines(LessonFile + ".new", t.ToArray()); if (System.IO.File.Exists(LessonFile)) System.IO.File.Delete(LessonFile); System.IO.File.Move(LessonFile + ".new", LessonFile); }
+        catch (Exception e) { log("mining scanner: what it learned could not be saved (" + e.Message + ")"); }
+    }
+    public void SetAsks(bool on) { Asks = on; SaveLessons(); }
+    public void ForgetLessons() { lessons = new List<Lesson>(); SaveLessons(); }
+    float TaughtTall(float s) { var k = lessons; if (ScreenTall <= 0) return 0; float t = 0; int n = 0; foreach (var q in k) if (q.tall == ScreenTall) { t += q.ph; n++; } return n > 0 ? t / n : 0; }
+
+    // the first of them drawn on the game's tinted box: between the digits it's plainly another shade than just above and just below (words on the HUD have none)
+    readonly List<Tag> seen = new List<Tag>();
+    Tag Boxed(byte[] px, int stride, int w, int h)
+    {
+        foreach (var u in seen)
+        {
+            int ph = u.ph, a0 = u.t - (int)(ph * .8f), a1 = u.t - (int)(ph * .35f), b0 = u.t + (int)(ph * 1.35f), b1 = u.t + (int)(ph * 1.8f); if (a0 < 0 || b1 >= h) continue;
+            var sum = new float[3, 3]; var n = new int[3]; var sq = new float[3];
+            for (int y = a0; y <= b1; y++)
+            {
+                int z = y <= a1 ? 0 : y >= b0 ? 2 : y >= u.t + ph / 6 && y < u.t + ph - ph / 6 ? 1 : -1; if (z < 0) continue;
+                for (int x = u.l; x <= u.X; x++) { if (u.up[y * w + x] > (z == 1 ? Math.Max(8, u.top / 5) : 60)) continue; int i = y * stride + x * 4; n[z]++; for (int c = 0; c < 3; c++) { sum[z, c] += px[i + c]; if (c == 1) sq[z] += px[i + 1] * px[i + 1]; } }
+            }
+            if (n[0] < ph || n[1] < ph || n[2] < ph) continue; bool box = false;
+            for (int c = 0; c < 3 && !box; c++) { float d = sum[1, c] / n[1] - sum[0, c] / n[0], e = sum[1, c] / n[1] - sum[2, c] / n[2]; box = d * e > 0 && Math.Min(Math.Abs(d), Math.Abs(e)) > 6; }
+            if (!box || !Pinny(px, stride, w, u)) continue;
+            float g = sum[1, 1] / n[1]; if ( Math.Sqrt(Math.Max(0, sq[1] / n[1] - g * g)) < 22) return u;
+        }
+        return null;
+    }
+    // a pin and not a letter: a stronger colour than the digits beside it, or a hole in its drop
+    static bool Pinny(byte[] px, int stride, int w, Tag u)
+    {
+        var sat = new float[2]; var n = new int[2]; int pt = 0;
+        for (int y = u.t; y < u.t + u.ph; y++) for (int x = u.l; x <= u.r; x++) pt = Math.Max(pt, u.up[y * w + x]);
+        for (int y = u.t; y < u.t + u.ph; y++) for (int x = u.l; x <= u.X; x++)
+        {
+            int z = x <= u.r ? 0 : 1; if (u.up[y * w + x] < (z == 0 ? pt : u.top) * .7f) continue; int i = y * stride + x * 4;
+            sat[z] += Math.Max(px[i], Math.Max(px[i + 1], px[i + 2])) - Math.Min(px[i], Math.Min(px[i + 1], px[i + 2])); n[z]++;
+        }
+        if (n[0] < 6 || n[1] < 6) return false; if (sat[0] / n[0] - sat[1] / n[1] > 22) return true; if (u.ph < 13) return false;
+        int cx = (u.l + u.r) / 2, cy = u.t + (int)(u.ph * .3f), half = (u.r - u.l + 1) / 2, a = 0, b = 0, c = u.up[cy * w + cx], f = 0;
+        for (int d = 1; d <= half; d++) { a = Math.Max(a, u.up[cy * w + cx - d]); b = Math.Max(b, u.up[cy * w + Math.Min(w - 1, cx + d)]); }
+        for (int y = u.t + (int)(u.ph * .78f); y < u.t + u.ph; y++) { int k = 0; for (int x = u.l; x <= u.r; x++) if (u.up[y * w + x] > pt * .5f) k++; f = Math.Max(f, k); }
+        return Math.Min(a, b) > pt * .6f && c < Math.Min(a, b) * .55f && f >= (u.r - u.l + 1) * .85f;
+    }
+    // the unread tag: a picture of it for the page, its pin's colour, and its own small piece of what stands out
+    void Keep(Bitmap bmp, byte[] px, int stride, Point origin)
+    {
+        var u = Unread; int rs = 0, gs = 0, bs = 0, n = 0, pt = 0;
+        for (int y = u.t; y < u.t + u.ph; y++) for (int x = u.l; x <= u.r; x++) pt = Math.Max(pt, u.up[y * u.w + x]);
+        for (int y = u.t; y < u.t + u.ph; y++) for (int x = u.l; x <= u.r; x++) if (u.up[y * u.w + x] > pt * .7f) { int i = y * stride + x * 4; bs += px[i]; gs += px[i + 1]; rs += px[i + 2]; n++; }
+        if (n > 0) { u.R = rs / n; u.G = gs / n; u.B = bs / n; }
+        int ph = u.ph, x0 = Math.Max(0, u.l - ph), x1 = Math.Min(u.w, u.r + ph * 5), y0 = Math.Max(0, u.t - ph), y1 = Math.Min(u.h, u.t + 2 * ph), cw = x1 - x0, ch = y1 - y0;
+        using (var big = new Bitmap(560, Math.Max(40, 560 * ch / cw), System.Drawing.Imaging.PixelFormat.Format24bppRgb))
+        {
+            using (var g = Graphics.FromImage(big)) { g.InterpolationMode = System.Drawing.Drawing2D.InterpolationMode.HighQualityBicubic; g.PixelOffsetMode = System.Drawing.Drawing2D.PixelOffsetMode.HighQuality; g.DrawImage(bmp, new Rectangle(0, 0, big.Width, big.Height), x0, y0, cw, ch, GraphicsUnit.Pixel); }
+            using (var ms = new MemoryStream()) { big.Save(ms, System.Drawing.Imaging.ImageFormat.Jpeg); u.Jpg = ms.ToArray(); }
+        }
+        var up = new byte[cw * ch]; for (int y = 0; y < ch; y++) Array.Copy(u.up, (y0 + y) * u.w + x0, up, y * cw, cw);
+        u.X = u.r + origin.X; u.Y = u.t + origin.Y; u.up = up; u.l -= x0; u.r -= x0; u.t -= y0; u.w = cw; u.h = ch; u.tall = ScreenTall;
+    }
+    // several looks running at the same unread tag, and nothing else read: ask. Not again until it's answered, and not for a while after a skip
+    int unread, unreadAt, quietTill = Environment.TickCount, readAt = Environment.TickCount - 60000; Point unreadWas; Tag asked; int askedAt;
+    void Wonder(Hit h)
+    {
+        int now = Environment.TickCount; if (h != null) { readAt = now; unread = 0; return; }
+        var u = Unread; if (!Asks || Ask == null || u == null || u.Jpg == null) { if (u == null && now - unreadAt > 6000) unread = 0; return; }
+        if (unread == 0 || Math.Abs(u.X - unreadWas.X) + Math.Abs(u.Y - unreadWas.Y) > u.ph * 6 || now - unreadAt > 6000) unread = 0;
+        unread++; unreadAt = now; unreadWas = new Point(u.X, u.Y);
+        if (unread < 4 || now - quietTill < 0 || now - readAt < 5000 || (asked != null && now - askedAt < 90000)) return;
+        asked = u; askedAt = now; unread = 0; log("mining scanner: a tag it can't read (pin " + u.ph + " px, " + u.R + "," + u.G + "," + u.B + "): asking what it says"); Ask(u);
+    }
+    public void Skip() { asked = null; quietTill = Environment.TickCount + 600000; }
+    // the player's answer. True: it can now read that same picture by itself
+    public bool Teach(int value, bool sure = false)
+    {
+        var u = asked; asked = null; quietTill = Environment.TickCount + 4000; if (u == null || (!sure && (known == null || !Listed(value)))) return false;   // a number no rock has: only if they said they're sure (a slip on the keypad would teach it wrong)
+        var k = Learn(u, value); if (k == null) return false;
+        if (!Agrees(k, lessons))                       // one of the two was a slip, and there's no telling which: neither counts, and it asks again
+        {
+            var keep = lessons.FindAll(q => Agrees(k, new List<Lesson> { q })); if (keep.Count < lessons.Count) { log("mining scanner: " + (lessons.Count - keep.Count) + " earlier answers don't fit this one, dropped"); lessons = keep; SaveLessons(); } return false;
+        }
+        var was = lessons; var all = new List<Lesson>(was); all.Add(k); if (all.Count > 30) all.RemoveAt(0); lessons = all;
+        Taught(u.up, u.w, u.h, u.r, u.t, u.ph, u.top, u.kind); if (!TaughtSaid.StartsWith(value + " fit ")) {   // (two of its digits may look much alike there: then it's kept, and never used to tell them apart)
+            lessons = was; return false; }
+        SaveLessons(); return true;
+    }
+    // what's right of the pin, from its own size: the same strip for the same number whatever the screen
+    static float[] Strip(byte[] up, int w, int h, int r, int t, float ph, float off, float dig, int top, out int W)
+    {
+        float k = dig * ph / LD; int x0 = r + 1; W = (int)(Math.Min(w - 2 - x0, ph * 4.5f) / k); if (W < 20) { W = 0; return null; } var a = new float[W * LH];
+        for (int y = 0; y < LH; y++) for (int x = 0; x < W; x++)
+        {
+            float fx = Math.Max(0, Math.Min(w - 1.001f, x0 + (x + .5f) * k - .5f)), fy = Math.Max(0, Math.Min(h - 1.001f, t + off * ph + (y - 3 + .5f) * k - .5f)); int xa = (int)fx, ya = (int)fy; float wx = fx - xa, wy = fy - ya; int i = ya * w + xa, xn = xa + 1 < w ? 1 : 0, yn = ya + 1 < h ? w : 0;
+            a[y * W + x] = Math.Min(1f, ((up[i] * (1 - wx) + up[i + xn] * wx) * (1 - wy) + (up[i + yn] * (1 - wx) + up[i + yn + xn] * wx) * wy) / top);
+        }
+        return a;
+    }
+    static bool Inked(float[] a, int W, out int L, out int R)
+    {
+        L = -1; R = -1; for (int x = 0; x < W; x++) { int n = 0; for (int y = 3; y < 3 + LD; y++) if (a[y * W + x] > .4f) n++; if (n >= 3) { if (L < 0) L = x; else if (x - R > LD * 1.6f) break; R = x; } }
+        return L >= 0 && R - L > LD;
+    }
+    public static Lesson Learn(Tag u, int value)
+    {
+        string txt = value.ToString(); if (txt.Length < 4 || txt.Length > 6) return null; float ph = u.ph; int w = u.w, h = u.h, x1 = Math.Min(w, u.r + (int)(ph * 4.6f));
+        int y0 = Math.Max(0, u.t), y1 = Math.Min(h, u.t + u.ph + 1); var row = new int[h]; int most = 0;
+        for (int y = y0; y < y1; y++) { for (int x = u.r + 2; x < x1; x++) if (u.up[y * w + x] > u.top * .45f) row[y]++; most = Math.Max(most, row[y]); }
+        int dt = -1, db = -1; for (int y = y0; y < y1; y++) if (row[y] >= most * .3f) { if (dt < 0) dt = y; db = y; } if (dt < 0) return null;
+        var k = new Lesson { value = value, kind = u.kind, tall = u.tall, ph = u.ph, R = u.R, G = u.G, B = u.B, off = (dt - u.t) / ph, dig = (db - dt + 1) / ph }; if (k.dig < .35f || k.dig > .85f) return null;
+        int W, L, R; var a = Strip(u.up, w, h, u.r, u.t, ph, k.off, k.dig, u.top, out W); if (a == null || !Inked(a, W, out L, out R)) return null;
+        // where one digit ends and the next begins: the emptiest places, near enough evenly apart; a 1 may be narrow or not
+        var ds = new List<int>(); for (int i = 0; i < txt.Length; i++) { if (i == txt.Length - 3) ds.Add(10); ds.Add(txt[i] - '0'); } int n = ds.Count, span = R - L + 1;
+        var col = new float[W]; for (int x = 0; x < W; x++) for (int y = 3; y < 3 + LD; y++) col[x] += a[y * W + x] / LD;
+        int[] cuts = null; float uni = 0, cheap = float.MaxValue;
+        foreach (float one in new[] { .55f, .8f, 1f }) foreach (float com in new[] { .3f, .5f })
+        {
+            float sum = 0; foreach (int d in ds) sum += d == 10 ? com : d == 1 ? one : 1; float unit = span / sum; if (unit < 8.2f || unit > 19) continue;
+            var cost = new float[n + 1, span + 1]; var from = new int[n + 1, span + 1]; for (int i = 0; i <= n; i++) for (int x = 0; x <= span; x++) cost[i, x] = 1e9f; cost[0, 0] = 0;
+            for (int i = 1; i <= n; i++) { float want = unit * (ds[i - 1] == 10 ? com : ds[i - 1] == 1 ? one : 1); for (int x = 1; x <= span; x++) { float c = i == n ? 0 : col[Math.Min(W - 1, L + x)] * 1.6f; for (int b = Math.Max(0, x - (int)(want * 1.6f) - 1); b < x; b++) { float q = (x - b - want) / unit, v = cost[i - 1, b] + c + q * q * 2.5f; if (v < cost[i, x]) { cost[i, x] = v; from[i, x] = b; } } } }
+            if (cost[n, span] >= cheap) continue; cheap = cost[n, span]; uni = unit; cuts = new int[n + 1]; cuts[n] = span; for (int i = n; i > 0; i--) cuts[i - 1] = from[i, cuts[i]];
+        }
+        if (cuts == null) return null;
+        for (int i = 0; i < n; i++)
+        {
+            int wide = cuts[i + 1] - cuts[i]; if (wide < 1 || (ds[i] == 10 ? wide > uni * .95f : wide > uni * (ds[i] == 1 ? 1.02f : 1.25f) || wide < uni * (ds[i] == 1 ? .3f : .68f))) return null;   // two digits in one, or half of one: cut wrongly
+            var p = new Piece { d = ds[i], wide = wide, a = new float[wide * LH] };
+            for (int y = 0; y < LH; y++) for (int x = 0; x < wide; x++) p.a[y * wide + x] = a[y * W + L + cuts[i] + x]; k.pieces.Add(p);
+            if (p.d == 10) { float up = 0; for (int y = 3; y < 3 + LD / 2; y++) for (int x = 0; x < wide; x++) up += p.a[y * wide + x]; if (up / (LD / 2 * wide) > .5f) return null; }   // a digit where the comma should be: not what was typed
+        }
+        // the same digit twice in it has to look the same: a slip on the keypad
+        for (int i = 0; i < n; i++) for (int j = i + 1; j < n; j++) if (ds[i] == ds[j] && Alike(k.pieces[i], k.pieces[j]) < .55f) return null;
+        return k;
+    }
+    static float Alike(Piece p, Piece q)
+    {
+        float best = -1; for (int o = -2; o <= 2; o++) { float sa = 0, sb = 0, aa = 0, bb = 0, ab = 0; int n = 0; for (int x = 0; x < 12; x++) for (int y = 0; y < LH; y++) { int xa = p.wide / 2 - 6 + x, xb = q.wide / 2 - 6 + x + o; float a = xa < 0 || xa >= p.wide ? 0 : p.a[y * p.wide + xa], b = xb < 0 || xb >= q.wide ? 0 : q.a[y * q.wide + xb]; sa += a; sb += b; aa += a * a; bb += b * b; ab += a * b; n++; } float va = aa - sa * sa / n, vb = bb - sb * sb / n; if (va > 0 && vb > 0) best = Math.Max(best, (ab - sa * sb / n) / (float)Math.Sqrt(va * vb)); }
+        return best;
+    }
+    // and like that digit in earlier answers, where there are any: one that looks far more like another digit was mistyped
+    static bool Agrees(Lesson k, List<Lesson> was)
+    {
+        foreach (var p in k.pieces)
+        {
+            if (p.d == 10) continue; float own = -1, other = -1; foreach (var q in was) if (q.kind == k.kind) foreach (var e in q.pieces) { if (e.d == 10) continue; float a = Alike(p, e); if (e.d == p.d) own = Math.Max(own, a); else other = Math.Max(other, a); }
+            if (own > -1 && other > .93f && other - own > .15f) return false;
+        }
+        return true;
+    }
+    public string TaughtSaid = "";
+    // the number beside this pin, by the shapes the player has named: every part of it has to be one of those, plainly, with none left over
+    int Taught(byte[] up, int w, int h, int r, int t, int ph, int top, int kind)
+    {
+        var all = lessons; TaughtSaid = ""; if (all.Count == 0) return 0; float bestAll = 0; int won = 0, bL = 0, bR = 0, bW = 0; float[][] bT = null;
+        var use = new List<Lesson>(); for (int i = all.Count - 1; i >= 0 && use.Count < 4; i--) if (all[i].kind == kind && !use.Exists(q => Math.Abs(q.off - all[i].off) < .04f && Math.Abs(q.dig - all[i].dig) < .04f)) use.Add(all[i]); if (use.Count == 0) return 0;
+        var T = new List<Piece>(); foreach (var k in all) if (k.kind == kind) T.AddRange(k.pieces);
+        foreach (var k in use) foreach (float f in new[] { 1f, .93f, 1.07f }) foreach (float dy in new[] { 0f, -.05f, .05f })
+        {
+            int W, L, R; var a = Strip(up, w, h, r, t, ph, k.off + dy - (f - 1) * k.dig / 2, k.dig * f, top, out W); if (a == null || !Inked(a, W, out L, out R)) continue;
+            var fit = new float[T.Count][];
+            for (int q = 0; q < T.Count; q++)
+            {
+                var p = T[q]; int n = p.wide * LH; float st = 0, stt = 0; foreach (float v in p.a) { st += v; stt += v * v; } float vt = stt - st * st / n; fit[q] = new float[W];
+                for (int x = 0; x < W; x++)
+                {
+                    if (x + p.wide > W || x < L - 3 || x > R + 2) { fit[q][x] = -9; continue; } float sf = 0, sff = 0, sx = 0;
+                    for (int y = 0; y < LH; y++) for (int i = 0, g = y * W + x, m = y * p.wide; i < p.wide; i++) { float v = a[g + i]; sf += v; sff += v * v; sx += v * p.a[m + i]; }
+                    float vf = sff - sf * sf / n;
+                    if (p.d == 10) { float dd = (sff - 2 * sx + stt) / n; fit[q][x] = 1 - 3 * dd; }        // the comma: nearly empty, so how far off, not how alike
+                    else fit[q][x] = vf < n * .004f || vt < n * .004f ? -1 : (sx - sf * st / n) / (float)Math.Sqrt(vf * vt);
+                }
+            }
+            float was = bestAll;
+            for (int len = 5; len <= 7; len++)
+            {
+                var sc = new float[len + 1, W + 2]; var fr = new int[len + 1, W + 2]; for (int i = 0; i <= len; i++) for (int x = 0; x < W + 2; x++) sc[i, x] = -99; for (int x = Math.Max(0, L - 2); x <= L + 2 && x < W; x++) sc[0, x] = 0;
+                for (int i = 0; i < len; i++) for (int x = 0; x < W; x++) { if (sc[i, x] < -50) continue; for (int q = 0; q < T.Count; q++) { if ((T[q].d == 10) != (i == len - 4) || fit[q][x] < .4f) continue; for (int j = -1; j <= 1; j++) { int e = x + T[q].wide + j; if (e <= x || e > W) continue; float v = sc[i, x] + fit[q][x] - Math.Abs(j) * .01f; if (v > sc[i + 1, e]) { sc[i + 1, e] = v; fr[i + 1, e] = x * 1000 + q; } } } }
+                for (int e = Math.Max(0, R - 1); e <= R + 3 && e <= W; e++)
+                {
+                    float b = sc[len, e] / len; if (b <= bestAll) continue; int val = 0, mul = 1; float least = 1, sure = 1; string txt = "";
+                    for (int i = len, x = e; i > 0; i--)
+                    {
+                        int q = fr[i, x] % 1000, at = fr[i, x] / 1000, d = T[q].d; least = Math.Min(least, fit[q][at]);
+                        if (d < 10) { val += d * mul; mul *= 10; txt = d + txt; for (int q2 = 0; q2 < T.Count; q2++) if (T[q2].d < 10 && T[q2].d != d && Math.Abs(T[q2].wide - T[q].wide) < 5) for (int j = -1; j <= 1; j++) if (at + j >= 0 && at + j < W) sure = Math.Min(sure, fit[q][at] - fit[q2][at + j]); }
+                        x = at;
+                    }
+                    bestAll = b; won = b > FIT && least > LEAST && sure > SURE && val >= 1000 && txt[0] != '0' ? val : 0; TaughtSaid = txt + " fit " + b.ToString("0.000") + " least " + least.ToString("0.000") + " sure " + sure.ToString("0.000");
+                }
+            }
+            if (bestAll > was) { bT = fit; bL = L; bR = R; bW = W; }
+        }
+        // surely one it was shown; or, of the numbers a rock can have, the only one that fits: as well as anything does, and clearly better than the next
+        var kn = known; if (won > 0 || kn == null || bT == null || bestAll < NEAR) return won;
+        float one = -9, two = -9, oneLeast = 0; int pick = 0;
+        foreach (int v in kn)
+        {
+            string txt = v.ToString(); if (txt.Length < 4 || txt.Length > 6) continue; int len = txt.Length + 1; bool all10 = true; foreach (char c in txt) if (!T.Exists(q => q.d == c - '0')) all10 = false; if (!all10) continue;
+            var sc = new float[bW + 2]; var ls = new float[bW + 2]; for (int x = 0; x < sc.Length; x++) sc[x] = -99; for (int x = Math.Max(0, bL - 2); x <= bL + 2 && x < bW; x++) { sc[x] = 0; ls[x] = 1; }
+            for (int i = 0, k = 0; i < len; i++)
+            {
+                int d = i == len - 4 ? 10 : txt[k++] - '0'; var s2 = new float[bW + 2]; var l2 = new float[bW + 2]; for (int x = 0; x < s2.Length; x++) s2[x] = -99;
+                for (int x = 0; x < bW; x++) { if (sc[x] < -50) continue; for (int q = 0; q < T.Count; q++) { if (T[q].d != d || bT[q][x] < .4f) continue; for (int j = -1; j <= 1; j++) { int e = x + T[q].wide + j; if (e <= x || e > bW) continue; float f = sc[x] + bT[q][x] - Math.Abs(j) * .01f; if (f > s2[e]) { s2[e] = f; l2[e] = Math.Min(ls[x], bT[q][x]); } } } }
+                sc = s2; ls = l2;
+            }
+            float b = -9, bl = 0; for (int e = Math.Max(0, bR - 1); e <= bR + 3 && e <= bW; e++) if (sc[e] / len > b) { b = sc[e] / len; bl = ls[e]; }
+            b *= len; float per = b / len; if (per > one) { two = one; one = per; oneLeast = bl; pick = v; } else if (per > two) two = per;
+        }
+        TaughtSaid += "; of the rocks' " + pick + " fit " + one.ToString("0.000") + " least " + oneLeast.ToString("0.000") + " next " + two.ToString("0.000");
+        return one >= NEAR && oneLeast >= LEAST1 && one - two >= CLEAR && bestAll - one <= .02f ? pick : 0;
+    }
+    public static float NEAR = .9f, LEAST1 = .8f, CLEAR = .022f;
+    public static float FIT = .94f, LEAST = .88f, SURE = .07f;
 
     // Argo ships (MOLE) draw the scan number in a narrow face that the OCR mostly misses in a big picture (testers' MOLEs, reports
     // #45, #52, #53 and two screenshots, 15 Dec). So the pin is looked for first, and what's right of it is
@@ -1315,9 +1689,9 @@ sealed class MiningScanner
     static readonly float[] ArgoWide = { .623f, .38f, .588f, .59f, .636f, .592f, .594f, .542f, .6f, .586f };
     static readonly float[][] Argo = Array.ConvertAll(ArgoGlyphs, g => Array.ConvertAll(Convert.FromBase64String(g.Substring(1)), b => (float)b));
     // another face: what's right of the pin through the OCR on its own, large, a few ways. Three have to give the same number, two more than any other
-    int Enlarged(byte[] lo, int w, int x0, int t, int r, int b, int ph, int top)
+    int Enlarged(byte[] lo, int w, int x0, int t, int r, int b, int ph, int top, bool far = false)
     {
-        int h = lo.Length / w, x1 = Math.Min(w, r + (int)(ph * 3.6f)), y0 = Math.Max(0, t - ph / 10), y1 = Math.Min(h - 1, b + 1 + ph / 10), cw = x1 - x0, ch = y1 - y0; if (cw < ph || ch < 8) return 0;
+        int h = lo.Length / w, x1 = Math.Min(w, r + (int)(ph * (far ? 4.6f : 3.6f))), y0 = Math.Max(0, t - ph / 10), y1 = Math.Min(h - 1, b + 1 + ph / 10), cw = x1 - x0, ch = y1 - y0; if (cw < ph || ch < 8) return 0;
         int ink = x1; for (int x = x0; x < x1 && ink == x1; x++) { int c = 0; for (int y = y0 + ch / 4; y < y1 - ch / 4; y++) if (lo[y * w + x] > top / 2) c++; if (c >= 2) ink = x; }
         var votes = new Dictionary<int, int>(); int won = 0, most = 0, next = 0;
         for (int go = 0; go < 8 && (most < 3 || most - next < 2); go++)
@@ -1331,7 +1705,7 @@ sealed class MiningScanner
                 float v = (lo[k] * (1 - wx) + lo[k + xn] * wx) * (1 - wy) + (lo[k + w] * (1 - wx) + lo[k + w + xn] * wx) * wy;
                 o[Y * W + X] = soft ? (byte)(255 - Math.Max(0, Math.Min(255, (v - top * .25f) / (top * .6f) * 255))) : v > top * .5f ? (byte)0 : (byte)255;
             }
-            var res = Ocr(o, W, H); var m = Num.Match(res.Text); if (!m.Success) continue;
+            var res = Ocr(o, W, H); var m = Num.Match(res.Text); if (!m.Success && known != null) { m = Loose.Match(res.Text); if (m.Success && !Listed(int.Parse(m.Groups[1].Value + m.Groups[2].Value))) continue; } if (!m.Success) continue;
             float from = float.MaxValue; foreach (var ln in res.Lines) foreach (var wd in ln.Words) from = Math.Min(from, (float)wd.BoundingRect.X);
             if (from - pad - (ink - x0) * sx > tall * .35f) continue;      // it begins further along than the number does
             int v1 = int.Parse(m.Groups[1].Value + m.Groups[2].Value), n; if (v1 < 1000) continue;
@@ -4940,6 +5314,7 @@ class DashForm : Form
                     if (System.Text.RegularExpressions.Regex.IsMatch(pc, "^#[0-9a-fA-F]{6}$")) { int n = Convert.ToInt32(pc.Substring(1), 16); ph = MiningScanner.HueOf(n >> 16 & 255, n >> 8 & 255, n & 255); }
                     if (ph != scanner.PinHue && cfg.scan && scanWhyLines < 300) { scanWhyLines++; Log("mining scanner: pin colour " + (ph < 0 ? "orange only" : pc + " (hue " + ph + ") or orange")); }
                     scanner.PinHue = ph;
+                    int kn = scanner.KnownCount; scanner.SetKnown(GameOverlay.Field(msg, "known")); if (kn != scanner.KnownCount && cfg.scan) Log("mining scanner: checking against " + scanner.KnownCount + " known rock numbers");
                     // while it's on, the page's reason changing without a start or stop (the seat or game mode) is worth a line too
                     if (cfg.scan && want == scanner.Wanted && why != "" && scanWhyLines < 300) { scanWhyLines++; Log("mining scanner: " + (want ? "asked to look" : "not asked to look") + " - " + why); }
                     scanner.Wanted = want;
@@ -4947,6 +5322,12 @@ class DashForm : Form
                     if (cfg.scan && wr != scanner.RefWanted && scanWhyLines < 300) { scanWhyLines++; Log("refinery terminal: " + (wr ? "asked to look" : "not asked to look")); }
                     scanner.RefWanted = wr;
                 }
+            }
+            else if (msg.Contains("\"type\":\"scan-lesson\""))
+            {
+                string m12 = msg;
+                if (!Solo) BeginInvoke((Action)delegate { ScanLesson(m12); });
+                else if (owner != null && !owner.IsDisposed) owner.BeginInvoke((Action)delegate { owner.ScanLesson(m12); });   // answered in a MINING window: the main window has the scanner
             }
             else if (msg.Contains("\"type\":\"scan-label\""))
             {
@@ -4964,11 +5345,11 @@ class DashForm : Form
             {
                 System.Threading.ThreadPool.QueueUserWorkItem(delegate
                 {
-                    string what = "", b64 = ""; int sw = 0, sh = 0;
-                    try { byte[] jpg = MiningScanner.Shot(out what, out sw, out sh); if (jpg != null) b64 = Convert.ToBase64String(jpg); }
+                    string what = "", b64 = ""; int sw = 0, sh = 0; byte[] mid = null;
+                    try { byte[] jpg = MiningScanner.Shot(out what, out sw, out sh, out mid); if (jpg != null) b64 = Convert.ToBase64String(jpg); }
                     catch (Exception ex) { what = "could not take it (" + ex.Message + ")"; }
                     Log("report picture: " + (b64 != "" ? sw + "x" + sh + ", " + (b64.Length * 3 / 4 / 1024) + " KB, the game " + (what == "front" ? "in front" : "behind another window") : "none - " + what));
-                    string reply = "{\"type\":\"shot\",\"ok\":" + (b64 != "" ? "true" : "false") + ",\"what\":" + new JavaScriptSerializer().Serialize(what) + ",\"w\":" + sw + ",\"h\":" + sh + ",\"jpg\":\"" + b64 + "\"}";
+                    string reply = "{\"type\":\"shot\",\"ok\":" + (b64 != "" ? "true" : "false") + ",\"what\":" + new JavaScriptSerializer().Serialize(what) + ",\"w\":" + sw + ",\"h\":" + sh + ",\"jpg\":\"" + b64 + "\",\"mid\":\"" + (mid != null ? Convert.ToBase64String(mid) : "") + "\"}";
                     try { BeginInvoke((Action)delegate { if (core != null) core.PostWebMessageAsString(reply); }); } catch { }
                 });
             }
@@ -5626,6 +6007,8 @@ class DashForm : Form
         scanner.RockGone = () => { try { BeginInvoke((Action)delegate { rockSent = ""; TellMining("{\"type\":\"rock-gone\"}"); }); } catch { } };
         scanner.ListsFound = (l, mass) => { try { BeginInvoke((Action)delegate { ListsFound(l, mass); }); } catch { } };
         scanner.RefFound = l => { try { BeginInvoke((Action)delegate { RefineryFound(l); }); } catch { } };
+        scanner.LoadLessons(Path.Combine(root, "data", "scanner-learned.txt"));
+        scanner.Ask = u => { try { string j = Convert.ToBase64String(u.Jpg); BeginInvoke((Action)delegate { if (cfg.scan) TellMining("{\"type\":\"scan-ask\",\"jpg\":\"" + j + "\",\"w\":" + scanner.ScreenWide + ",\"h\":" + scanner.ScreenTall + "}"); }); } catch { } };
         scanner.Start();
         if (cfg.scan) Log("mining scanner on");
         spotter = new MiningScanner(Log) { PosOnly = true, Enabled = cfg.spot };
@@ -5668,6 +6051,16 @@ class DashForm : Form
         if (v != scanSent) Log("mining scanner read " + v + " (" + scanner.Looks + " follow-up reads, " + scanner.Fulls + " screen searches, " + scanner.Mids + " middle searches, " + scanner.Ms + " ms so far)");
         scanSent = v; scanSentAt = Environment.TickCount;
         TellMining("{\"type\":\"scan\",\"rs\":" + v + (RockUp ? ",\"rock\":true" : "") + "}");   // rock: a rock's panel is up too, so WHAT IT IS stays on the rock
+    }
+    // WHAT NUMBER DO YOU SEE? (26 Dec): the page's answer, a skip, forgetting it all, and whether to ask at all
+    void ScanLesson(string m)
+    {
+        if (scanner == null) return; string act = GameOverlay.Field(m, "act") ?? "", ok = "null"; int v;
+        if (act == "teach" && int.TryParse(GameOverlay.Field(m, "value"), out v)) { bool y = scanner.Teach(v, m.Contains("\"sure\":true")); ok = y ? "true" : "false"; Log("mining scanner: told a tag says " + v + (y ? ", learned (" + scanner.LessonCount + " answers, digits " + scanner.DigitsKnown + ")" : ", but its digits weren't clear enough to learn from")); }
+        else if (act == "skip") { scanner.Skip(); Log("mining scanner: the question was skipped, no more for 10 minutes"); }
+        else if (act == "forget") { scanner.ForgetLessons(); Log("mining scanner: forgot what it had learned"); }
+        else if (act == "asks") { bool on = m.Contains("\"on\":true"); scanner.SetAsks(on); Log("mining scanner: questions " + (on ? "on" : "off")); }
+        TellMining("{\"type\":\"scan-learned\",\"act\":\"" + (act == "teach" || act == "forget" || act == "skip" ? act : "") + "\",\"ok\":" + ok + ",\"n\":" + scanner.LessonCount + ",\"digits\":\"" + scanner.DigitsKnown + "\",\"asks\":" + (scanner.Asks ? "true" : "false") + "}");
     }
     void TellMining(string m)                       // the page, and (14 Dec) MINING in its own window
     {

@@ -1048,6 +1048,27 @@ TOP REFUELLER|НАЙКРАЩИЙ ЗАПРАВНИК
 GET BEACONS|ОТРИМУВАТИ МАЯКИ
 ACTION HERO|ГЕРОЙ БОЙОВИКА
 ROBOT|РОБОТ
+WHAT NUMBER DO YOU SEE?|ЯКЕ ЧИСЛО ТИ БАЧИШ?
+THE SCANNER CAN'T READ THIS ONE. TYPE IT, AND IT LEARNS HOW NUMBERS LOOK ON YOUR SCREEN.|СКАНЕР НЕ МОЖЕ ЦЕ ПРОЧИТАТИ. ВВЕДИ ЧИСЛО, І ВІН ЗАПАМ'ЯТАЄ, ЯК ЦИФРИ ВИГЛЯДАЮТЬ НА ТВОЄМУ ЕКРАНІ.
+STAYS ON THIS PC|ЗАЛИШАЄТЬСЯ НА ЦЬОМУ ПК
+NO ROCK HAS THAT NUMBER. PRESS AGAIN IF YOU'RE SURE|ЖОДНА ПОРОДА НЕ МАЄ ТАКОГО ЧИСЛА. НАТИСНИ ЩЕ РАЗ, ЯКЩО ВПЕВНЕНИЙ
+SKIP|ПРОПУСТИТИ
+DON'T ASK AGAIN|БІЛЬШЕ НЕ ПИТАТИ
+GOT IT, THANKS|ЗРОЗУМІВ, ДЯКУЮ
+IT KNOWS THESE DIGITS ON YOUR SCREEN NOW|ТЕПЕР ВІН ЗНАЄ ЦІ ЦИФРИ НА ТВОЄМУ ЕКРАНІ
+THANKS|ДЯКУЮ
+THAT PICTURE WAS TOO BLURRY TO LEARN FROM. IT WILL ASK AGAIN ANOTHER TIME|ЗНІМОК БУВ НАДТО РОЗМИТИЙ ДЛЯ НАВЧАННЯ. ЗАПИТАЄ ЗНОВУ ІНШИМ РАЗОМ
+ASK ABOUT NUMBERS IT CAN'T READ|ПИТАТИ ПРО ЧИСЛА, ЯКІ НЕ ВДАЄТЬСЯ ПРОЧИТАТИ
+LEARNED FROM YOUR ANSWERS|ДІЗНАВСЯ З ТВОЇХ ВІДПОВІДЕЙ
+PRESS AGAIN TO FORGET|НАТИСНИ ЩЕ РАЗ, ЩОБ ЗАБУТИ
+OK. SWITCH IT BACK ON IN SETTINGS › GAME OVERLAY|ОК. УВІМКНУТИ ЗНОВУ: НАЛАШТУВАННЯ › GAME OVERLAY
+THE SCANNER FORGOT WHAT IT LEARNED|СКАНЕР ЗАБУВ УСЕ, ЩО ДІЗНАВСЯ
+THE SMALL PICTURE IS THE MIDDLE OF YOUR SCREEN AT FULL SIZE. PRESS ✕ TO LEAVE IT OUT|МАЛЕНЬКИЙ ЗНІМОК - СЕРЕДИНА ЕКРАНА У ПОВНОМУ РОЗМІРІ. ✕ ПРИБЕРЕ ЙОГО
+SHARE TO HELP EVERYONE|ДІЛИТИСЯ, ЩОБ ДОПОМОГТИ ВСІМ
+THIS PICTURE AND YOUR NUMBER GO TO SPOONER SYSTEMS. NOT YOUR NAME|ЦЕЙ ЗНІМОК І ТВОЄ ЧИСЛО НАДІЙДУТЬ ДО SPOONER SYSTEMS. ТВОЄ ІМ'Я - НІ
+SHARED TO HELP EVERYONE|НАДІСЛАНО, ЩОБ ДОПОМОГТИ ВСІМ
+SENDS THE SMALL PICTURE AND YOUR NUMBER, SO THE SCANNER GETS BETTER FOR ALL. NOT YOUR NAME. IT CAN'T BE TAKEN BACK|НАДСИЛАЄ МАЛЕНЬКИЙ ЗНІМОК І ТВОЄ ЧИСЛО, ЩОБ СКАНЕР СТАВ КРАЩИМ ДЛЯ ВСІХ. ІМ'Я НЕ НАДСИЛАЄТЬСЯ. ВІДКЛИКАТИ НЕ МОЖНА
+PICTURES OF SCAN NUMBERS ONLY GO IF YOU SWITCH ON SHARE TO HELP EVERYONE.|ЗНІМКИ ЧИСЕЛ СКАНУ НАДСИЛАЮТЬСЯ, ЛИШЕ ЯКЩО УВІМКНУТИ «ДІЛИТИСЯ, ЩОБ ДОПОМОГТИ ВСІМ».
 USES A LITTLE MORE BATTERY|ВИТРАЧАЄ ТРОХИ БІЛЬШЕ ЗАРЯДУ
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКИ ПАНЕЛЬ ВІДКРИТА НА ЦЬОМУ ПРИСТРОЇ
 KEEP SCREEN ON|НЕ ГАСИТИ ЕКРАН
