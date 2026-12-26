@@ -1145,6 +1145,107 @@ COME BACK HERE AND TRY AGAIN.|ПОВЕРНІТЬСЯ СЮДИ Й СПРОБУЙ�
 STILL BLOCKED? DOWNLOAD IT IN YOUR WEB BROWSER INSTEAD:|ДОСІ БЛОКУЄТЬСЯ? ЗАВАНТАЖТЕ ЧЕРЕЗ БРАУЗЕР:
 DOWNLOAD THE BETA|ЗАВАНТАЖИТИ БЕТУ
 THEN CLOSE THE APP, EXTRACT THE ZIP, COPY THE DATA FOLDER FROM YOUR OLD APP FOLDER INTO THE NEW ONE, AND OPEN START SPOONER SYSTEMS THERE.|ПОТІМ ЗАКРИЙТЕ ЗАСТОСУНОК, РОЗПАКУЙТЕ ZIP, СКОПІЮЙТЕ ПАПКУ DATA ЗІ СТАРОЇ ПАПКИ В НОВУ Й ВІДКРИЙТЕ ТАМ START SPOONER SYSTEMS.
+CREATE A BEACON|СТВОРИТИ СИГНАЛ
+AVAILABLE|ДОСТУПНІ
+MINE|МОЇ
+SEND TO|КОМУ
+MY ORG|МОЯ ОРГ
+MY SERVER|МІЙ СЕРВЕР
+TAP AGAIN TO SEND|НАТИСНИ ЩЕ РАЗ
+NEED MEDICAL HELP|ПОТРІБЕН МЕДИК
+CALL REINFORCEMENTS|ВИКЛИКАТИ ПІДКРІПЛЕННЯ
+NEED MINING HELP|ДОПОМОГА З ВИДОБУТКОМ
+NEED FUEL|ПОТРІБНЕ ПАЛЬНЕ
+MEDICAL|МЕДИЦИНА
+REINFORCEMENTS|ПІДКРІПЛЕННЯ
+ALSO FROM ANYONE ON MY SERVER|І ВІД УСІХ НА МОЄМУ СЕРВЕРІ
+GOES TO ALL YOUR FRIENDS|ПІДЕ ВСІМ ДРУЗЯМ
+GOES TO EVERYONE IN YOUR ORG WHO TAKES BEACONS|ПІДЕ ВСІМ В ОРГ, ХТО ПРИЙМАЄ СИГНАЛИ
+GOES TO YOUR FRIENDS AND ANYONE ON YOUR GAME SERVER|ПІДЕ ДРУЗЯМ І ВСІМ НА ТВОЄМУ ІГРОВОМУ СЕРВЕРІ
+THESE POP UP WHEN SOMEONE NEEDS HELP|ЗʼЯВЛЯЮТЬСЯ, КОЛИ КОМУСЬ ПОТРІБНА ДОПОМОГА
+ALL OFF: NO BEACON WILL REACH YOU|УСЕ ВИМКНЕНО: СИГНАЛИ НЕ НАДІЙДУТЬ
+NO BEACONS RIGHT NOW|ЗАРАЗ СИГНАЛІВ НЕМАЄ
+YOU HAVE NO BEACON UP|У ТЕБЕ НЕМАЄ АКТИВНОГО СИГНАЛУ
+YOUR BEACON|ТВІЙ СИГНАЛ
+{#} COMING|У ДОРОЗІ: {#}
+{#} GOING|ЛЕТЯТЬ: {#}
+LOCATION SHARED|МІСЦЕ НАДІСЛАНО
+TYPE IT NOW|ВВЕДИ ЗАРАЗ
+SHOW THEM WHERE YOU ARE|ПОКАЖИ, ДЕ ТИ
+TYPE THIS IN THE GAME'S CHAT|ВВЕДИ ЦЕ В ЧАТ ГРИ
+SEND MY LOCATION|НАДІСЛАТИ МОЄ МІСЦЕ
+DETAILS|ДЕТАЛЬНІШЕ
+CLOSE BEACON|ЗАКРИТИ СИГНАЛ
+NEEDS MEDICAL HELP|ПОТРІБНА МЕДДОПОМОГА
+NEEDS REINFORCEMENTS|ПОТРІБНЕ ПІДКРІПЛЕННЯ
+NEEDS MINING HELP|ПОТРІБНА ДОПОМОГА З ВИДОБУТКОМ
+NEEDS FUEL|ПОТРІБНЕ ПАЛЬНЕ
+ON YOUR MARKERS|У ТВОЇХ МІТКАХ
+ADD TO MY MARKERS|ДОДАТИ ДО МІТОК
+EXACT SPOT NOT SHARED YET|ТОЧНЕ МІСЦЕ ЩЕ НЕ НАДІСЛАНО
+LOCATION NOT SHARED YET|МІСЦЕ ЩЕ НЕ НАДІСЛАНО
+WITH YOU NOW|ВЖЕ ПОРУЧ ІЗ ТОБОЮ
+WITH THEM NOW|ВЖЕ НА МІСЦІ
+JUMPING|У СТРИБКУ
+HAS OFFERED ASSISTANCE|ПРОПОНУЄ ДОПОМОГУ
+ASSISTANCE OFFERED|ПРОПОЗИЦІЯ ДОПОМОГИ
+BEACON ENDED|СИГНАЛ ЗАВЕРШЕНО
+BEACON COMPLETED|СИГНАЛ ВИКОНАНО
+IT WAS A TRAP|ЦЕ БУЛА ПАСТКА
+OK|ОК
+ON MY WAY|ВЖЕ ЛЕЧУ
+SURE YOU WANT TO GO?|ТОЧНО ХОЧЕШ ЛЕТІТИ?
+YES, GO|ТАК, ЛЕЧУ
+{#} PILOTS ARE ALREADY GOING|ВЖЕ ЛЕТЯТЬ ПІЛОТИ: {#}
+1 PILOT IS ALREADY GOING|ВЖЕ ЛЕТИТЬ 1 ПІЛОТ
+NO RATINGS YET|ОЦІНОК ЩЕ НЕМАЄ
+OFFER SENT. WAITING FOR THEIR ANSWER|ПРОПОЗИЦІЮ НАДІСЛАНО. ЧЕКАЄМО НА ВІДПОВІДЬ
+OFFER TO HELP|ЗАПРОПОНУВАТИ ДОПОМОГУ
+ENDED|ЗАВЕРШЕНО
+ACTIVE|АКТИВНИЙ
+1 OFFER|1 ПРОПОЗИЦІЯ
+{#} OFFERS|ПРОПОЗИЦІЇ: {#}
+RATE THEM|ОЦІНИТИ
+YOU WENT TO HELP|ТИ ЛІТАВ НА ДОПОМОГУ
+1 CAME|ПРИЛЕТІВ 1
+{#} CAME|ПРИЛЕТІЛИ: {#}
+FRIENDS CAN'T RATE EACH OTHER|ДРУЗІ НЕ ОЦІНЮЮТЬ ОДНЕ ОДНОГО
+YOU'RE IN THE SAME ORG|ВИ В ОДНІЙ ОРГАНІЗАЦІЇ
+ALREADY RATED THIS WEEK|ВЖЕ ОЦІНЕНО ЦЬОГО ТИЖНЯ
+TOO LATE TO RATE|ОЦІНЮВАТИ ВЖЕ ПІЗНО
+HASN'T REACHED YOU|НЕ ДІСТАВСЯ ДО ТЕБЕ
+YOU CAN RATE THEM ONCE YOU REACH THEM|ОЦІНИТИ МОЖНА, КОЛИ ДІСТАНЕШСЯ
+REPORTED AS A TRAP|ПОЗНАЧЕНО ЯК ПАСТКА
+ALL BEACONS|УСІ СИГНАЛИ
+WHEN|КОЛИ
+SENT TO|КОМУ
+LOCATION|МІСЦЕ
+OFFERING TO HELP|ПРОПОНУЮТЬ ДОПОМОГУ
+WHO SENT IT|ХТО НАДІСЛАВ
+YOUR NOTES|ТВОЇ НОТАТКИ
+ONLY YOU SEE THESE|БАЧИШ ЛИШЕ ТИ
+REMOVE FROM LIST|ПРИБРАТИ ЗІ СПИСКУ
+BEACON REVIEWS|ВІДГУКИ ПРО СИГНАЛИ
+SAID IT WAS A TRAP|КАЖУТЬ, ЦЕ БУЛА ПАСТКА
+SENT A BEACON|СИГНАЛ НАДІСЛАНО
+CAME TO HELP|ПРИБУТТЯ НА ДОПОМОГУ
+TODAY|СЬОГОДНІ
+YESTERDAY|УЧОРА
+HONEST BEACONS|ЧЕСНІ СИГНАЛИ
+{} ACCEPTED YOUR OFFER|{} ПРИЙМАЄ ТВОЮ ПРОПОЗИЦІЮ
+{} HAS POLITELY DECLINED YOUR OFFER|{} ВВІЧЛИВО ВІДХИЛЯЄ ТВОЮ ПРОПОЗИЦІЮ
+{} IS COMING TO HELP|{} ЛЕТИТЬ НА ДОПОМОГУ
+{} IS WITH YOU|{} ВЖЕ ПОРУЧ
+BEACON CLOSED|СИГНАЛ ЗАКРИТО
+THANKS. IT'S ON THEIR PROFILE|ДЯКУЄМО. ОЦІНКА В ПРОФІЛІ
+YOUR PARTY HAS YOUR LOCATION|ГРУПА МАЄ ТВОЄ МІСЦЕ
+WHO ACCEPTED|ХТО ВІДГУКНУВСЯ
+NOBODY YET|ЩЕ НІКОГО
+FRIENDS + SERVER|ДРУЗІ + СЕРВЕР
+YOUR FRIENDS|ТВОЇ ДРУЗІ
+MEDICAL BEACON|МЕДИЧНИЙ СИГНАЛ
+MINING BEACON|СИГНАЛ ВИДОБУТКУ
+REFUEL BEACON|СИГНАЛ ЗАПРАВКИ
 USES A LITTLE MORE BATTERY|ВИТРАЧАЄ ТРОХИ БІЛЬШЕ ЗАРЯДУ
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКИ ПАНЕЛЬ ВІДКРИТА НА ЦЬОМУ ПРИСТРОЇ
 KEEP SCREEN ON|НЕ ГАСИТИ ЕКРАН

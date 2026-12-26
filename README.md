@@ -10,7 +10,7 @@ flight data, contracts and your own vitals on a second screen or in a floating
 window, so you can hide the in-game HUD and still see everything. Tap its
 buttons to press your own keybinds in the game.
 
-**Beta 0.1.83.1 - open to everyone: in the app, Settings > Help and updates > GET THE BETA. Newer and less tested than the normal version.**
+**Beta 0.1.83.2 - open to everyone: in the app, Settings > Help and updates > GET THE BETA. Newer and less tested than the normal version.**
 
 Unofficial and fan-made: not affiliated with, endorsed or supported by Cloud
 Imperium or Corsair (please don't ask CIG support about it). Star Citizen(R),
@@ -409,21 +409,24 @@ it and restarts. Your settings are kept.
   someone else's. **MOVE TO A NEW APP** (Settings > SOCIAL AND ACCOUNT) links two copies of the app
   (another PC, a reinstall) so they share one friends list. Friends in your org
   show its tag by their name, and the panel's **ORG** view lists just them.
-- **Beacons** (SOCIAL > BEACON): call for **medical help**, **reinforcements**,
-  **mining** help (breaking rocks) or **fuel**; swipe or tap the arrows for the
-  next kind. A beacon starts a party if you're not in one. **SEND TO** picks who
-  gets it: **ORG** (everyone in your org if your rank may send org beacons,
-  otherwise your friends in it) or **FRIENDS** (the ones who've switched that
-  kind on), or
-  **ALL**: your friends, plus anyone using Spooner Systems on **your game
-  server** who has switched on **ALSO FROM ANYONE ON MY SERVER**. Tapping ACCEPT
-  joins your party. People already in your party get it too (if they've
-  switched it on) and answer **ON MY WAY**, which tells you they're coming. It
-  sends your name, where you are and your party code. Getting beacons is
-  **off** until you tick each kind you want, and beacons from people who aren't
-  your friends or in your org also need that extra switch. While it's on, and when you send to
-  ALL, the app tells the party server which game server you're on (the id in
-  the game's log, never its address).
+- **Beacons** (SOCIAL > BEACONS): call for **medical help**, **reinforcements**,
+  **mining** help or **fuel**. **SEND TO** picks who gets it: your org, your
+  friends, or friends plus anyone using Spooner Systems. A beacon only reaches
+  people on **your own game server**. It starts a party if you're not in one.
+  People **offer** to help; you see their name and thumbs, and **ACCEPT** or
+  **DECLINE**. Only the ones you accept join your party and get your location:
+  type `/showlocation` in the game's chat and it's pinned to the top of the
+  party. They tap it to put it in the map's **BEACONS** markers and press GUIDE
+  ME. The app tells you as they get closer. **BEACONS > MINE** keeps your
+  beacons and the ones you answered, with notes only you can see.
+- **Rating**: once someone has reached you (or you them), you can give a thumbs
+  up or down for a day. Friends and org mates can't rate each other, and the
+  same two people count once a week. A helper can also report a trap. Someone
+  several people report can't send beacons for a while. Player cards show the
+  last few reviews, never who wrote them.
+- Beacons are **on** for every kind until you switch them off in **BEACONS >
+  SETTINGS**. The app tells the party server which game server you're on (the
+  id in the game's log, never its address).
 - It reads the game's local telemetry and its `Game.log`. It only changes game
   files when you press **SWITCH ON TELEMETRY** or **ADD KEYS FOR THE REST**, and
   backs them up first.

@@ -1145,6 +1145,107 @@ COME BACK HERE AND TRY AGAIN.|ВЕРНИТЕСЬ СЮДА И ПОПРОБУЙТ�
 STILL BLOCKED? DOWNLOAD IT IN YOUR WEB BROWSER INSTEAD:|ВСЁ ЕЩЁ БЛОКИРУЕТСЯ? СКАЧАЙТЕ ЧЕРЕЗ БРАУЗЕР:
 DOWNLOAD THE BETA|СКАЧАТЬ БЕТУ
 THEN CLOSE THE APP, EXTRACT THE ZIP, COPY THE DATA FOLDER FROM YOUR OLD APP FOLDER INTO THE NEW ONE, AND OPEN START SPOONER SYSTEMS THERE.|ЗАТЕМ ЗАКРОЙТЕ ПРИЛОЖЕНИЕ, РАСПАКУЙТЕ ZIP, СКОПИРУЙТЕ ПАПКУ DATA ИЗ СТАРОЙ ПАПКИ В НОВУЮ И ОТКРОЙТЕ ТАМ START SPOONER SYSTEMS.
+CREATE A BEACON|СОЗДАТЬ СИГНАЛ
+AVAILABLE|ДОСТУПНЫЕ
+MINE|МОИ
+SEND TO|КОМУ
+MY ORG|МОЯ ОРГ
+MY SERVER|МОЙ СЕРВЕР
+TAP AGAIN TO SEND|НАЖМИ ЕЩЁ РАЗ
+NEED MEDICAL HELP|НУЖЕН МЕДИК
+CALL REINFORCEMENTS|ВЫЗВАТЬ ПОДКРЕПЛЕНИЕ
+NEED MINING HELP|ПОМОЩЬ С ДОБЫЧЕЙ
+NEED FUEL|НУЖНО ТОПЛИВО
+MEDICAL|МЕДИЦИНА
+REINFORCEMENTS|ПОДКРЕПЛЕНИЕ
+ALSO FROM ANYONE ON MY SERVER|И ОТ ВСЕХ НА МОЁМ СЕРВЕРЕ
+GOES TO ALL YOUR FRIENDS|УЙДЁТ ВСЕМ ДРУЗЬЯМ
+GOES TO EVERYONE IN YOUR ORG WHO TAKES BEACONS|УЙДЁТ ВСЕМ В ОРГ, КТО ПРИНИМАЕТ СИГНАЛЫ
+GOES TO YOUR FRIENDS AND ANYONE ON YOUR GAME SERVER|УЙДЁТ ДРУЗЬЯМ И ВСЕМ НА ТВОЁМ ИГРОВОМ СЕРВЕРЕ
+THESE POP UP WHEN SOMEONE NEEDS HELP|ПОЯВЛЯЮТСЯ, КОГДА КОМУ-ТО НУЖНА ПОМОЩЬ
+ALL OFF: NO BEACON WILL REACH YOU|ВСЁ ВЫКЛЮЧЕНО: СИГНАЛЫ НЕ ПРИДУТ
+NO BEACONS RIGHT NOW|СЕЙЧАС СИГНАЛОВ НЕТ
+YOU HAVE NO BEACON UP|У ТЕБЯ НЕТ АКТИВНОГО СИГНАЛА
+YOUR BEACON|ТВОЙ СИГНАЛ
+{#} COMING|В ПУТИ: {#}
+{#} GOING|ЛЕТЯТ: {#}
+LOCATION SHARED|МЕСТО ОТПРАВЛЕНО
+TYPE IT NOW|ВВЕДИ СЕЙЧАС
+SHOW THEM WHERE YOU ARE|ПОКАЖИ, ГДЕ ТЫ
+TYPE THIS IN THE GAME'S CHAT|ВВЕДИ ЭТО В ЧАТ ИГРЫ
+SEND MY LOCATION|ОТПРАВИТЬ МОЁ МЕСТО
+DETAILS|ПОДРОБНЕЕ
+CLOSE BEACON|ЗАКРЫТЬ СИГНАЛ
+NEEDS MEDICAL HELP|НУЖНА МЕДПОМОЩЬ
+NEEDS REINFORCEMENTS|НУЖНО ПОДКРЕПЛЕНИЕ
+NEEDS MINING HELP|НУЖНА ПОМОЩЬ С ДОБЫЧЕЙ
+NEEDS FUEL|НУЖНО ТОПЛИВО
+ON YOUR MARKERS|В ТВОИХ МЕТКАХ
+ADD TO MY MARKERS|ДОБАВИТЬ В МЕТКИ
+EXACT SPOT NOT SHARED YET|ТОЧНОЕ МЕСТО ЕЩЁ НЕ ОТПРАВЛЕНО
+LOCATION NOT SHARED YET|МЕСТО ЕЩЁ НЕ ОТПРАВЛЕНО
+WITH YOU NOW|УЖЕ РЯДОМ С ТОБОЙ
+WITH THEM NOW|УЖЕ НА МЕСТЕ
+JUMPING|В ПРЫЖКЕ
+HAS OFFERED ASSISTANCE|ПРЕДЛАГАЕТ ПОМОЩЬ
+ASSISTANCE OFFERED|ПРЕДЛОЖЕНИЕ ПОМОЩИ
+BEACON ENDED|СИГНАЛ ЗАВЕРШЁН
+BEACON COMPLETED|СИГНАЛ ВЫПОЛНЕН
+IT WAS A TRAP|ЭТО БЫЛА ЛОВУШКА
+OK|ОК
+ON MY WAY|УЖЕ ЛЕЧУ
+SURE YOU WANT TO GO?|ТОЧНО ХОЧЕШЬ ЛЕТЕТЬ?
+YES, GO|ДА, ЛЕЧУ
+{#} PILOTS ARE ALREADY GOING|УЖЕ ЛЕТЯТ ПИЛОТЫ: {#}
+1 PILOT IS ALREADY GOING|УЖЕ ЛЕТИТ 1 ПИЛОТ
+NO RATINGS YET|ОЦЕНОК ПОКА НЕТ
+OFFER SENT. WAITING FOR THEIR ANSWER|ПРЕДЛОЖЕНИЕ ОТПРАВЛЕНО. ЖДЁМ ОТВЕТА
+OFFER TO HELP|ПРЕДЛОЖИТЬ ПОМОЩЬ
+ENDED|ЗАВЕРШЁН
+ACTIVE|АКТИВЕН
+1 OFFER|1 ПРЕДЛОЖЕНИЕ
+{#} OFFERS|ПРЕДЛОЖЕНИЯ: {#}
+RATE THEM|ОЦЕНИТЬ
+YOU WENT TO HELP|ТЫ ЛЕТАЛ НА ПОМОЩЬ
+1 CAME|ПРИЛЕТЕЛ 1
+{#} CAME|ПРИЛЕТЕЛИ: {#}
+FRIENDS CAN'T RATE EACH OTHER|ДРУЗЬЯ НЕ ОЦЕНИВАЮТ ДРУГ ДРУГА
+YOU'RE IN THE SAME ORG|ВЫ В ОДНОЙ ОРГАНИЗАЦИИ
+ALREADY RATED THIS WEEK|УЖЕ ОЦЕНЕНО НА ЭТОЙ НЕДЕЛЕ
+TOO LATE TO RATE|ОЦЕНИВАТЬ УЖЕ ПОЗДНО
+HASN'T REACHED YOU|НЕ ДОБРАЛСЯ ДО ТЕБЯ
+YOU CAN RATE THEM ONCE YOU REACH THEM|ОЦЕНИТЬ МОЖНО, КОГДА ДОБЕРЁШЬСЯ
+REPORTED AS A TRAP|ОТМЕЧЕНО КАК ЛОВУШКА
+ALL BEACONS|ВСЕ СИГНАЛЫ
+WHEN|КОГДА
+SENT TO|КОМУ
+LOCATION|МЕСТО
+OFFERING TO HELP|ПРЕДЛАГАЮТ ПОМОЩЬ
+WHO SENT IT|КТО ОТПРАВИЛ
+YOUR NOTES|ТВОИ ЗАМЕТКИ
+ONLY YOU SEE THESE|ВИДИШЬ ТОЛЬКО ТЫ
+REMOVE FROM LIST|УБРАТЬ ИЗ СПИСКА
+BEACON REVIEWS|ОТЗЫВЫ О СИГНАЛАХ
+SAID IT WAS A TRAP|СКАЗАЛИ, ЧТО ЭТО ЛОВУШКА
+SENT A BEACON|СИГНАЛ ОТПРАВЛЕН
+CAME TO HELP|ПРИБЫТИЕ НА ПОМОЩЬ
+TODAY|СЕГОДНЯ
+YESTERDAY|ВЧЕРА
+HONEST BEACONS|ЧЕСТНЫЕ СИГНАЛЫ
+{} ACCEPTED YOUR OFFER|{} ПРИНИМАЕТ ТВОЁ ПРЕДЛОЖЕНИЕ
+{} HAS POLITELY DECLINED YOUR OFFER|{} ВЕЖЛИВО ОТКЛОНЯЕТ ТВОЁ ПРЕДЛОЖЕНИЕ
+{} IS COMING TO HELP|{} ЛЕТИТ НА ПОМОЩЬ
+{} IS WITH YOU|{} УЖЕ РЯДОМ
+BEACON CLOSED|СИГНАЛ ЗАКРЫТ
+THANKS. IT'S ON THEIR PROFILE|СПАСИБО. ОЦЕНКА В ПРОФИЛЕ
+YOUR PARTY HAS YOUR LOCATION|У ГРУППЫ ЕСТЬ ТВОЁ МЕСТО
+WHO ACCEPTED|КТО ОТКЛИКНУЛСЯ
+NOBODY YET|ПОКА НИКОГО
+FRIENDS + SERVER|ДРУЗЬЯ + СЕРВЕР
+YOUR FRIENDS|ТВОИ ДРУЗЬЯ
+MEDICAL BEACON|МЕДИЦИНСКИЙ СИГНАЛ
+MINING BEACON|СИГНАЛ ДОБЫЧИ
+REFUEL BEACON|СИГНАЛ ЗАПРАВКИ
 USES A LITTLE MORE BATTERY|РАСХОДУЕТ ЧУТЬ БОЛЬШЕ ЗАРЯДА
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКА ПАНЕЛЬ ОТКРЫТА НА ЭТОМ УСТРОЙСТВЕ
 KEEP SCREEN ON|НЕ ГАСИТЬ ЭКРАН
