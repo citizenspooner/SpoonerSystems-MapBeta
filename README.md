@@ -10,7 +10,7 @@ flight data, contracts and your own vitals on a second screen or in a floating
 window, so you can hide the in-game HUD and still see everything. Tap its
 buttons to press your own keybinds in the game.
 
-**Beta 0.1.82.16 - open to everyone: in the app, Settings > Help and updates > GET THE BETA. Newer and less tested than the normal version.**
+**Beta 0.1.83.1 - open to everyone: in the app, Settings > Help and updates > GET THE BETA. Newer and less tested than the normal version.**
 
 Unofficial and fan-made: not affiliated with, endorsed or supported by Cloud
 Imperium or Corsair (please don't ask CIG support about it). Star Citizen(R),

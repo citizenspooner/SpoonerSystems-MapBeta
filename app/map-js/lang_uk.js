@@ -1088,6 +1088,63 @@ THE CONNECTION DROPPED, TRYING AGAIN|З'ЄДНАННЯ ПЕРЕРВАНО, ПР�
 THE DOWNLOAD KEPT DROPPING OUT: CHECK YOUR INTERNET, THEN PRESS INSTALL TO TRY AGAIN|ЗАВАНТАЖЕННЯ ПОСТІЙНО ПЕРЕРИВАЛОСЯ: ПЕРЕВІР ІНТЕРНЕТ І НАТИСНИ INSTALL
 THE SECURE CONNECTION WAS BLOCKED: LET SPOONER SYSTEMS THROUGH YOUR ANTIVIRUS, VPN OR FIREWALL, THEN PRESS CHECK NOW|ЗАХИЩЕНЕ З'ЄДНАННЯ ЗАБЛОКОВАНО: ДОЗВОЛЬ SPOONER SYSTEMS В АНТИВІРУСІ, VPN ЧИ БРАНДМАУЕРІ ТА НАТИСНИ CHECK NOW
 THE SECURE CONNECTION FAILED BECAUSE YOUR PC'S DATE OR TIME LOOKS WRONG: SET IT IN WINDOWS, THEN PRESS CHECK NOW|ЗАХИЩЕНЕ З'ЄДНАННЯ НЕ ВДАЛОСЯ, БО ДАТА ЧИ ЧАС ПК, СХОЖЕ, НЕПРАВИЛЬНІ: ВИПРАВ ЇХ У WINDOWS І НАТИСНИ CHECK NOW
+YOUR OWN ICON|ВЛАСНИЙ ЗНАЧОК
+UPLOAD YOUR OWN|ЗАВАНТАЖИТИ СВІЙ
+USE THIS ICON|ВЖИТИ ЦЕЙ ЗНАЧОК
+SQUARE|КВАДРАТНИЙ
+128 X 128 OR BIGGER|128 X 128 АБО БІЛЬШЕ
+SEE-THROUGH BACKGROUND|ПРОЗОРЕ ТЛО
+PNG OR WEBP, UP TO 1 MB|PNG АБО WEBP, ДО 1 МБ
+HOW IT LOOKS IN THE MEMBERS LIST, AND ON THE PLAYER CARD|ТАК ВІН ВИГЛЯДАЄ У СПИСКУ УЧАСНИКІВ І НА КАРТЦІ ГРАВЦЯ
+ONE SIMPLE, BRIGHT SHAPE LOOKS BEST. NO SMALL WRITING. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|НАЙКРАЩЕ ВИГЛЯДАЄ ОДНА ПРОСТА СВІТЛА ФОРМА. БЕЗ ДРІБНОГО ТЕКСТУ. МАЄ ПІДХОДИТИ ВСІМ: НА НЬОГО МОЖУТЬ ПОСКАРЖИТИСЯ, І МИ МОЖЕМО ЙОГО ПРИБРАТИ.
+THIS RANK IS NEW: ITS ICON IS KEPT WHEN YOU PRESS SAVE RANKS.|ЦЕ НОВИЙ РАНГ: ЗНАЧОК ЗБЕРЕЖЕТЬСЯ, КОЛИ ЗБЕРЕЖЕШ РАНГИ.
+YOUR ICON IS UP|ТВІЙ ЗНАЧОК ВСТАНОВЛЕНО
+ICON REMOVED|ЗНАЧОК ПРИБРАНО
+USE A PNG OR WEBP PICTURE|ПОТРІБНЕ ЗОБРАЖЕННЯ PNG АБО WEBP
+THAT FILE IS TOO BIG - 1 MB AT MOST|ФАЙЛ ЗАВЕЛИКИЙ - НЕ БІЛЬШЕ 1 МБ
+THAT PICTURE ISN'T SQUARE|ЗОБРАЖЕННЯ НЕ КВАДРАТНЕ
+THAT PICTURE IS TOO SMALL - 128 X 128 AT LEAST|ЗОБРАЖЕННЯ ЗАМАЛЕ - ЩОНАЙМЕНШЕ 128 X 128
+THAT PICTURE IS TOO BIG - 2048 X 2048 AT MOST|ЗОБРАЖЕННЯ ЗАВЕЛИКЕ - НЕ БІЛЬШЕ 2048 X 2048
+THE BACKGROUND HAS TO BE SEE-THROUGH|ТЛО МАЄ БУТИ ПРОЗОРИМ
+THERE'S HARDLY ANYTHING IN THAT PICTURE|НА ЗОБРАЖЕННІ МАЙЖЕ НІЧОГО НЕМАЄ
+THAT ICON IS TOO DARK TO SEE - USE A LIGHTER ONE|ЗНАЧОК ЗАТЕМНИЙ - ПОТРІБЕН СВІТЛІШИЙ
+THE BADGE IS TOO SMALL IN THAT PICTURE - FILL THE SQUARE|ЗНАЧОК ЗАМАЛИЙ НА ЗОБРАЖЕННІ - ЗАПОВНИ КВАДРАТ
+SPOONER IS LIVE NOW: COME AND ASK A QUESTION|SPOONER У ЕФІРІ: ЗАХОДЬ І ПИТАЙ
+TAP TO CHANGE THE ROLE|НАТИСНИ, ЩОБ ЗМІНИТИ РОЛЬ
+YOUR ROLE, MAIN ORG AND LEAVING|ТВОЯ РОЛЬ, ОСНОВНА ОРГ І ВИХІД
+YOUR ROLE|ТВОЯ РОЛЬ
+PICK A ROLE|ОБРАТИ РОЛЬ
+PICK YOUR OWN ROLE IN MEMBERS|СВОЮ РОЛЬ ОБИРАЙ В УЧАСНИКАХ
+YOU'RE HERE|ВИ ТУТ
+ON THIS WORLD|НА ЦІЙ ПЛАНЕТІ
+The game hasn't said where you are, so there are no distances yet.|Гра ще не повідомила, де ви, тож відстаней поки немає.
+GUIDE ME|ВЕСТИ
+GUIDE|МАРШРУТ
+STOP|СТОП
+SEND|НАДІСЛ.
+CODE|КОД
+DELETE|ВИДАЛ.
+SURE?|ТОЧНО?
+SELECT|ВИБРАТИ
+CREATE|СТВОРИТИ
+CREATE A MARKER|НОВА МІТКА
+EDIT MARKER|ЗМІНИТИ МІТКУ
+SEND MARKER|НАДІСЛАТИ МІТКУ
+MARKER CODE|КОД МІТКИ
+ADD MARKER|ДОДАТИ МІТКУ
+WORDS, THE TABS, THE TOP AND BOTTOM BARS|СЛОВА, ВКЛАДКИ, ВЕРХНЯ Й НИЖНЯ ПАНЕЛІ
+ACCEPTED|ПРИЙНЯТО
+FROM THE GAME'S TELEMETRY AND GAME LOG|З ТЕЛЕМЕТРІЇ ТА ЛОГУ ГРИ
+FROM THE GAME LOG|З ЛОГУ ГРИ
+SAVED ON THIS DEVICE ONLY|ЗБЕРЕЖЕНО ЛИШЕ НА ЦЬОМУ ПРИСТРОЇ
+HOW TO LET THE APP THROUGH YOUR ANTIVIRUS|ЯК ДОЗВОЛИТИ ЗАСТОСУНОК В АНТИВІРУСІ
+OPEN YOUR ANTIVIRUS AND FIND EXCLUSIONS IN ITS SETTINGS. SOME CALL IT EXCEPTIONS OR ALLOWED APPS.|ВІДКРИЙТЕ АНТИВІРУС І ЗНАЙДІТЬ У НАЛАШТУВАННЯХ ВИНЯТКИ. ІНОДІ ЦЕ НАЗИВАЄТЬСЯ ДОЗВОЛЕНІ ЗАСТОСУНКИ.
+WINDOWS' OWN: WINDOWS SECURITY › VIRUS & THREAT PROTECTION › MANAGE SETTINGS › ADD OR REMOVE EXCLUSIONS › ADD › FOLDER.|ВБУДОВАНИЙ У WINDOWS: БЕЗПЕКА WINDOWS › ЗАХИСТ ВІД ВІРУСІВ І ЗАГРОЗ › КЕРУВАТИ НАЛАШТУВАННЯМИ › ДОДАТИ АБО ВИДАЛИТИ ВИНЯТКИ › ДОДАТИ › ПАПКА.
+ADD THE SPOONER SYSTEMS FOLDER, AND NOTHING ELSE. NEVER SWITCH THE WHOLE ANTIVIRUS OFF.|ДОДАЙТЕ ПАПКУ SPOONER SYSTEMS І БІЛЬШЕ НІЧОГО. НІКОЛИ НЕ ВИМИКАЙТЕ ВЕСЬ АНТИВІРУС.
+COME BACK HERE AND TRY AGAIN.|ПОВЕРНІТЬСЯ СЮДИ Й СПРОБУЙТЕ ЗНОВУ.
+STILL BLOCKED? DOWNLOAD IT IN YOUR WEB BROWSER INSTEAD:|ДОСІ БЛОКУЄТЬСЯ? ЗАВАНТАЖТЕ ЧЕРЕЗ БРАУЗЕР:
+DOWNLOAD THE BETA|ЗАВАНТАЖИТИ БЕТУ
+THEN CLOSE THE APP, EXTRACT THE ZIP, COPY THE DATA FOLDER FROM YOUR OLD APP FOLDER INTO THE NEW ONE, AND OPEN START SPOONER SYSTEMS THERE.|ПОТІМ ЗАКРИЙТЕ ЗАСТОСУНОК, РОЗПАКУЙТЕ ZIP, СКОПІЮЙТЕ ПАПКУ DATA ЗІ СТАРОЇ ПАПКИ В НОВУ Й ВІДКРИЙТЕ ТАМ START SPOONER SYSTEMS.
 USES A LITTLE MORE BATTERY|ВИТРАЧАЄ ТРОХИ БІЛЬШЕ ЗАРЯДУ
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКИ ПАНЕЛЬ ВІДКРИТА НА ЦЬОМУ ПРИСТРОЇ
 KEEP SCREEN ON|НЕ ГАСИТИ ЕКРАН

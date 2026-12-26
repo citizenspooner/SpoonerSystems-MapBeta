@@ -1088,6 +1088,63 @@ THE CONNECTION DROPPED, TRYING AGAIN|СОЕДИНЕНИЕ ПРЕРВАНО, ПР
 THE DOWNLOAD KEPT DROPPING OUT: CHECK YOUR INTERNET, THEN PRESS INSTALL TO TRY AGAIN|ЗАГРУЗКА ПОСТОЯННО ПРЕРЫВАЛАСЬ: ПРОВЕРЬТЕ ИНТЕРНЕТ И НАЖМИТЕ INSTALL
 THE SECURE CONNECTION WAS BLOCKED: LET SPOONER SYSTEMS THROUGH YOUR ANTIVIRUS, VPN OR FIREWALL, THEN PRESS CHECK NOW|ЗАЩИЩЁННОЕ СОЕДИНЕНИЕ ЗАБЛОКИРОВАНО: РАЗРЕШИТЕ SPOONER SYSTEMS В АНТИВИРУСЕ, VPN ИЛИ БРАНДМАУЭРЕ И НАЖМИТЕ CHECK NOW
 THE SECURE CONNECTION FAILED BECAUSE YOUR PC'S DATE OR TIME LOOKS WRONG: SET IT IN WINDOWS, THEN PRESS CHECK NOW|ЗАЩИЩЁННОЕ СОЕДИНЕНИЕ НЕ УДАЛОСЬ: ДАТА ИЛИ ВРЕМЯ НА ПК, ПОХОЖЕ, НЕВЕРНЫ. ИСПРАВЬТЕ ИХ В WINDOWS И НАЖМИТЕ CHECK NOW
+YOUR OWN ICON|СВОЙ ЗНАЧОК
+UPLOAD YOUR OWN|ЗАГРУЗИТЬ СВОЙ
+USE THIS ICON|ИСПОЛЬЗОВАТЬ ЭТОТ ЗНАЧОК
+SQUARE|КВАДРАТНЫЙ
+128 X 128 OR BIGGER|128 X 128 ИЛИ БОЛЬШЕ
+SEE-THROUGH BACKGROUND|ПРОЗРАЧНЫЙ ФОН
+PNG OR WEBP, UP TO 1 MB|PNG ИЛИ WEBP, ДО 1 МБ
+HOW IT LOOKS IN THE MEMBERS LIST, AND ON THE PLAYER CARD|ТАК ОН ВЫГЛЯДИТ В СПИСКЕ УЧАСТНИКОВ И НА КАРТОЧКЕ ИГРОКА
+ONE SIMPLE, BRIGHT SHAPE LOOKS BEST. NO SMALL WRITING. KEEP IT FIT FOR EVERYONE: PEOPLE CAN REPORT IT AND WE CAN TAKE IT DOWN.|ЛУЧШЕ ВСЕГО СМОТРИТСЯ ОДНА ПРОСТАЯ СВЕТЛАЯ ФОРМА. БЕЗ МЕЛКОГО ТЕКСТА. ОН ДОЛЖЕН ПОДХОДИТЬ ВСЕМ: НА НЕГО МОГУТ ПОЖАЛОВАТЬСЯ, И МЫ МОЖЕМ ЕГО УБРАТЬ.
+THIS RANK IS NEW: ITS ICON IS KEPT WHEN YOU PRESS SAVE RANKS.|ЭТО НОВЫЙ РАНГ: ЗНАЧОК СОХРАНИТСЯ, КОГДА ВЫ СОХРАНИТЕ РАНГИ.
+YOUR ICON IS UP|ВАШ ЗНАЧОК УСТАНОВЛЕН
+ICON REMOVED|ЗНАЧОК УБРАН
+USE A PNG OR WEBP PICTURE|НУЖНА КАРТИНКА PNG ИЛИ WEBP
+THAT FILE IS TOO BIG - 1 MB AT MOST|ФАЙЛ СЛИШКОМ БОЛЬШОЙ - НЕ БОЛЬШЕ 1 МБ
+THAT PICTURE ISN'T SQUARE|КАРТИНКА НЕ КВАДРАТНАЯ
+THAT PICTURE IS TOO SMALL - 128 X 128 AT LEAST|КАРТИНКА СЛИШКОМ МАЛЕНЬКАЯ - НЕ МЕНЬШЕ 128 X 128
+THAT PICTURE IS TOO BIG - 2048 X 2048 AT MOST|КАРТИНКА СЛИШКОМ БОЛЬШАЯ - НЕ БОЛЬШЕ 2048 X 2048
+THE BACKGROUND HAS TO BE SEE-THROUGH|ФОН ДОЛЖЕН БЫТЬ ПРОЗРАЧНЫМ
+THERE'S HARDLY ANYTHING IN THAT PICTURE|НА КАРТИНКЕ ПОЧТИ НИЧЕГО НЕТ
+THAT ICON IS TOO DARK TO SEE - USE A LIGHTER ONE|ЗНАЧОК СЛИШКОМ ТЁМНЫЙ - НУЖЕН СВЕТЛЕЕ
+THE BADGE IS TOO SMALL IN THAT PICTURE - FILL THE SQUARE|ЗНАЧОК СЛИШКОМ МЕЛКИЙ НА КАРТИНКЕ - ЗАПОЛНИТЕ КВАДРАТ
+SPOONER IS LIVE NOW: COME AND ASK A QUESTION|SPOONER В ЭФИРЕ: ЗАХОДИТЕ И ЗАДАВАЙТЕ ВОПРОСЫ
+TAP TO CHANGE THE ROLE|НАЖМИТЕ, ЧТОБЫ СМЕНИТЬ РОЛЬ
+YOUR ROLE, MAIN ORG AND LEAVING|ВАША РОЛЬ, ОСНОВНАЯ ОРГ И ВЫХОД
+YOUR ROLE|ВАША РОЛЬ
+PICK A ROLE|ВЫБРАТЬ РОЛЬ
+PICK YOUR OWN ROLE IN MEMBERS|СВОЮ РОЛЬ ВЫБИРАЙТЕ В УЧАСТНИКАХ
+YOU'RE HERE|ВЫ ЗДЕСЬ
+ON THIS WORLD|НА ЭТОЙ ПЛАНЕТЕ
+The game hasn't said where you are, so there are no distances yet.|Игра ещё не сообщила, где вы, поэтому расстояний пока нет.
+GUIDE ME|ВЕСТИ
+GUIDE|МАРШРУТ
+STOP|СТОП
+SEND|ОТПР.
+CODE|КОД
+DELETE|УДАЛ.
+SURE?|ТОЧНО?
+SELECT|ВЫБРАТЬ
+CREATE|СОЗДАТЬ
+CREATE A MARKER|НОВАЯ МЕТКА
+EDIT MARKER|ИЗМЕНИТЬ МЕТКУ
+SEND MARKER|ОТПРАВИТЬ МЕТКУ
+MARKER CODE|КОД МЕТКИ
+ADD MARKER|ДОБАВИТЬ МЕТКУ
+WORDS, THE TABS, THE TOP AND BOTTOM BARS|СЛОВА, ВКЛАДКИ, ВЕРХНЯЯ И НИЖНЯЯ ПАНЕЛИ
+ACCEPTED|ПРИНЯТ
+FROM THE GAME'S TELEMETRY AND GAME LOG|ИЗ ТЕЛЕМЕТРИИ И ЛОГА ИГРЫ
+FROM THE GAME LOG|ИЗ ЛОГА ИГРЫ
+SAVED ON THIS DEVICE ONLY|СОХРАНЕНО ТОЛЬКО НА ЭТОМ УСТРОЙСТВЕ
+HOW TO LET THE APP THROUGH YOUR ANTIVIRUS|КАК РАЗРЕШИТЬ ПРИЛОЖЕНИЕ В АНТИВИРУСЕ
+OPEN YOUR ANTIVIRUS AND FIND EXCLUSIONS IN ITS SETTINGS. SOME CALL IT EXCEPTIONS OR ALLOWED APPS.|ОТКРОЙТЕ АНТИВИРУС И НАЙДИТЕ В НАСТРОЙКАХ ИСКЛЮЧЕНИЯ. ИНОГДА ЭТО НАЗЫВАЕТСЯ РАЗРЕШЁННЫЕ ПРИЛОЖЕНИЯ.
+WINDOWS' OWN: WINDOWS SECURITY › VIRUS & THREAT PROTECTION › MANAGE SETTINGS › ADD OR REMOVE EXCLUSIONS › ADD › FOLDER.|ВСТРОЕННЫЙ В WINDOWS: БЕЗОПАСНОСТЬ WINDOWS › ЗАЩИТА ОТ ВИРУСОВ И УГРОЗ › УПРАВЛЕНИЕ НАСТРОЙКАМИ › ДОБАВЛЕНИЕ ИЛИ УДАЛЕНИЕ ИСКЛЮЧЕНИЙ › ДОБАВИТЬ › ПАПКА.
+ADD THE SPOONER SYSTEMS FOLDER, AND NOTHING ELSE. NEVER SWITCH THE WHOLE ANTIVIRUS OFF.|ДОБАВЬТЕ ПАПКУ SPOONER SYSTEMS И БОЛЬШЕ НИЧЕГО. НИКОГДА НЕ ОТКЛЮЧАЙТЕ ВЕСЬ АНТИВИРУС.
+COME BACK HERE AND TRY AGAIN.|ВЕРНИТЕСЬ СЮДА И ПОПРОБУЙТЕ СНОВА.
+STILL BLOCKED? DOWNLOAD IT IN YOUR WEB BROWSER INSTEAD:|ВСЁ ЕЩЁ БЛОКИРУЕТСЯ? СКАЧАЙТЕ ЧЕРЕЗ БРАУЗЕР:
+DOWNLOAD THE BETA|СКАЧАТЬ БЕТУ
+THEN CLOSE THE APP, EXTRACT THE ZIP, COPY THE DATA FOLDER FROM YOUR OLD APP FOLDER INTO THE NEW ONE, AND OPEN START SPOONER SYSTEMS THERE.|ЗАТЕМ ЗАКРОЙТЕ ПРИЛОЖЕНИЕ, РАСПАКУЙТЕ ZIP, СКОПИРУЙТЕ ПАПКУ DATA ИЗ СТАРОЙ ПАПКИ В НОВУЮ И ОТКРОЙТЕ ТАМ START SPOONER SYSTEMS.
 USES A LITTLE MORE BATTERY|РАСХОДУЕТ ЧУТЬ БОЛЬШЕ ЗАРЯДА
 WHILE THE DASH IS OPEN ON THIS DEVICE|ПОКА ПАНЕЛЬ ОТКРЫТА НА ЭТОМ УСТРОЙСТВЕ
 KEEP SCREEN ON|НЕ ГАСИТЬ ЭКРАН
